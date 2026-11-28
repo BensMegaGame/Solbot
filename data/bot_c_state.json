@@ -1,18 +1,6 @@
 {
- "cash": 229.01054614413562,
- "positions": {
-  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": {
-   "sym": "CBUCKS",
-   "qty": 6003.19986,
-   "cost": 38.21360975871387,
-   "opened": "2026-11-27T23:01:25Z",
-   "peak": 0.007936,
-   "entry": 0.006365540153566347,
-   "cur_price": 0.007936,
-   "mark": 0.007936,
-   "tp1": true
-  }
- },
+ "cash": 272.6826701441356,
+ "positions": {},
  "trades": [
   {
    "t": "2026-09-25T10:30:42Z",
@@ -2656,13 +2644,24 @@
    "slip": 0.0149,
    "quote": "jup",
    "reason": "tp1"
+  },
+  {
+   "t": "2026-11-28T19:11:18Z",
+   "side": "sell",
+   "sym": "CBUCKS",
+   "addr": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+   "price": 0.007306,
+   "usd": 43.67,
+   "pnl": 5.46,
+   "peak_x": 1.247,
+   "held_h": 20.2,
+   "frac": 1.0,
+   "slip": 0.0148,
+   "quote": "jup",
+   "reason": "trail"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-11T10:31:21Z",
-   "v": 317.17
-  },
   {
    "t": "2026-11-11T10:36:22Z",
    "v": 317.59
@@ -22658,6 +22657,10 @@
   {
    "t": "2026-11-28T19:06:18Z",
    "v": 276.65
+  },
+  {
+   "t": "2026-11-28T19:11:18Z",
+   "v": 272.68
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -22665,7 +22668,7 @@
  "strategy": "dip_weites_netz",
  "universe_n": 160,
  "coverage": {
-  "t": "2026-11-28T19:06:18Z",
+  "t": "2026-11-28T19:11:18Z",
   "kurse": 130,
   "von": 160,
   "ohne_pool": 82,
@@ -22680,6 +22683,7 @@
   "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1795511162.1115837,
   "8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump": 1795545978.118671,
   "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 1795854370.520768,
-  "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1795889174.8395593
+  "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1795889174.8395593,
+  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1795893078.1596816
  }
 }
