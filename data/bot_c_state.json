@@ -1,25 +1,15 @@
 {
- "cash": 104.47294314413563,
+ "cash": 184.90837314413562,
  "positions": {
   "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": {
    "sym": "CBUCKS",
    "qty": 12006.39972,
    "cost": 76.42721951742774,
    "opened": "2026-11-27T23:01:25Z",
-   "peak": 0.006972,
+   "peak": 0.007043,
    "entry": 0.006365540153566347,
-   "cur_price": 0.006801,
-   "mark": 0.006801
-  },
-  "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": {
-   "sym": "AVA",
-   "qty": 12857.795766,
-   "cost": 79.3150400270804,
-   "opened": "2026-11-28T08:21:13Z",
-   "peak": 0.006697,
-   "entry": 0.0061686343033083455,
-   "cur_price": 0.006306,
-   "mark": 0.006306
+   "cur_price": 0.007043,
+   "mark": 0.007043
   }
  },
  "trades": [
@@ -2635,13 +2625,24 @@
    "slip": 0.001,
    "quote": "jup",
    "reason": "trail"
+  },
+  {
+   "t": "2026-11-28T18:06:14Z",
+   "side": "sell",
+   "sym": "AVA",
+   "addr": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+   "price": 0.006258,
+   "usd": 80.44,
+   "pnl": 1.12,
+   "peak_x": 1.086,
+   "held_h": 9.8,
+   "frac": 1.0,
+   "slip": 0.0011,
+   "quote": "jup",
+   "reason": "trail"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-11T09:26:21Z",
-   "v": 316.38
-  },
   {
    "t": "2026-11-11T09:31:24Z",
    "v": 316.53
@@ -22637,6 +22638,10 @@
   {
    "t": "2026-11-28T18:01:12Z",
    "v": 267.21
+  },
+  {
+   "t": "2026-11-28T18:06:14Z",
+   "v": 269.47
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -22644,7 +22649,7 @@
  "strategy": "dip_weites_netz",
  "universe_n": 160,
  "coverage": {
-  "t": "2026-11-28T18:01:12Z",
+  "t": "2026-11-28T18:06:14Z",
   "kurse": 130,
   "von": 160,
   "ohne_pool": 82,
@@ -22658,6 +22663,7 @@
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1795491073.9056594,
   "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1795511162.1115837,
   "8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump": 1795545978.118671,
-  "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 1795854370.520768
+  "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 1795854370.520768,
+  "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1795889174.8395593
  }
 }
