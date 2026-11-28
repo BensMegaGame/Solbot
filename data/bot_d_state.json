@@ -6404,10 +6404,6 @@
  ],
  "equity": [
   {
-   "t": "2026-11-11T08:16:33Z",
-   "v": 649.27
-  },
-  {
    "t": "2026-11-11T08:21:34Z",
    "v": 640.1
   },
@@ -26402,6 +26398,10 @@
   {
    "t": "2026-11-28T16:51:16Z",
    "v": 2.45
+  },
+  {
+   "t": "2026-11-28T16:56:17Z",
+   "v": 2.45
   }
  ],
  "started": "2026-11-03T09:11:31Z",
@@ -26416,8 +26416,8 @@
     "kaeufe_gesehen": 76
    },
    "6TztascWVawd6JswEir6nvRsrjFGJWo6CZyazejaAd3": {
-    "bis_sig": "3tuTjZ3iJxtpmjNDXFHerZ3CwB7wHHWmg6aakTgMMtDeG1ERU6NWi9jyW2edMvUu4xBN6hEEuKQPc9kL2NimdGhQ",
-    "kaeufe_gesehen": 159
+    "bis_sig": "2gTXbahnXKRVFQnxwzfztPR8nzy7Febzv99dy59m3CNkMHhqN6giqePYwxiEGbKpHdBptdrqdVTD5Y6ygUAucc7f",
+    "kaeufe_gesehen": 160
    },
    "DuCHeSSQMT8psckL2Rqm6GkvJkL5F4zV9HZAi4oeKVfv": {
     "bis_sig": "j9SSMivyhbk7xaAgJrGDzxoem99w1FZTQBLayq4P4LwFit6PPXxQst8Lf8NiTo5SwG2yYXtwP53KCKaW9tucHxz",
@@ -26430,17 +26430,17 @@
   }
  },
  "coverage": {
-  "t": "2026-11-28T16:51:16Z",
+  "t": "2026-11-28T16:56:17Z",
   "kandidaten": 30,
   "pfade": 30,
-  "kurse": 12,
-  "von": 14,
+  "kurse": 11,
+  "von": 13,
   "fruehkaeufer_neu": 0,
   "fruehkaeufer_fehler": 0,
   "weg": {},
   "coins_mit_fruehkaeufern": 1317,
   "coins_ausgewertet": 1278,
-  "credits_heute": 4142,
+  "credits_heute": 4145,
   "codex_heute": 1,
   "spaet_neu": 0,
   "coins_mit_spaeten": 1135,
@@ -26452,17 +26452,17 @@
   "copy_liste": 1,
   "helius_wallet_heute": 3855,
   "laufzeit_s": {
-   "copy": 0,
-   "kandidaten": 0,
+   "copy": 1,
+   "kandidaten": 1,
    "kurse": 2,
    "fruehkaeufer": 2,
    "spaete_kaeufer": 2,
    "jupiter": 2,
    "stufe2": 2,
-   "gesamt": 2
+   "gesamt": 3
   },
   "warteschlange": 665,
-  "copy_credits_heute": 287,
+  "copy_credits_heute": 290,
   "copy_wallets": [
    "Wallet A"
   ]
