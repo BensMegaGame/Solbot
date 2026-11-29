@@ -1,5 +1,5 @@
 {
- "cash": 189.71255357062645,
+ "cash": 109.44395523936022,
  "positions": {
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "sym": "MIHAO",
@@ -8,8 +8,18 @@
    "opened": "2026-11-29T22:06:03Z",
    "peak": 0.00565,
    "entry": 0.005668496087712258,
-   "cur_price": 0.005421,
-   "mark": 0.005421
+   "cur_price": 0.005393,
+   "mark": 0.005393
+  },
+  "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr": {
+   "sym": "FLOAT",
+   "qty": 28023.704784,
+   "cost": 80.26859833126623,
+   "opened": "2026-11-29T23:16:03Z",
+   "peak": 0.002947,
+   "entry": 0.0028643107308600826,
+   "cur_price": 0.002947,
+   "mark": 0.002947
   }
  },
  "trades": [
@@ -2709,13 +2719,21 @@
    "slip": 0.0,
    "quote": "jup",
    "reason": "dip 24h -11% (SOL +1%) 1h -0.9%"
+  },
+  {
+   "t": "2026-11-29T23:16:03Z",
+   "side": "buy",
+   "sym": "FLOAT",
+   "addr": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
+   "price": 0.002947,
+   "fill": 0.002864310731,
+   "usd": 80.27,
+   "slip": 0.0076,
+   "quote": "jup",
+   "reason": "dip 24h -10% (SOL -1%) 1h +1.8%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-12T14:36:20Z",
-   "v": 305.47
-  },
   {
    "t": "2026-11-12T14:41:14Z",
    "v": 305.28
@@ -22711,6 +22729,10 @@
   {
    "t": "2026-11-29T23:11:01Z",
    "v": 267.5
+  },
+  {
+   "t": "2026-11-29T23:16:03Z",
+   "v": 269.41
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -22718,12 +22740,12 @@
  "strategy": "dip_weites_netz",
  "universe_n": 153,
  "coverage": {
-  "t": "2026-11-29T23:11:01Z",
+  "t": "2026-11-29T23:16:03Z",
   "kurse": 123,
   "von": 153,
   "ohne_pool": 81,
   "sol": true,
-  "kandidaten": 0
+  "kandidaten": 1
  },
  "verkauft_am": {
   "Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump": 1795454482.3786592,
