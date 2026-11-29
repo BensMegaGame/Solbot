@@ -69,6 +69,7 @@ class Chain:
             except (requests.RequestException, ValueError):
                 if versuch == 2: raise
                 time.sleep(2)
+        raise RuntimeError(f"{method}: RPC antwortet nicht (3x zu viele Anfragen)")   # 29.11.: nie stumm None liefern
 
     def sol_lamports(self):
         return int(self.rpc("getBalance", [self.pub, {"commitment": "confirmed"}])["value"])
