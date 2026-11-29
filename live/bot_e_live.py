@@ -48,6 +48,7 @@ BUY_DEVIATION = 1.25                           # wie Paper: Jupiter-Fill vs. Dex
 SOL_MIN_USD, SOL_ZIEL_USD = 1.0, 5.0
 WARTEN_S = 30                                  # so lange in einem Lauf auf Bestaetigung warten
 STAUB_USD = 0.50                               # Rest unter 0,50 $ gilt als verkauft
+FEHLT_LAEUFE = 3                               # 29.11.: Token erst nach 3 Laeufen ohne Bestand als weg werten
 WIEDERKAUF_SPERRE_H = 6                        # 20.11.: denselben Coin erst 6 h nach einem kompletten Verkauf wieder kaufen
 STATE = "live_state.json"
 
@@ -86,6 +87,37 @@ class Bot:
 
     def salden(self):
         self.lam = self.ch.sol_lamports(); self.toks = self.ch.token_konten()
+
+    def wiederherstellen(self):
+        """29.11.: Token, die der Bot selbst gekauft hat, die noch in der Wallet liegen, aber in keiner Position stehen,
+        wieder uebernehmen (damit Stop/Trailing/Zeit-Exit weiter greifen)."""
+        frei = [m for m, t in self.toks.items() if t.get("raw", 0) > 0 and m not in (USDC, SOL_MINT)
+                and m not in self.st["positions"] and m not in self.st["pending"]]
+        if not frei: return
+        letzte = {}   # mint -> (letzter Kauf, Teilverkauf danach?, ganz verkauft danach?)
+        try:
+            for z in open(os.path.join(STATE_DIR, "live_trades.jsonl")):
+                t = json.loads(z)
+                if t.get("side") == "buy": letzte[t["mint"]] = [t, False, False]
+                elif t.get("side") == "sell" and t.get("mint") in letzte:
+                    if (t.get("anteil") or 0) >= 0.999: letzte[t["mint"]][2] = True
+                    else: letzte[t["mint"]][1] = True
+        except (OSError, ValueError, KeyError): pass
+        for m in frei:
+            alt = self.st.get("entfernt", {}).pop(m, None)
+            if alt:
+                pos = {k: v for k, v in alt.items() if k not in ("entfernt_am", "fehlt")}
+                if self.raw(m) < pos["raw"]: pos["cost"] *= self.raw(m) / pos["raw"]
+                pos["raw"] = self.raw(m)
+            elif m in letzte and not letzte[m][2]:
+                b, teil, _ = letzte[m]; dec = self.toks[m]["dec"]
+                pos = {"sym": b["sym"], "raw": self.raw(m), "dec": dec, "entry": b["preis"],
+                       "cost": b["preis"] * self.raw(m) / 10 ** dec, "opened": b["t"], "peak": b["preis"], "tp1": teil}
+            else:
+                continue   # nicht vom Bot gekauft (z.B. Airdrop/Spam) -> nicht anfassen
+            self.st["positions"][m] = pos
+            tg.senden(f"♻️ {pos['sym']} liegt noch in der Wallet - wieder als Position uebernommen "
+                      f"(Einstand {pos['entry']:.6g} $, seit {pos['opened'][:16].replace('T', ' ')}).")
 
     def raw(self, mint): return (self.toks.get(mint) or {}).get("raw", 0)
 
@@ -209,6 +241,7 @@ class Bot:
         self.salden()
         self.offene_aufloesen()
         self.abgleich()
+        self.wiederherstellen()
 
         # Universum und Kurse (Regeln und Funktionen von Bot E)
         m = self.meta
@@ -247,15 +280,22 @@ class Bot:
               f"| offen {len(self.st['pending'])} | kurse {len(pairs)}/{len(universe)} | SOL 24h {sol24}")
 
     def abgleich(self):
-        """Positionen mit der Wallet abgleichen (z.B. wenn von Hand etwas verkauft wurde)."""
+        """Positionen mit der Wallet abgleichen (z.B. wenn von Hand etwas verkauft wurde).
+        29.11.: erst nach 3 Laeufen in Folge ohne Token entfernen - eine einzelne leere/verspaetete RPC-Antwort
+        hatte pippin faelschlich entfernt."""
         for m, pos in list(self.st["positions"].items()):
             if m in self.st["pending"]: continue
             r = self.raw(m)
             if r == 0:
+                pos["fehlt"] = pos.get("fehlt", 0) + 1
+                if pos["fehlt"] < FEHLT_LAEUFE: continue
                 del self.st["positions"][m]
+                self.st.setdefault("entfernt", {})[m] = dict(pos, entfernt_am=self.now)
                 tg.senden(f"⚠️ {pos['sym']} ist nicht mehr in der Wallet - aus der Positionsliste entfernt. "
                           f"(Von Hand verkauft oder verschoben?)")
-            elif r != pos["raw"]:
+                continue
+            pos.pop("fehlt", None)
+            if r != pos["raw"]:
                 if r < pos["raw"]: pos["cost"] *= r / pos["raw"]
                 pos["raw"] = r
 
