@@ -1,25 +1,15 @@
 {
- "cash": 109.44395523936022,
+ "cash": 181.56565223936022,
  "positions": {
-  "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
-   "sym": "MIHAO",
-   "qty": 14348.418041,
-   "cost": 81.33395153026848,
-   "opened": "2026-11-29T22:06:03Z",
-   "peak": 0.00565,
-   "entry": 0.005668496087712258,
-   "cur_price": 0.005364,
-   "mark": 0.005364
-  },
   "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr": {
    "sym": "FLOAT",
    "qty": 28023.704784,
    "cost": 80.26859833126623,
    "opened": "2026-11-29T23:16:03Z",
-   "peak": 0.002972,
+   "peak": 0.002979,
    "entry": 0.0028643107308600826,
-   "cur_price": 0.002972,
-   "mark": 0.002972
+   "cur_price": 0.002979,
+   "mark": 0.002979
   }
  },
  "trades": [
@@ -2731,13 +2721,24 @@
    "slip": 0.0076,
    "quote": "jup",
    "reason": "dip 24h -10% (SOL -1%) 1h +1.8%"
+  },
+  {
+   "t": "2026-11-29T23:51:04Z",
+   "side": "sell",
+   "sym": "MIHAO",
+   "addr": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+   "price": 0.005021,
+   "usd": 72.12,
+   "pnl": -9.21,
+   "peak_x": 0.997,
+   "held_h": 1.8,
+   "frac": 1.0,
+   "slip": 0.0065,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-12T15:11:11Z",
-   "v": 306.56
-  },
   {
    "t": "2026-11-12T15:16:10Z",
    "v": 306.53
@@ -22733,6 +22734,10 @@
   {
    "t": "2026-11-29T23:46:02Z",
    "v": 269.7
+  },
+  {
+   "t": "2026-11-29T23:51:04Z",
+   "v": 265.05
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -22740,7 +22745,7 @@
  "strategy": "dip_weites_netz",
  "universe_n": 153,
  "coverage": {
-  "t": "2026-11-29T23:46:02Z",
+  "t": "2026-11-29T23:51:04Z",
   "kurse": 123,
   "von": 153,
   "ohne_pool": 81,
@@ -22751,7 +22756,7 @@
   "Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump": 1795454482.3786592,
   "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1795939568.7233777,
   "BeGY8KqKxboEwRbJd1q9H2K829jS4Rc5dEyNMYXCbV5p": 1795615865.9869235,
-  "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1795491073.9056594,
+  "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1795996264.3280926,
   "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1795511162.1115837,
   "8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump": 1795545978.118671,
   "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 1795854370.520768,
