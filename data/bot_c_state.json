@@ -1,5 +1,5 @@
 {
- "cash": 104.01965541805663,
+ "cash": 184.88047541805662,
  "positions": {
   "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": {
    "sym": "ACT",
@@ -8,18 +8,8 @@
    "opened": "2026-11-30T16:46:04Z",
    "peak": 0.007237,
    "entry": 0.007115169975196276,
-   "cur_price": 0.00687,
-   "mark": 0.00687
-  },
-  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": {
-   "sym": "CBUCKS",
-   "qty": 13613.868539,
-   "cost": 77.96014104949555,
-   "opened": "2026-11-30T17:01:25Z",
-   "peak": 0.006511,
-   "entry": 0.005726523715589079,
-   "cur_price": 0.00617,
-   "mark": 0.00617
+   "cur_price": 0.0068,
+   "mark": 0.0068
   }
  },
  "trades": [
@@ -2785,13 +2775,24 @@
    "slip": 0.0164,
    "quote": "jup",
    "reason": "dip 24h -15% (SOL -2%) 1h -1.2%"
+  },
+  {
+   "t": "2026-11-30T18:31:01Z",
+   "side": "sell",
+   "sym": "CBUCKS",
+   "addr": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+   "price": 0.006039,
+   "usd": 80.86,
+   "pnl": 2.9,
+   "peak_x": 1.137,
+   "held_h": 1.5,
+   "frac": 1.0,
+   "slip": 0.0006,
+   "quote": "jup",
+   "reason": "trail"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-13T09:51:20Z",
-   "v": 286.05
-  },
   {
    "t": "2026-11-13T09:56:21Z",
    "v": 286.05
@@ -22787,6 +22788,10 @@
   {
    "t": "2026-11-30T18:26:00Z",
    "v": 263.35
+  },
+  {
+   "t": "2026-11-30T18:31:01Z",
+   "v": 259.44
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -22794,7 +22799,7 @@
  "strategy": "dip_weites_netz",
  "universe_n": 157,
  "coverage": {
-  "t": "2026-11-30T18:26:00Z",
+  "t": "2026-11-30T18:31:01Z",
   "kurse": 131,
   "von": 157,
   "ohne_pool": 81,
@@ -22802,7 +22807,6 @@
   "kandidaten": 0
  },
  "verkauft_am": {
-  "Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump": 1795454482.3786592,
   "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1795939568.7233777,
   "BeGY8KqKxboEwRbJd1q9H2K829jS4Rc5dEyNMYXCbV5p": 1795615865.9869235,
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1795996264.3280926,
@@ -22810,7 +22814,7 @@
   "8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump": 1795545978.118671,
   "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 1795854370.520768,
   "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1795889174.8395593,
-  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1795893078.1596816,
+  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1796063461.1434178,
   "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr": 1796032559.6881182
  }
 }
