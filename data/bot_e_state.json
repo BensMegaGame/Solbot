@@ -1,6 +1,17 @@
 {
- "cash": 457.93225621282545,
- "positions": {},
+ "cash": 251.842740917054,
+ "positions": {
+  "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m": {
+   "sym": "MPLX",
+   "qty": 3809.303815,
+   "cost": 206.08951529577146,
+   "opened": "2026-12-01T00:31:31Z",
+   "peak": 0.05397,
+   "entry": 0.05410162205604266,
+   "no_quote_since": "2026-12-01T00:31:31Z",
+   "mark": 0.0
+  }
+ },
  "trades": [
   {
    "t": "2026-09-16T17:20:59Z",
@@ -1960,13 +1971,21 @@
    "slip": 0.0091,
    "quote": "jup",
    "reason": "time"
+  },
+  {
+   "t": "2026-12-01T00:31:31Z",
+   "side": "buy",
+   "sym": "MPLX",
+   "addr": "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
+   "price": 0.05397,
+   "fill": 0.054101622056,
+   "usd": 206.09,
+   "slip": 0.0,
+   "quote": "jup",
+   "reason": "dip 24h -10% (SOL +1%) 1h +2.0%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-13T15:51:30Z",
-   "v": 496.69
-  },
   {
    "t": "2026-11-13T15:56:31Z",
    "v": 496.69
@@ -21962,13 +21981,17 @@
   {
    "t": "2026-12-01T00:26:28Z",
    "v": 457.93
+  },
+  {
+   "t": "2026-12-01T00:31:31Z",
+   "v": 251.84
   }
  ],
  "started": "2026-09-16T16:55:59Z",
  "strategy": "largecap_dip",
  "universe_n": 28,
  "coverage": {
-  "t": "2026-12-01T00:26:28Z",
+  "t": "2026-12-01T00:31:31Z",
   "kurse": 28,
   "von": 28,
   "sol": true
