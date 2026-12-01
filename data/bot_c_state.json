@@ -1,5 +1,5 @@
 {
- "cash": 106.05067187790857,
+ "cash": 27.180376996064197,
  "positions": {
   "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": {
    "sym": "ACT",
@@ -8,8 +8,8 @@
    "opened": "2026-11-30T16:46:04Z",
    "peak": 0.007248,
    "entry": 0.007115169975196276,
-   "cur_price": 0.006954,
-   "mark": 0.006954
+   "cur_price": 0.006957,
+   "mark": 0.006957
   },
   "74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": {
    "sym": "SWARMS",
@@ -18,8 +18,18 @@
    "opened": "2026-12-01T11:06:07Z",
    "peak": 0.007815,
    "entry": 0.007479154417621461,
-   "cur_price": 0.007599,
-   "mark": 0.007599
+   "cur_price": 0.007614,
+   "mark": 0.007614
+  },
+  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": {
+   "sym": "CBUCKS",
+   "qty": 13837.785936,
+   "cost": 78.87029488184437,
+   "opened": "2026-12-01T22:31:15Z",
+   "peak": 0.005691,
+   "entry": 0.005699632531289388,
+   "cur_price": 0.005691,
+   "mark": 0.005691
   }
  },
  "trades": [
@@ -2839,13 +2849,21 @@
    "slip": 0.0053,
    "quote": "jup",
    "reason": "trail"
+  },
+  {
+   "t": "2026-12-01T22:31:15Z",
+   "side": "buy",
+   "sym": "CBUCKS",
+   "addr": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+   "price": 0.005691,
+   "fill": 0.005699632531,
+   "usd": 78.87,
+   "slip": 0.0011,
+   "quote": "jup",
+   "reason": "dip 24h -11% (SOL +2%) 1h -1.1%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-14T13:51:31Z",
-   "v": 286.08
-  },
   {
    "t": "2026-11-14T13:56:32Z",
    "v": 286.54
@@ -22841,6 +22859,10 @@
   {
    "t": "2026-12-01T22:26:18Z",
    "v": 262.83
+  },
+  {
+   "t": "2026-12-01T22:31:15Z",
+   "v": 262.91
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -22848,12 +22870,12 @@
  "strategy": "dip_weites_netz",
  "universe_n": 153,
  "coverage": {
-  "t": "2026-12-01T22:26:18Z",
+  "t": "2026-12-01T22:31:15Z",
   "kurse": 131,
   "von": 153,
   "ohne_pool": 80,
   "sol": true,
-  "kandidaten": 0
+  "kandidaten": 1
  },
  "verkauft_am": {
   "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1795939568.7233777,
