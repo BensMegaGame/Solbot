@@ -633,7 +633,7 @@
   "grund": "1000.0 Transaktionen je Tag (Schnelltest)"
  },
  "CV3F7S7SQrZdVMd5YFvzN7PUpj656PzYBRM4NzvLHuQD": {
-  "t": 1795481784.4685826,
+  "t": 1796086877.4697106,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
@@ -1014,139 +1014,9 @@
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
  "FE2aWR5tJsVGaqMuhLPVviGRgenoL1huXu5uhoRVpHEy": {
-  "t": 1795481787.9132705,
-  "tx_tag": 35.5,
-  "letzte": 1795473075,
-  "trades": 83,
-  "geschlossen": 79,
-  "liegen_gelassen": 2,
-  "eigen_schnitt": -0.0979,
-  "halte_min": 20.5,
-  "status": "durchgefallen",
-  "sim": [
-   [
-    1795276871,
-    -0.179
-   ],
-   [
-    1795279079,
-    -0.071
-   ],
-   [
-    1795283421,
-    -0.0209
-   ],
-   [
-    1795304434,
-    -0.1079
-   ],
-   [
-    1795316862,
-    0.2699
-   ],
-   [
-    1795344391,
-    -0.2294
-   ]
-  ],
-  "details": [
-   {
-    "mint": "3zmNzj7JtzofLTvwwBAVdg1TGmUa941yemNEFnRMpump",
-    "t_kauf": 1795276871,
-    "t_verkauf": 1795277526,
-    "sol_in": 0.0516,
-    "eigen": -0.2317,
-    "quelle": "gt",
-    "kopie": -0.179,
-    "entry": 3.205088739140284e-06,
-    "exit": 2.7432190890395263e-06,
-    "grund": "nach_verkauf",
-    "luecke_rein_s": -11,
-    "luecke_raus_s": 66,
-    "kerzen": 62
-   },
-   {
-    "mint": "4etoZaNKFjM8v2DrByfskDkcrd6NFu6xHSdRDNFJpump",
-    "t_kauf": 1795279079,
-    "t_verkauf": 1795293490,
-    "sol_in": 0.0515,
-    "eigen": -0.1542,
-    "quelle": "gt",
-    "kopie": -0.071,
-    "entry": 1.3360218879188897e-05,
-    "exit": 1.2878183133486504e-05,
-    "grund": "nach_verkauf",
-    "luecke_rein_s": -59,
-    "luecke_raus_s": 70,
-    "kerzen": 205
-   },
-   {
-    "mint": "4Z1HZqBwToghsFWHVB4LnF45w4VwbxLLKf71cZMopump",
-    "t_kauf": 1795283421,
-    "t_verkauf": 1795297827,
-    "sol_in": 0.0532,
-    "eigen": -0.0359,
-    "quelle": "gt",
-    "kopie": -0.0209,
-    "entry": 6.771789282640446e-06,
-    "exit": 6.866396519829497e-06,
-    "grund": "nach_verkauf",
-    "luecke_rein_s": 39,
-    "luecke_raus_s": 87,
-    "kerzen": 41
-   },
-   {
-    "mint": "CePEFHs1BZSiMhKhFVsSdCrg8pyDD8YoFCTqYBDrpump",
-    "t_kauf": 1795304434,
-    "t_verkauf": 1795318842,
-    "sol_in": 0.0516,
-    "eigen": -0.2076,
-    "quelle": "gt",
-    "kopie": -0.1079,
-    "entry": 1.5902135991315185e-06,
-    "exit": 1.4741071736685282e-06,
-    "grund": "nach_verkauf",
-    "luecke_rein_s": -34,
-    "luecke_raus_s": 102,
-    "kerzen": 11
-   },
-   {
-    "mint": "8xegBRcvNUMYTtxno5DnPLMMHRXQg9RrUVnQwEVppump",
-    "t_kauf": 1795316862,
-    "t_verkauf": 1795318092,
-    "sol_in": 0.0516,
-    "eigen": 0.3964,
-    "quelle": "gt",
-    "kopie": 0.2699,
-    "entry": 1.743892564029947e-05,
-    "exit": 2.275393450559187e-05,
-    "grund": "nach_verkauf",
-    "luecke_rein_s": -42,
-    "luecke_raus_s": 12,
-    "kerzen": 680
-   },
-   {
-    "mint": "7m2PBd3AxBaNC5q49Gy5Di6qf5mWofNtj491i9iFpump",
-    "t_kauf": 1795344391,
-    "t_verkauf": 1795344544,
-    "sol_in": 0.0515,
-    "eigen": -0.2339,
-    "quelle": "gt",
-    "kopie": -0.2294,
-    "entry": 4.718158979744362e-06,
-    "exit": 3.8004971539058793e-06,
-    "grund": "nach_verkauf",
-    "luecke_rein_s": -31,
-    "luecke_raus_s": 4,
-    "kerzen": 398
-   }
-  ],
-  "ohne_kurs": 24,
-  "kerzen_fehler": "[{\"message\": \"Your account has exceeded its usage limit for this billing period,",
-  "n": 6,
-  "grund": "nur 6 Trades mit Kursen",
-  "kosten": 0.03495,
-  "kosten_art": "jupiter"
+  "t": 1796086878.1889448,
+  "tx_tag": 28.9,
+  "status": "vorab_ok"
  },
  "SADWY55TzkbdnMAtQdcZWFtmCsjLrrLdZ5Sd7mkoPDd": {
   "t": 1795651881.0165114,
@@ -5173,8 +5043,8 @@
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
  "4JCSAmBTeWnEhunDWYUqfguoPFzh9DJ7vr59n1dg4yGQ": {
-  "t": 1795481786.2854733,
-  "tx_tag": 8.0,
+  "t": 1796086879.7358232,
+  "tx_tag": 8.8,
   "status": "vorab_ok"
  },
  "73K3hQdUpBFKPMCGmfVWM6vR6b7UNt1Ytfg5Lv5Dj7LS": {
@@ -7241,8 +7111,8 @@
   "grund": "589.0 Transaktionen je Tag (Schnelltest)"
  },
  "3pVqDdRLxpbWkWjRJJyLhRGosNWHujGJ5vfYHCbm48MB": {
-  "t": 1795481786.7917764,
-  "tx_tag": 60.5,
+  "t": 1796086880.2303455,
+  "tx_tag": 48.0,
   "status": "vorab_ok"
  },
  "5M16wmMWt81wZLuAKYrcXD6p2KWwsCgYsfKKGEGdmDy6": {
@@ -7626,10 +7496,9 @@
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
  "7iKDzsBrhY5745QwoS7s4TGr86pZsiUVGw6GrjsSgLLQ": {
-  "t": 1795481786.023732,
-  "tx_tag": 129.4,
-  "status": "bot",
-  "grund": "129.4 Transaktionen je Tag (Schnelltest)"
+  "t": 1796086879.4776263,
+  "status": "inaktiv",
+  "grund": "letzte Transaktion aelter als 3 Tage"
  },
  "87gp3Gv9zr3eRaTRHoWgQ54Mma4Adjbd3fNLWckoKUh2": {
   "t": 1795569381.389171,
@@ -7767,7 +7636,7 @@
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
  "2b95HZt8aV3CLrs2UxVqFqnvzDJprPXPHViFy7DeMAQm": {
-  "t": 1795481785.1241176,
+  "t": 1796086878.406293,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
@@ -8145,10 +8014,10 @@
   "grund": "184.4 Transaktionen je Tag (Schnelltest)"
  },
  "D8na6cgPt5ndncmzZJNyofVMeRnRBnsj5VWjznY4C7yt": {
-  "t": 1795481786.5775888,
-  "tx_tag": 268.8,
+  "t": 1796086879.9647233,
+  "tx_tag": 346.2,
   "status": "bot",
-  "grund": "268.8 Transaktionen je Tag (Schnelltest)"
+  "grund": "346.2 Transaktionen je Tag (Schnelltest)"
  },
  "GzqMvEa5t7CTA9StmDTsuAZvDqgz6EQCf7rkMf9iL7zj": {
   "t": 1796086280.949576,
@@ -8243,12 +8112,12 @@
   "grund": "207.9 Transaktionen je Tag (Schnelltest)"
  },
  "ATEpBSg3Xn3eiEkiWyBRLNoZj9EiEK8Drtiv6yZTLLXx": {
-  "t": 1795481784.9042623,
+  "t": 1796086877.963125,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
  "a9Cct2wpjn4vWSR4rsytxm1URyk6vTXo4RTqXFpjyvD": {
-  "t": 1795481785.357721,
+  "t": 1796086878.6723611,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
@@ -8270,9 +8139,10 @@
   "grund": "683.3 Transaktionen je Tag (Schnelltest)"
  },
  "soAhQtFANKGVYhhnvuB8KRcNkpuZzVRj2oJ6tMCXB8E": {
-  "t": 1795481785.590679,
-  "tx_tag": 46.2,
-  "status": "vorab_ok"
+  "t": 1796086878.9442654,
+  "tx_tag": 267.7,
+  "status": "bot",
+  "grund": "267.7 Transaktionen je Tag (Schnelltest)"
  },
  "C4BnkUv1L8eaGfLMV8rGEbdgwoxLxmD3YGKUCUzphwkY": {
   "t": 1795740746.090105,
@@ -8290,10 +8160,10 @@
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
  "ENNnLXPErU98iW1T7XyPwvxhq48SuxBMSZCgBaXRWcbS": {
-  "t": 1795481785.8071752,
-  "tx_tag": 164.3,
+  "t": 1796086879.2017457,
+  "tx_tag": 191.2,
   "status": "bot",
-  "grund": "164.3 Transaktionen je Tag (Schnelltest)"
+  "grund": "191.2 Transaktionen je Tag (Schnelltest)"
  },
  "E8WjJ2ce53j9tQtkfwyVH9UVYo4diBd4pkFFncio8xDm": {
   "t": 1793667697.8186219,
@@ -10584,10 +10454,10 @@
   "status": "vorab_ok"
  },
  "DGPk66NJFJgnmmy6ccc6HorB25jPfWGKi3zga2zFg5hk": {
-  "t": 1796086582.066713,
+  "t": 1796086877.4694595,
   "status": "vorab_ok",
   "grund": "Laufzeit - naechster Lauf versucht es erneut",
-  "fehlversuche": 1
+  "fehlversuche": 2
  },
  "FqJMNzzY1DHz2F1Pt6F7VqCxBWdu8cK2TbfTrYT9zQbT": {
   "t": 1795824680.986303,
@@ -12376,7 +12246,7 @@
   "grund": "338.3 Transaktionen je Tag (Schnelltest)"
  },
  "6FXAcvtCXbdxC9syLtnig2GKnukcctqKV3BT6yphkSFU": {
-  "t": 1795481787.2129822,
+  "t": 1796086880.7382054,
   "tx_tag": 1000.0,
   "status": "bot",
   "grund": "1000.0 Transaktionen je Tag (Schnelltest)"
@@ -15515,10 +15385,10 @@
   "grund": "209.4 Transaktionen je Tag (Schnelltest)"
  },
  "BC7cDUj9f2Ni4S69eBvGho6cVuEin548HQX1GzB3dDTw": {
-  "t": 1795481787.0045462,
-  "tx_tag": 281.7,
+  "t": 1796086880.4638574,
+  "tx_tag": 146.0,
   "status": "bot",
-  "grund": "281.7 Transaktionen je Tag (Schnelltest)"
+  "grund": "146.0 Transaktionen je Tag (Schnelltest)"
  },
  "DLGSw9uZjJiJBfLCHzq5WAawgFP5meHNShWMuLxDPNAY": {
   "t": 1796086279.2030778,
@@ -15538,7 +15408,7 @@
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
  "5ZtzVYRuF7sEhot31S68xHRCKDMkDdFtTp1iujTRjowV": {
-  "t": 1795481784.6948786,
+  "t": 1796086877.70858,
   "tx_tag": 1000.0,
   "status": "bot",
   "grund": "1000.0 Transaktionen je Tag (Schnelltest)"
@@ -17871,9 +17741,10 @@
   "grund": "112.4 Transaktionen je Tag (Schnelltest)"
  },
  "2zA5XfzHyAgK1HX7v4n8naEbhvfpZvFcgUK1CVKPmxBo": {
-  "t": 1795481489.223989,
-  "status": "inaktiv",
-  "grund": "letzte Transaktion aelter als 3 Tage"
+  "t": 1796086880.9615486,
+  "tx_tag": 732.3,
+  "status": "bot",
+  "grund": "732.3 Transaktionen je Tag (Schnelltest)"
  },
  "2zWugxWXD2AXCAV1B22Q4FfT6XnbQdv3X8EdECTLqrDt": {
   "t": 1795483588.9078777,
