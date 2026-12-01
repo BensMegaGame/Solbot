@@ -6404,10 +6404,6 @@
  ],
  "equity": [
   {
-   "t": "2026-11-14T04:21:44Z",
-   "v": 277.05
-  },
-  {
    "t": "2026-11-14T04:26:44Z",
    "v": 277.05
   },
@@ -26402,6 +26398,10 @@
   {
    "t": "2026-12-01T12:56:13Z",
    "v": 2.45
+  },
+  {
+   "t": "2026-12-01T13:01:11Z",
+   "v": 2.45
   }
  ],
  "started": "2026-11-03T09:11:31Z",
@@ -26430,21 +26430,19 @@
   }
  },
  "coverage": {
-  "t": "2026-12-01T12:56:13Z",
+  "t": "2026-12-01T13:01:11Z",
   "kandidaten": 14,
   "pfade": 55,
-  "kurse": 37,
-  "von": 49,
-  "fruehkaeufer_neu": 1,
+  "kurse": 35,
+  "von": 47,
+  "fruehkaeufer_neu": 0,
   "fruehkaeufer_fehler": 0,
-  "weg": {
-   "codex": 1
-  },
+  "weg": {},
   "coins_mit_fruehkaeufern": 1336,
   "coins_ausgewertet": 1278,
   "credits_heute": 4242,
   "codex_heute": 79,
-  "spaet_neu": 1,
+  "spaet_neu": 0,
   "coins_mit_spaeten": 1154,
   "spaet_fehler": null,
   "codex_ohne_filter": false,
@@ -26457,11 +26455,11 @@
    "copy": 0,
    "kandidaten": 0,
    "kurse": 3,
-   "fruehkaeufer": 4,
-   "spaete_kaeufer": 4,
-   "jupiter": 4,
-   "stufe2": 5,
-   "gesamt": 5
+   "fruehkaeufer": 3,
+   "spaete_kaeufer": 3,
+   "jupiter": 3,
+   "stufe2": 3,
+   "gesamt": 4
   },
   "warteschlange": 714,
   "copy_credits_heute": 0,
