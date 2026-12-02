@@ -1,5 +1,5 @@
 {
- "cash": 96.6438789960642,
+ "cash": 19.748812171471855,
  "positions": {
   "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": {
    "sym": "ACT",
@@ -16,10 +16,20 @@
    "qty": 10597.5796,
    "cost": 79.26093428143507,
    "opened": "2026-12-01T11:06:07Z",
-   "peak": 0.007825,
+   "peak": 0.007835,
    "entry": 0.007479154417621461,
-   "cur_price": 0.007825,
-   "mark": 0.007825
+   "cur_price": 0.007835,
+   "mark": 0.007835
+  },
+  "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": {
+   "sym": "VINE",
+   "qty": 9364.645816,
+   "cost": 76.89506682459235,
+   "opened": "2026-12-02T02:36:16Z",
+   "peak": 0.008165,
+   "entry": 0.008211209300966086,
+   "cur_price": 0.008165,
+   "mark": 0.008165
   }
  },
  "trades": [
@@ -2866,13 +2876,21 @@
    "slip": 0.0117,
    "quote": "jup",
    "reason": "stop"
+  },
+  {
+   "t": "2026-12-02T02:36:16Z",
+   "side": "buy",
+   "sym": "VINE",
+   "addr": "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump",
+   "price": 0.008165,
+   "fill": 0.008211209301,
+   "usd": 76.9,
+   "slip": 0.0061,
+   "quote": "jup",
+   "reason": "dip 24h -10% (SOL -2%) 1h +0.5%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-14T17:56:22Z",
-   "v": 284.24
-  },
   {
    "t": "2026-11-14T18:01:22Z",
    "v": 283.94
@@ -22868,6 +22886,10 @@
   {
    "t": "2026-12-02T02:31:21Z",
    "v": 256.25
+  },
+  {
+   "t": "2026-12-02T02:36:16Z",
+   "v": 255.92
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -22875,12 +22897,12 @@
  "strategy": "dip_weites_netz",
  "universe_n": 150,
  "coverage": {
-  "t": "2026-12-02T02:31:21Z",
+  "t": "2026-12-02T02:36:16Z",
   "kurse": 126,
   "von": 150,
   "ohne_pool": 80,
   "sol": true,
-  "kandidaten": 0
+  "kandidaten": 1
  },
  "verkauft_am": {
   "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1795939568.7233777,
