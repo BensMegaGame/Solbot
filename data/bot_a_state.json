@@ -1,17 +1,6 @@
 {
- "cash": 30.880869941112053,
- "positions": {
-  "5qaP7oKUqKffwwo5DaEqDoTtsBLMpdbQTxEkCDaTpump": {
-   "sym": "Max",
-   "qty": 87872.610172,
-   "cost": 50.02,
-   "opened": "2026-11-22T13:45:07Z",
-   "peak": 0.0006025,
-   "entry": 0.0005692331194224446,
-   "cur_price": 0.0003219,
-   "mark": 0.0003219
-  }
- },
+ "cash": 58.85365094111205,
+ "positions": {},
  "trades": [
   {
    "t": "2026-09-10T18:51:47Z",
@@ -5131,13 +5120,24 @@
    "slip": 0.0026,
    "quote": "jup",
    "reason": "stop"
+  },
+  {
+   "t": "2026-12-02T13:50:01Z",
+   "side": "sell",
+   "sym": "Max",
+   "addr": "5qaP7oKUqKffwwo5DaEqDoTtsBLMpdbQTxEkCDaTpump",
+   "price": 0.0003219,
+   "usd": 27.97,
+   "pnl": -22.05,
+   "peak_x": 1.058,
+   "held_h": 240.1,
+   "frac": 1.0,
+   "slip": 0.0179,
+   "quote": "jup",
+   "reason": "time"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-15T05:01:09Z",
-   "v": 325.75
-  },
   {
    "t": "2026-11-15T05:06:08Z",
    "v": 317.35
@@ -25133,16 +25133,17 @@
   {
    "t": "2026-12-02T13:45:44Z",
    "v": 59.17
+  },
+  {
+   "t": "2026-12-02T13:50:45Z",
+   "v": 58.85
   }
  ],
  "started": "2026-09-10T17:17:16Z",
  "verkauft_am": {
-  "9HFUEab7sompLDPTAaTGkryMNGbtBaFMhHMVpJEBpump": 1795255503.563523,
-  "4Ye6Y6Vaic8cyPdfW2f9PcLhXkysBtSmV84G8X7spump": 1795293302.9512522,
-  "Fn95NtGXWPaJXc4N5y9rVkUq1NwZbjBNJzPVvNRLpump": 1795305003.392241,
-  "Jd3NCawdFiDNWpLiTtsMqoeoBMjC1ZQMrMScRVzpump": 1795506904.319689,
   "9cmXfuC26anZtH9AUWVzpUxU1UJ7PPogYxftYTepump": 1795643402.4576507,
   "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1795767003.9885795,
-  "8rjgC1GsBo4fwuXjq7Hy12SAFxgFxbtSJJSFBYkVpump": 1795849503.67438
+  "8rjgC1GsBo4fwuXjq7Hy12SAFxgFxbtSJJSFBYkVpump": 1795849503.67438,
+  "5qaP7oKUqKffwwo5DaEqDoTtsBLMpdbQTxEkCDaTpump": 1796219401.9262505
  }
 }
