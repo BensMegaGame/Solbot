@@ -409,7 +409,7 @@
   "grund": "1000.0 Transaktionen je Tag (Schnelltest)"
  },
  "4Z71k6f7KgmRZnN5pHjncJhMyNaDTEASxUAymBpiQSqb": {
-  "t": 1795565482.8592093,
+  "t": 1796170286.4793975,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
@@ -543,9 +543,15 @@
   "grund": "> 5000 Transaktionen in 14 Tagen"
  },
  "5aLY85pyxiuX3fd4RgM3Yc1e3MAL6b7UgaZz6MS3JUfG": {
-  "t": 1795565186.8481317,
-  "status": "inaktiv",
-  "grund": "letzte Transaktion aelter als 3 Tage"
+  "t": 1796170289.9694645,
+  "tx_tag": 2.0,
+  "letzte": 1796137423,
+  "trades": 0,
+  "geschlossen": 0,
+  "liegen_gelassen": 0,
+  "halte_min": null,
+  "status": "zu_wenig",
+  "grund": "nur 0 Trades in 14 Tagen"
  },
  "Ar2Y6o1QmrRAskjii1cRfijeKugHH13ycxW5cd7rro1x": {
   "t": 1795910783.1723523,
@@ -703,7 +709,7 @@
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
  "3b1XA62Bg5K91javHhR2p5GX3RV6mtUFk5FBS31CUkgy": {
-  "t": 1795565187.279131,
+  "t": 1796170288.4844115,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
@@ -725,7 +731,7 @@
   "grund": "243.2 Transaktionen je Tag (Schnelltest)"
  },
  "3gysjftzWxsHEQhVHukFdJtZfe6Rr1SQx8TCADrcy6kS": {
-  "t": 1795565483.49585,
+  "t": 1796170286.97001,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
@@ -736,18 +742,18 @@
   "grund": "1000.0 Transaktionen je Tag (Schnelltest)"
  },
  "EDXC94LZK8GomcNxQgWWZhfLWihSJ8U9tRQTWGT6UFU8": {
-  "t": 1795565483.9306073,
-  "tx_tag": 749.9,
+  "t": 1796170287.2431672,
+  "tx_tag": 126.6,
   "status": "bot",
-  "grund": "749.9 Transaktionen je Tag (Schnelltest)"
+  "grund": "126.6 Transaktionen je Tag (Schnelltest)"
  },
  "B7o1CskeweEiJY34GhQXvc79TsywVHzoBebrUx2WhE17": {
-  "t": 1795565484.4113,
+  "t": 1796170287.7739613,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
  "Bcn2qwBC6nqnD2FcXxHjGNeQaWjqghwJcGFnQJHbej91": {
-  "t": 1795565484.1908972,
+  "t": 1796170287.5040212,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
@@ -1088,10 +1094,10 @@
   "grund": "156.3 Transaktionen je Tag (Schnelltest)"
  },
  "7a4XEWA6utPnJSrBBMPkSVVaNTcWhkheocX2koBz85Fc": {
-  "t": 1795565187.067113,
-  "tx_tag": 1000.0,
+  "t": 1796170288.2220275,
+  "tx_tag": 614.7,
   "status": "bot",
-  "grund": "1000.0 Transaktionen je Tag (Schnelltest)"
+  "grund": "614.7 Transaktionen je Tag (Schnelltest)"
  },
  "DZbgq3yE3r41EFszV3XastvyS8j8QnmNT37nsq7sxR66": {
   "t": 1795651881.7246952,
@@ -1415,8 +1421,8 @@
   "status": "vorab_ok"
  },
  "NigGawj62V6NULbE97Y6MfW5xtVHGLx29Za5XmMY6c9": {
-  "t": 1795565187.8106694,
-  "tx_tag": 75.5,
+  "t": 1796170288.9356086,
+  "tx_tag": 21.9,
   "status": "vorab_ok"
  },
  "Hfj9ta1qSakGGWzXCz2U34sXKsyqFvJRdWM2dhyzQTuS": {
@@ -4794,7 +4800,7 @@
   "status": "vorab_ok"
  },
  "7H3dRfsWSMzYrgvuEdduwwfMZUJtqzm3YhhjS41178iR": {
-  "t": 1795565187.5844178,
+  "t": 1796170288.7184982,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
@@ -5568,10 +5574,10 @@
   "status": "vorab_ok"
  },
  "DYcbufRgaivCGPnD4uEvbH9zXcaTwy3PHcjk18nzw2rP": {
-  "t": 1795565188.2630777,
-  "tx_tag": 235.4,
+  "t": 1796170289.482415,
+  "tx_tag": 192.2,
   "status": "bot",
-  "grund": "235.4 Transaktionen je Tag (Schnelltest)"
+  "grund": "192.2 Transaktionen je Tag (Schnelltest)"
  },
  "D9AJbWjmhFCsjSpKB6VvsGg4mBskwMHWEnznCKX87Zb7": {
   "t": 1793406403.3785005,
@@ -12580,10 +12586,9 @@
   "status": "vorab_ok"
  },
  "ABbi258TFMx6dRgTH4cFpAVSyJX7BWi7Myw4nu1uy7W2": {
-  "t": 1795565483.2903194,
-  "tx_tag": 740.1,
-  "status": "bot",
-  "grund": "740.1 Transaktionen je Tag (Schnelltest)"
+  "t": 1796170286.7437594,
+  "status": "inaktiv",
+  "grund": "letzte Transaktion aelter als 3 Tage"
  },
  "BXGo9i9bWJPBNyjpfhjGF8NdYaJLeZvmhNsCLZLxZLxD": {
   "t": 1795565486.043687,
@@ -12609,9 +12614,7 @@
   "grund": "203.5 Transaktionen je Tag (Schnelltest)"
  },
  "G8xsXadFYDrjqxbzaj7TXFsAzKPEuY6gXy9sDcf3DkR1": {
-  "t": 1795565190.3966937,
-  "tx_tag": 44.9,
-  "letzte": 1795294961,
+  "t": 1796170288.005336,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
@@ -15925,7 +15928,7 @@
   "grund": "189.8 Transaktionen je Tag (Schnelltest)"
  },
  "FE8V5BTQpEhpjKvy4MPWGXFCWw4NveGURBDJaS9tssQT": {
-  "t": 1795565188.4713938,
+  "t": 1796170289.75044,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
@@ -16007,7 +16010,7 @@
   "status": "vorab_ok"
  },
  "4UcXw7wcK7HjnFYYnmjzLiizUj2MGJXGJaA9KzVa7m3E": {
-  "t": 1795565188.0333445,
+  "t": 1796170289.220249,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
