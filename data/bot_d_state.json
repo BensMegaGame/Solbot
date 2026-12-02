@@ -6404,10 +6404,6 @@
  ],
  "equity": [
   {
-   "t": "2026-11-14T16:31:38Z",
-   "v": 255.56
-  },
-  {
    "t": "2026-11-14T16:36:38Z",
    "v": 255.56
   },
@@ -26402,6 +26398,10 @@
   {
    "t": "2026-12-02T01:10:02Z",
    "v": 2.45
+  },
+  {
+   "t": "2026-12-02T01:15:09Z",
+   "v": 2.45
   }
  ],
  "started": "2026-11-03T09:11:31Z",
@@ -26430,38 +26430,40 @@
   }
  },
  "coverage": {
-  "t": "2026-12-02T01:10:02Z",
-  "kandidaten": 14,
-  "pfade": 65,
-  "kurse": 38,
-  "von": 58,
-  "fruehkaeufer_neu": 0,
+  "t": "2026-12-02T01:15:09Z",
+  "kandidaten": 13,
+  "pfade": 66,
+  "kurse": 39,
+  "von": 60,
+  "fruehkaeufer_neu": 1,
   "fruehkaeufer_fehler": 0,
-  "weg": {},
-  "coins_mit_fruehkaeufern": 1343,
+  "weg": {
+   "codex": 1
+  },
+  "coins_mit_fruehkaeufern": 1344,
   "coins_ausgewertet": 1278,
-  "credits_heute": 2979,
-  "codex_heute": 1,
-  "spaet_neu": 0,
-  "coins_mit_spaeten": 1159,
+  "credits_heute": 3254,
+  "codex_heute": 4,
+  "spaet_neu": 1,
+  "coins_mit_spaeten": 1160,
   "spaet_fehler": null,
   "codex_ohne_filter": false,
   "kandidaten_wallets": 3205,
   "wallets_geprueft": 2984,
   "wallets_bestanden": 0,
   "copy_liste": 0,
-  "helius_wallet_heute": 2944,
+  "helius_wallet_heute": 3219,
   "laufzeit_s": {
    "copy": 0,
    "kandidaten": 0,
    "kurse": 3,
-   "fruehkaeufer": 3,
-   "spaete_kaeufer": 3,
-   "jupiter": 3,
-   "stufe2": 219,
-   "gesamt": 220
+   "fruehkaeufer": 4,
+   "spaete_kaeufer": 5,
+   "jupiter": 5,
+   "stufe2": 215,
+   "gesamt": 215
   },
-  "warteschlange": 718,
+  "warteschlange": 719,
   "copy_credits_heute": 0,
   "copy_wallets": []
  },
