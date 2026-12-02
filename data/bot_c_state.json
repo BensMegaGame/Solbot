@@ -1,5 +1,5 @@
 {
- "cash": 27.180376996064197,
+ "cash": 96.6438789960642,
  "positions": {
   "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": {
    "sym": "ACT",
@@ -8,8 +8,8 @@
    "opened": "2026-11-30T16:46:04Z",
    "peak": 0.007248,
    "entry": 0.007115169975196276,
-   "cur_price": 0.006951,
-   "mark": 0.006951
+   "cur_price": 0.006948,
+   "mark": 0.006948
   },
   "74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": {
    "sym": "SWARMS",
@@ -18,18 +18,8 @@
    "opened": "2026-12-01T11:06:07Z",
    "peak": 0.007815,
    "entry": 0.007479154417621461,
-   "cur_price": 0.007654,
-   "mark": 0.007654
-  },
-  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": {
-   "sym": "CBUCKS",
-   "qty": 13837.785936,
-   "cost": 78.87029488184437,
-   "opened": "2026-12-01T22:31:15Z",
-   "peak": 0.005823,
-   "entry": 0.005699632531289388,
-   "cur_price": 0.005279,
-   "mark": 0.005279
+   "cur_price": 0.007672,
+   "mark": 0.007672
   }
  },
  "trades": [
@@ -2861,13 +2851,24 @@
    "slip": 0.0011,
    "quote": "jup",
    "reason": "dip 24h -11% (SOL +2%) 1h -1.1%"
+  },
+  {
+   "t": "2026-12-02T01:46:19Z",
+   "side": "sell",
+   "sym": "CBUCKS",
+   "addr": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+   "price": 0.005052,
+   "usd": 69.46,
+   "pnl": -9.41,
+   "peak_x": 1.022,
+   "held_h": 3.3,
+   "frac": 1.0,
+   "slip": 0.0117,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-14T17:06:27Z",
-   "v": 282.49
-  },
   {
    "t": "2026-11-14T17:11:26Z",
    "v": 282.49
@@ -22863,6 +22864,10 @@
   {
    "t": "2026-12-02T01:41:26Z",
    "v": 257.56
+  },
+  {
+   "t": "2026-12-02T01:46:19Z",
+   "v": 254.14
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -22870,11 +22875,11 @@
  "strategy": "dip_weites_netz",
  "universe_n": 150,
  "coverage": {
-  "t": "2026-12-02T01:41:26Z",
+  "t": "2026-12-02T01:46:19Z",
   "kurse": 126,
   "von": 150,
   "ohne_pool": 80,
-  "sol": true,
+  "sol": false,
   "kandidaten": 0
  },
  "verkauft_am": {
@@ -22883,7 +22888,7 @@
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1795996264.3280926,
   "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 1795854370.520768,
   "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796162477.7498186,
-  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1796063461.1434178,
+  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1796175979.0081272,
   "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr": 1796032559.6881182
  }
 }
