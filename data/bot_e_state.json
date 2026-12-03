@@ -1,17 +1,6 @@
 {
- "cash": 137.19090702309273,
+ "cash": 243.85259602309276,
  "positions": {
-  "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": {
-   "sym": "TROLL",
-   "qty": 4987.846237,
-   "cost": 96.76140809772467,
-   "opened": "2026-12-03T07:16:14Z",
-   "peak": 0.02298,
-   "entry": 0.019399436851109304,
-   "mark": 0.02174,
-   "cur_price": 0.02174,
-   "tp1": true
-  },
   "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump": {
    "sym": "ALCH",
    "qty": 8431.826948,
@@ -19,8 +8,8 @@
    "opened": "2026-12-03T17:16:22Z",
    "peak": 0.02438,
    "entry": 0.024245239219094848,
-   "mark": 0.02416,
-   "cur_price": 0.02416
+   "mark": 0.02394,
+   "cur_price": 0.02394
   }
  },
  "trades": [
@@ -2102,13 +2091,24 @@
    "slip": 0.0,
    "quote": "jup",
    "reason": "dip 24h -18% (SOL -6%) 1h -0.4%"
+  },
+  {
+   "t": "2026-12-03T18:06:39Z",
+   "side": "sell",
+   "sym": "TROLL",
+   "addr": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+   "price": 0.02151,
+   "usd": 106.66,
+   "pnl": 9.9,
+   "peak_x": 1.185,
+   "held_h": 10.8,
+   "frac": 1.0,
+   "slip": 0.0054,
+   "quote": "jup",
+   "reason": "trail"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-16T09:26:35Z",
-   "v": 587.21
-  },
   {
    "t": "2026-11-16T09:31:31Z",
    "v": 587.5
@@ -22104,13 +22104,17 @@
   {
    "t": "2026-12-03T18:01:30Z",
    "v": 449.34
+  },
+  {
+   "t": "2026-12-03T18:06:39Z",
+   "v": 445.71
   }
  ],
  "started": "2026-09-16T16:55:59Z",
  "strategy": "largecap_dip",
  "universe_n": 49,
  "coverage": {
-  "t": "2026-12-03T18:01:30Z",
+  "t": "2026-12-03T18:06:39Z",
   "kurse": 49,
   "von": 49,
   "sol": true
@@ -22119,6 +22123,7 @@
   "CREDBHvVqREBCAxMihzr8D1nepHMr2gmQoZWpmgGmeta": 1795910992.7256763,
   "FjPKUGnF5zBpdEv18gT8FJCtxh3MKrFkoeYekgYr1win": 1796304378.6391397,
   "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m": 1796277368.8967717,
-  "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796318179.642904
+  "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796318179.642904,
+  "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": 1796321199.4303102
  }
 }
