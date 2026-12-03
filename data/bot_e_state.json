@@ -1,5 +1,5 @@
 {
- "cash": 43.79406119962101,
+ "cash": 165.03947719962102,
  "positions": {
   "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump": {
    "sym": "ALCH",
@@ -8,18 +8,19 @@
    "opened": "2026-12-03T17:16:22Z",
    "peak": 0.02438,
    "entry": 0.024245239219094848,
-   "mark": 0.0232,
-   "cur_price": 0.0232
+   "mark": 0.02366,
+   "cur_price": 0.02366
   },
   "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": {
    "sym": "ANSEM",
-   "qty": 12430.052638,
-   "cost": 200.05853482347175,
+   "qty": 6215.026319,
+   "cost": 100.02926741173587,
    "opened": "2026-12-03T19:16:25Z",
-   "peak": 0.01676,
+   "peak": 0.01946,
    "entry": 0.01609474558553931,
-   "mark": 0.01675,
-   "cur_price": 0.01675
+   "mark": 0.01946,
+   "cur_price": 0.01946,
+   "tp1": true
   }
  },
  "trades": [
@@ -2128,13 +2129,24 @@
    "slip": 0.0008,
    "quote": "jup",
    "reason": "dip 24h -18% (SOL -7%) 1h +1.1%"
+  },
+  {
+   "t": "2026-12-03T20:16:18Z",
+   "side": "sell",
+   "sym": "ANSEM",
+   "addr": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+   "price": 0.01946,
+   "usd": 121.25,
+   "pnl": 21.22,
+   "peak_x": 1.209,
+   "held_h": 1.0,
+   "frac": 0.5,
+   "slip": 0.0,
+   "quote": "jup",
+   "reason": "tp1"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-16T11:36:30Z",
-   "v": 588.52
-  },
   {
    "t": "2026-11-16T11:41:33Z",
    "v": 588.16
@@ -22130,13 +22142,17 @@
   {
    "t": "2026-12-03T20:11:19Z",
    "v": 447.62
+  },
+  {
+   "t": "2026-12-03T20:16:21Z",
+   "v": 485.48
   }
  ],
  "started": "2026-09-16T16:55:59Z",
  "strategy": "largecap_dip",
  "universe_n": 49,
  "coverage": {
-  "t": "2026-12-03T20:11:19Z",
+  "t": "2026-12-03T20:16:21Z",
   "kurse": 49,
   "von": 49,
   "sol": true
