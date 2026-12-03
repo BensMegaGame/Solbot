@@ -806,9 +806,10 @@
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
  "7fdyE3wYyWcjhuLET5jX4TJWzsYum3AC32gakS1bTTSh": {
-  "t": 1795652186.7057328,
-  "status": "inaktiv",
-  "grund": "letzte Transaktion aelter als 3 Tage"
+  "t": 1796257284.9614747,
+  "tx_tag": 454.3,
+  "status": "bot",
+  "grund": "454.3 Transaktionen je Tag (Schnelltest)"
  },
  "69mqMvpdo7FAFfRF934KHGWM1sdsFCFRkUhRtoSiGxuP": {
   "t": 1795653384.7000399,
@@ -944,7 +945,7 @@
   "grund": "1000.0 Transaktionen je Tag (Schnelltest)"
  },
  "6Nn8eqymtTsysUtbgQtZ59edRiRb16hkhHgHQC6Bha1V": {
-  "t": 1795652186.9737473,
+  "t": 1796257285.2255328,
   "tx_tag": 1000.0,
   "status": "bot",
   "grund": "1000.0 Transaktionen je Tag (Schnelltest)"
@@ -1038,10 +1039,10 @@
   "status": "vorab_ok"
  },
  "SADWY55TzkbdnMAtQdcZWFtmCsjLrrLdZ5Sd7mkoPDd": {
-  "t": 1796256986.308643,
-  "status": "vorab_ok",
+  "t": 1796257284.4667306,
+  "status": "fehler",
   "grund": "Laufzeit - naechster Lauf versucht es erneut",
-  "fehlversuche": 2
+  "fehlversuche": 3
  },
  "3KcPSJ8ouE7H1feoWHmhDwXhLnXhpxP6R6713uytFmBM": {
   "t": 1796256685.8620462,
@@ -1060,7 +1061,7 @@
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
  "33NW9Zimwo9cVcgiPmrySR4B2UFF8SprTN88ratTWA87": {
-  "t": 1795652187.2083435,
+  "t": 1796257285.4414287,
   "tx_tag": 1000.0,
   "status": "bot",
   "grund": "1000.0 Transaktionen je Tag (Schnelltest)"
@@ -1492,16 +1493,9 @@
   "grund": "verkauft typisch nach 3.0 min"
  },
  "Hz8nhos58ymRCuduX7NuHYCpkL59XND1aR79Z7Lwa3en": {
-  "t": 1795652187.8796384,
-  "tx_tag": 21.8,
-  "letzte": 1795616196,
-  "trades": 93,
-  "geschlossen": 86,
-  "liegen_gelassen": 5,
-  "eigen_schnitt": -0.087,
-  "halte_min": 4.1,
-  "status": "zu_schnell",
-  "grund": "verkauft typisch nach 4.1 min"
+  "t": 1796257284.4669797,
+  "tx_tag": 11.0,
+  "status": "vorab_ok"
  },
  "ArB1vFG6doHSAvp5ktpcpiuJbwAC15bxQtfwENiujJ8G": {
   "t": 1795654888.1499074,
@@ -1664,7 +1658,7 @@
   "grund": "769.1 Transaktionen je Tag (Schnelltest)"
  },
  "HxcSLsbxTmk6BrptmeudqnQaCZUAySzrtMvn3N7NxJS7": {
-  "t": 1795652186.442986,
+  "t": 1796257284.6900156,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
@@ -3445,7 +3439,7 @@
   "status": "vorab_ok"
  },
  "CaAEN3Mbmd6i3h79FiMHfFYHeqrNZbKgaMZAYUgNrmGJ": {
-  "t": 1795652187.4305074,
+  "t": 1796257285.698718,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
