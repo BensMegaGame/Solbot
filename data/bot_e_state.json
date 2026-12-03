@@ -1,5 +1,5 @@
 {
- "cash": 165.03947719962102,
+ "cash": 64.02832036975553,
  "positions": {
   "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump": {
    "sym": "ALCH",
@@ -8,19 +8,18 @@
    "opened": "2026-12-03T17:16:22Z",
    "peak": 0.02438,
    "entry": 0.024245239219094848,
-   "mark": 0.02346,
-   "cur_price": 0.02346
+   "mark": 0.0233,
+   "cur_price": 0.0233
   },
-  "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": {
-   "sym": "ANSEM",
-   "qty": 6215.026319,
-   "cost": 100.02926741173587,
-   "opened": "2026-12-03T19:16:25Z",
-   "peak": 0.01946,
-   "entry": 0.01609474558553931,
-   "mark": 0.01834,
-   "cur_price": 0.01834,
-   "tp1": true
+  "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": {
+   "sym": "TROLL",
+   "qty": 10139.965333,
+   "cost": 214.2682568298655,
+   "opened": "2026-12-03T20:31:23Z",
+   "peak": 0.02108,
+   "entry": 0.021131064041465742,
+   "no_quote_since": "2026-12-03T20:31:23Z",
+   "mark": 0.0
   }
  },
  "trades": [
@@ -2144,13 +2143,36 @@
    "slip": 0.0,
    "quote": "jup",
    "reason": "tp1"
+  },
+  {
+   "t": "2026-12-03T20:31:20Z",
+   "side": "sell",
+   "sym": "ANSEM",
+   "addr": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+   "price": 0.01795,
+   "usd": 113.26,
+   "pnl": 13.23,
+   "peak_x": 1.209,
+   "held_h": 1.2,
+   "frac": 1.0,
+   "slip": 0.0003,
+   "quote": "jup",
+   "reason": "trail"
+  },
+  {
+   "t": "2026-12-03T20:31:23Z",
+   "side": "buy",
+   "sym": "TROLL",
+   "addr": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+   "price": 0.02108,
+   "fill": 0.021131064041,
+   "usd": 214.27,
+   "slip": 0.0005,
+   "quote": "jup",
+   "reason": "dip 24h -14% (SOL -7%) 1h +0.4%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-16T11:51:30Z",
-   "v": 588.31
-  },
   {
    "t": "2026-11-16T11:56:30Z",
    "v": 587.38
@@ -22146,13 +22168,17 @@
   {
    "t": "2026-12-03T20:26:21Z",
    "v": 476.83
+  },
+  {
+   "t": "2026-12-03T20:31:23Z",
+   "v": 260.49
   }
  ],
  "started": "2026-09-16T16:55:59Z",
  "strategy": "largecap_dip",
  "universe_n": 49,
  "coverage": {
-  "t": "2026-12-03T20:26:21Z",
+  "t": "2026-12-03T20:31:23Z",
   "kurse": 49,
   "von": 49,
   "sol": true
@@ -22161,7 +22187,7 @@
   "CREDBHvVqREBCAxMihzr8D1nepHMr2gmQoZWpmgGmeta": 1795910992.7256763,
   "FjPKUGnF5zBpdEv18gT8FJCtxh3MKrFkoeYekgYr1win": 1796304378.6391397,
   "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m": 1796277368.8967717,
-  "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796318179.642904,
+  "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796329880.7803383,
   "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": 1796321199.4303102
  }
 }
