@@ -1,5 +1,5 @@
 {
- "cash": 232.23499482992966,
+ "cash": 38.712178634480324,
  "positions": {
   "FjPKUGnF5zBpdEv18gT8FJCtxh3MKrFkoeYekgYr1win": {
    "sym": "1WIN",
@@ -8,8 +8,18 @@
    "opened": "2026-12-01T01:08:35Z",
    "peak": 0.03929,
    "entry": 0.03818617259908691,
-   "mark": 0.03686,
-   "cur_price": 0.03686
+   "mark": 0.03693,
+   "cur_price": 0.03693
+  },
+  "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": {
+   "sym": "TROLL",
+   "qty": 9975.692474,
+   "cost": 193.52281619544934,
+   "opened": "2026-12-03T07:16:14Z",
+   "peak": 0.01928,
+   "entry": 0.019399436851109304,
+   "no_quote_since": "2026-12-03T07:16:14Z",
+   "mark": 0.0
   }
  },
  "trades": [
@@ -2010,13 +2020,21 @@
    "slip": 0.001,
    "quote": "jup",
    "reason": "stop"
+  },
+  {
+   "t": "2026-12-03T07:16:14Z",
+   "side": "buy",
+   "sym": "TROLL",
+   "addr": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+   "price": 0.01928,
+   "fill": 0.019399436851,
+   "usd": 193.52,
+   "slip": 0.0,
+   "quote": "jup",
+   "reason": "dip 24h -14% (SOL -7%) 1h +2.1%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-15T22:36:36Z",
-   "v": 557.97
-  },
   {
    "t": "2026-11-15T22:41:36Z",
    "v": 557.23
@@ -22012,13 +22030,17 @@
   {
    "t": "2026-12-03T07:11:06Z",
    "v": 430.01
+  },
+  {
+   "t": "2026-12-03T07:16:14Z",
+   "v": 236.86
   }
  ],
  "started": "2026-09-16T16:55:59Z",
  "strategy": "largecap_dip",
  "universe_n": 41,
  "coverage": {
-  "t": "2026-12-03T07:11:06Z",
+  "t": "2026-12-03T07:16:14Z",
   "kurse": 41,
   "von": 41,
   "sol": true
