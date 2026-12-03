@@ -1,15 +1,16 @@
 {
- "cash": 31.164353431363168,
+ "cash": 144.10528343136318,
  "positions": {
   "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": {
    "sym": "TROLL",
-   "qty": 9975.692474,
-   "cost": 193.52281619544934,
+   "qty": 4987.846237,
+   "cost": 96.76140809772467,
    "opened": "2026-12-03T07:16:14Z",
-   "peak": 0.0222,
+   "peak": 0.02249,
    "entry": 0.019399436851109304,
-   "mark": 0.0222,
-   "cur_price": 0.0222
+   "mark": 0.02249,
+   "cur_price": 0.02249,
+   "tp1": true
   },
   "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": {
    "sym": "ANSEM",
@@ -18,8 +19,8 @@
    "opened": "2026-12-03T13:26:26Z",
    "peak": 0.01729,
    "entry": 0.015386353530847413,
-   "mark": 0.01717,
-   "cur_price": 0.01717
+   "mark": 0.01725,
+   "cur_price": 0.01725
   }
  },
  "trades": [
@@ -2059,13 +2060,24 @@
    "slip": 0.0044,
    "quote": "jup",
    "reason": "dip 24h -23% (SOL -12%) 1h -1.2%"
+  },
+  {
+   "t": "2026-12-03T15:21:13Z",
+   "side": "sell",
+   "sym": "TROLL",
+   "addr": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+   "price": 0.02249,
+   "usd": 112.94,
+   "pnl": 16.18,
+   "peak_x": 1.159,
+   "held_h": 8.1,
+   "frac": 0.5,
+   "slip": 0.0,
+   "quote": "jup",
+   "reason": "tp1"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-16T06:41:41Z",
-   "v": 585.1
-  },
   {
    "t": "2026-11-16T06:46:42Z",
    "v": 585.49
@@ -22061,13 +22073,17 @@
   {
    "t": "2026-12-03T15:16:21Z",
    "v": 463.01
+  },
+  {
+   "t": "2026-12-03T15:21:15Z",
+   "v": 467.65
   }
  ],
  "started": "2026-09-16T16:55:59Z",
  "strategy": "largecap_dip",
  "universe_n": 49,
  "coverage": {
-  "t": "2026-12-03T15:16:21Z",
+  "t": "2026-12-03T15:21:15Z",
   "kurse": 49,
   "von": 49,
   "sol": true
