@@ -1,5 +1,5 @@
 {
- "cash": 167.87766082003034,
+ "cash": 96.42773935913264,
  "positions": {
   "Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump": {
    "sym": "BUTTCOIN",
@@ -8,8 +8,18 @@
    "opened": "2026-12-03T10:26:04Z",
    "peak": 0.00447,
    "entry": 0.004439183166884325,
-   "cur_price": 0.004331,
-   "mark": 0.004331
+   "cur_price": 0.004307,
+   "mark": 0.004307
+  },
+  "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": {
+   "sym": "BATON",
+   "qty": 18239.151114,
+   "cost": 71.4499214608977,
+   "opened": "2026-12-03T11:06:04Z",
+   "peak": 0.003899,
+   "entry": 0.0039173929211022435,
+   "cur_price": 0.003899,
+   "mark": 0.003899
   }
  },
  "trades": [
@@ -2925,13 +2935,21 @@
    "slip": 0.0043,
    "quote": "jup",
    "reason": "dip 24h -20% (SOL -9%) 1h -1.4%"
+  },
+  {
+   "t": "2026-12-03T11:06:04Z",
+   "side": "buy",
+   "sym": "BATON",
+   "addr": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
+   "price": 0.003899,
+   "fill": 0.003917392921,
+   "usd": 71.45,
+   "slip": 0.0007,
+   "quote": "jup",
+   "reason": "dip 24h -25% (SOL -11%) 1h +2.4%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-16T02:26:34Z",
-   "v": 297.59
-  },
   {
    "t": "2026-11-16T02:31:32Z",
    "v": 298.3
@@ -22927,6 +22945,10 @@
   {
    "t": "2026-12-03T11:01:03Z",
    "v": 238.1
+  },
+  {
+   "t": "2026-12-03T11:06:04Z",
+   "v": 237.38
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -22934,12 +22956,12 @@
  "strategy": "dip_weites_netz",
  "universe_n": 145,
  "coverage": {
-  "t": "2026-12-03T11:01:03Z",
-  "kurse": 123,
+  "t": "2026-12-03T11:06:04Z",
+  "kurse": 122,
   "von": 145,
-  "ohne_pool": 74,
+  "ohne_pool": 75,
   "sol": true,
-  "kandidaten": 0
+  "kandidaten": 1
  },
  "verkauft_am": {
   "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1796283357.2614334,
