@@ -1,16 +1,6 @@
 {
- "cash": 38.712178634480324,
+ "cash": 31.164353431363168,
  "positions": {
-  "FjPKUGnF5zBpdEv18gT8FJCtxh3MKrFkoeYekgYr1win": {
-   "sym": "1WIN",
-   "qty": 5365.471063,
-   "cost": 204.88680408712432,
-   "opened": "2026-12-01T01:08:35Z",
-   "peak": 0.03929,
-   "entry": 0.03818617259908691,
-   "mark": 0.03463,
-   "cur_price": 0.03463
-  },
   "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": {
    "sym": "TROLL",
    "qty": 9975.692474,
@@ -18,8 +8,18 @@
    "opened": "2026-12-03T07:16:14Z",
    "peak": 0.02026,
    "entry": 0.019399436851109304,
-   "mark": 0.01997,
-   "cur_price": 0.01997
+   "mark": 0.01975,
+   "cur_price": 0.01975
+  },
+  "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": {
+   "sym": "ANSEM",
+   "qty": 12252.949786,
+   "cost": 188.52821720311715,
+   "opened": "2026-12-03T13:26:26Z",
+   "peak": 0.01533,
+   "entry": 0.015386353530847413,
+   "no_quote_since": "2026-12-03T13:26:26Z",
+   "mark": 0.0
   }
  },
  "trades": [
@@ -2032,13 +2032,36 @@
    "slip": 0.0,
    "quote": "jup",
    "reason": "dip 24h -14% (SOL -7%) 1h +2.1%"
+  },
+  {
+   "t": "2026-12-03T13:26:18Z",
+   "side": "sell",
+   "sym": "1WIN",
+   "addr": "FjPKUGnF5zBpdEv18gT8FJCtxh3MKrFkoeYekgYr1win",
+   "price": 0.03412,
+   "usd": 180.98,
+   "pnl": -23.91,
+   "peak_x": 1.029,
+   "held_h": 60.3,
+   "frac": 1.0,
+   "slip": 0.0117,
+   "quote": "jup",
+   "reason": "stop"
+  },
+  {
+   "t": "2026-12-03T13:26:26Z",
+   "side": "buy",
+   "sym": "ANSEM",
+   "addr": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+   "price": 0.01533,
+   "fill": 0.015386353531,
+   "usd": 188.53,
+   "slip": 0.0044,
+   "quote": "jup",
+   "reason": "dip 24h -23% (SOL -12%) 1h -1.2%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-16T04:46:38Z",
-   "v": 584.84
-  },
   {
    "t": "2026-11-16T04:51:40Z",
    "v": 585.55
@@ -22034,20 +22057,24 @@
   {
    "t": "2026-12-03T13:21:23Z",
    "v": 423.73
+  },
+  {
+   "t": "2026-12-03T13:26:26Z",
+   "v": 228.18
   }
  ],
  "started": "2026-09-16T16:55:59Z",
  "strategy": "largecap_dip",
  "universe_n": 49,
  "coverage": {
-  "t": "2026-12-03T13:21:23Z",
+  "t": "2026-12-03T13:26:26Z",
   "kurse": 49,
   "von": 49,
   "sol": true
  },
  "verkauft_am": {
   "CREDBHvVqREBCAxMihzr8D1nepHMr2gmQoZWpmgGmeta": 1795910992.7256763,
-  "FjPKUGnF5zBpdEv18gT8FJCtxh3MKrFkoeYekgYr1win": 1795972278.6826668,
+  "FjPKUGnF5zBpdEv18gT8FJCtxh3MKrFkoeYekgYr1win": 1796304378.6391397,
   "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m": 1796277368.8967717
  }
 }
