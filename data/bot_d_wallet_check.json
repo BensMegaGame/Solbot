@@ -1337,9 +1337,15 @@
   "status": "vorab_ok"
  },
  "ApkCQwEFYNaVsJmtpnEYN1BDNHJxofNWr6teggKhNss8": {
-  "t": 1796344877.129728,
+  "t": 1796345480.0308156,
   "tx_tag": 0.6,
-  "status": "vorab_ok"
+  "letzte": 1796097579,
+  "trades": 0,
+  "geschlossen": 0,
+  "liegen_gelassen": 0,
+  "halte_min": null,
+  "status": "zu_wenig",
+  "grund": "nur 0 Trades in 14 Tagen"
  },
  "4go9NPyTLpftonEXnweuypmSSfNzgjrzRXFK5Az6H2qw": {
   "t": 1796000477.061526,
@@ -1438,15 +1444,9 @@
   "grund": "344.7 Transaktionen je Tag (Schnelltest)"
  },
  "5e8DjVTq2NxESfa3RtMeGyhifiDyuwo4zmRHj8JNEA5W": {
-  "t": 1795740382.693901,
-  "tx_tag": 5.4,
-  "letzte": 1795721816,
-  "trades": 0,
-  "geschlossen": 0,
-  "liegen_gelassen": 0,
-  "halte_min": null,
-  "status": "zu_wenig",
-  "grund": "nur 0 Trades in 14 Tagen"
+  "t": 1796345477.8859715,
+  "tx_tag": 5.3,
+  "status": "vorab_ok"
  },
  "H2RSofnRokiNwje5UyCaR1ksdDBxVvLcZVczmFgWMfzz": {
   "t": 1796262980.5560946,
@@ -2497,48 +2497,6 @@
   "status": "sim",
   "offen_sim": [
    {
-    "mint": "6J3m4E2AvckGpMypHoBmT9JdPA6QZJ66X9AfzYwWZttc",
-    "t_kauf": 1795799824,
-    "t_verkauf": 1795800399,
-    "sol_in": 0.0318,
-    "eigen": 0.8198
-   },
-   {
-    "mint": "4ABXJEK62bfKqPiCbSsUtmb4nfkCNPDGtvLhwQcAWNjc",
-    "t_kauf": 1795801408,
-    "t_verkauf": 1795804642,
-    "sol_in": 0.0318,
-    "eigen": -0.2342
-   },
-   {
-    "mint": "FtRY7hveNL2dFNjjiNMTTVjFiR99HaN4wbEMrEQ51dZ",
-    "t_kauf": 1795820729,
-    "t_verkauf": 1795820742,
-    "sol_in": 0.0318,
-    "eigen": -0.5728
-   },
-   {
-    "mint": "BPzJyLJZyFZaYqiQsTgYCUj1GCPY2ZY5JNDg5LgwVsGN",
-    "t_kauf": 1795828304,
-    "t_verkauf": 1795830105,
-    "sol_in": 0.0319,
-    "eigen": -0.3835
-   },
-   {
-    "mint": "BRRktKPa8m4dMrQ1fT6fLJABQjYUqLaEhPuMHxUvpump",
-    "t_kauf": 1795833899,
-    "t_verkauf": 1795835297,
-    "sol_in": 0.0319,
-    "eigen": -0.7549
-   },
-   {
-    "mint": "HmGQsYJyeiWrV6jABUY2Cb3bEmVxwk6LzVxCchsCpump",
-    "t_kauf": 1795844202,
-    "t_verkauf": 1795846004,
-    "sol_in": 0.0319,
-    "eigen": -0.0212
-   },
-   {
     "mint": "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump",
     "t_kauf": 1795878644,
     "t_verkauf": 1795880446,
@@ -2689,6 +2647,26 @@
    [
     1795785848,
     0.3781
+   ],
+   [
+    1795799824,
+    -0.5362
+   ],
+   [
+    1795820729,
+    -0.0362
+   ],
+   [
+    1795828304,
+    0.6075
+   ],
+   [
+    1795833899,
+    -0.5362
+   ],
+   [
+    1795844202,
+    0.0688
    ]
   ],
   "details": [
@@ -2781,9 +2759,84 @@
     "luecke_rein_s": -8,
     "luecke_raus_s": 45308,
     "kerzen": 14
+   },
+   {
+    "mint": "6J3m4E2AvckGpMypHoBmT9JdPA6QZJ66X9AfzYwWZttc",
+    "t_kauf": 1795799824,
+    "t_verkauf": 1795800399,
+    "sol_in": 0.0318,
+    "eigen": 0.8198,
+    "quelle": "gt",
+    "kopie": -0.5362,
+    "entry": 5.4126457172601706e-05,
+    "exit": 2.7063228586300853e-05,
+    "grund": "stop",
+    "luecke_rein_s": -4,
+    "luecke_raus_s": 0,
+    "kerzen": 889
+   },
+   {
+    "mint": "FtRY7hveNL2dFNjjiNMTTVjFiR99HaN4wbEMrEQ51dZ",
+    "t_kauf": 1795820729,
+    "t_verkauf": 1795820742,
+    "sol_in": 0.0318,
+    "eigen": -0.5728,
+    "quelle": "gt",
+    "kopie": -0.0362,
+    "entry": 2.0458200809638256e-06,
+    "exit": 2.0458200809638256e-06,
+    "grund": "nach_verkauf",
+    "luecke_rein_s": -29,
+    "luecke_raus_s": 42,
+    "kerzen": 3
+   },
+   {
+    "mint": "BPzJyLJZyFZaYqiQsTgYCUj1GCPY2ZY5JNDg5LgwVsGN",
+    "t_kauf": 1795828304,
+    "t_verkauf": 1795830105,
+    "sol_in": 0.0319,
+    "eigen": -0.3835,
+    "quelle": "gt",
+    "kopie": 0.6075,
+    "entry": 2.3082246093597688e-06,
+    "exit": 3.7939976119053295e-06,
+    "grund": "nach_verkauf",
+    "luecke_rein_s": -44,
+    "luecke_raus_s": 45,
+    "kerzen": 265
+   },
+   {
+    "mint": "BRRktKPa8m4dMrQ1fT6fLJABQjYUqLaEhPuMHxUvpump",
+    "t_kauf": 1795833899,
+    "t_verkauf": 1795835297,
+    "sol_in": 0.0319,
+    "eigen": -0.7549,
+    "quelle": "gt",
+    "kopie": -0.5362,
+    "entry": 5.6597072238436025e-05,
+    "exit": 2.8298536119218012e-05,
+    "grund": "stop",
+    "luecke_rein_s": -59,
+    "luecke_raus_s": 0,
+    "kerzen": 720
+   },
+   {
+    "mint": "HmGQsYJyeiWrV6jABUY2Cb3bEmVxwk6LzVxCchsCpump",
+    "t_kauf": 1795844202,
+    "t_verkauf": 1795846004,
+    "sol_in": 0.0319,
+    "eigen": -0.0212,
+    "quelle": "gt",
+    "kopie": 0.0688,
+    "entry": 2.0044078883268904e-06,
+    "exit": 2.214954385531017e-06,
+    "grund": "nach_verkauf",
+    "luecke_rein_s": -42,
+    "luecke_raus_s": 224,
+    "kerzen": 5
    }
   ],
-  "ohne_kurs": 0
+  "ohne_kurs": 1
  },
  "9bFpPQ71wvvgMemmcgWbcEyka6UkdJAJPmSP98UghX4p": {
   "t": 1793754703.6468632,
@@ -4558,7 +4611,7 @@
   "status": "vorab_ok"
  },
  "3XZefEdBXzPmENBTVjoBJaYWVaXMvUF4THKdN5ox5kz8": {
-  "t": 1795740379.6678636,
+  "t": 1796345476.9923337,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
@@ -4638,21 +4691,21 @@
   "grund": "225.8 Transaktionen je Tag (Schnelltest)"
  },
  "DjQ5U31K1XfGTrZNczTtmYG76tvn4FZu7VzunhUjhehC": {
-  "t": 1795740379.890107,
+  "t": 1796345477.2046294,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
  "GhnGx1tLLdapbJ7CvAUtmfkQqYN94UyiFno1wAqWJTcR": {
-  "t": 1795740379.202353,
-  "tx_tag": 446.9,
+  "t": 1796345476.533834,
+  "tx_tag": 344.2,
   "status": "bot",
-  "grund": "446.9 Transaktionen je Tag (Schnelltest)"
+  "grund": "344.2 Transaktionen je Tag (Schnelltest)"
  },
  "J4Tzxt6A79QYutXQXTM9qaTi23GbVU4QGWsyyqFSorry": {
-  "t": 1795740380.1011572,
-  "tx_tag": 318.4,
+  "t": 1796345477.4624295,
+  "tx_tag": 232.8,
   "status": "bot",
-  "grund": "318.4 Transaktionen je Tag (Schnelltest)"
+  "grund": "232.8 Transaktionen je Tag (Schnelltest)"
  },
  "CJ2EeY5dH625NEuuiLLUtnqjzT2xrDmNELnQajDm4nSC": {
   "t": 1795740743.1307693,
@@ -4661,7 +4714,7 @@
   "grund": "350.0 Transaktionen je Tag (Schnelltest)"
  },
  "922M9fBTzwGfC4Gqu3WxB8S89WHaTfVAUZKwK5PNtZpk": {
-  "t": 1795740380.3155906,
+  "t": 1796345477.6732788,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
@@ -12891,10 +12944,10 @@
   "grund": "556.3 Transaktionen je Tag (Schnelltest)"
  },
  "5b1JdNUqoscCLkMJmaR1YfTsVgE4NiqXmE1Z38bN9qKD": {
-  "t": 1795740381.2347796,
-  "tx_tag": 236.4,
+  "t": 1796345478.8095455,
+  "tx_tag": 216.9,
   "status": "bot",
-  "grund": "236.4 Transaktionen je Tag (Schnelltest)"
+  "grund": "216.9 Transaktionen je Tag (Schnelltest)"
  },
  "Bsi1eFcgbmLVpvotvZPpZ5S5HoLhZigA5hue4QqZson7": {
   "t": 1793780789.2385006,
@@ -13468,8 +13521,8 @@
   "status": "vorab_ok"
  },
  "HSh6pYaU1cyQL8i2KmaUFNo9dxv6YEZ7eh9QT32eYMQC": {
-  "t": 1795740380.786888,
-  "tx_tag": 36.9,
+  "t": 1796345478.1505952,
+  "tx_tag": 29.8,
   "status": "vorab_ok"
  },
  "7whuGgGShi5MDXa5y5VdMJVTbiSr2w3bWTMpvGdjnyVB": {
@@ -13499,7 +13552,7 @@
   "status": "vorab_ok"
  },
  "sssssv2ivFNk1ogpBnEkcijSHzvib5vKfhiJMhRT2NT": {
-  "t": 1795740379.460295,
+  "t": 1796345476.7433617,
   "tx_tag": 1000.0,
   "status": "bot",
   "grund": "1000.0 Transaktionen je Tag (Schnelltest)"
@@ -15707,15 +15760,15 @@
   "grund": "966.3 Transaktionen je Tag (Schnelltest)"
  },
  "3e5UzMnBgioubJK6ntX87NKwpfU4VuN3mYzHcqH6vxVe": {
-  "t": 1795740381.0120623,
-  "tx_tag": 57.8,
+  "t": 1796345478.3716981,
+  "tx_tag": 29.9,
   "status": "vorab_ok"
  },
  "HuBm96kS3QXPZ4tzCw8DtDxyBY2HeYXUdnY147hgR7Xu": {
-  "t": 1795740382.4799213,
-  "tx_tag": 167.3,
+  "t": 1796345479.7711504,
+  "tx_tag": 103.6,
   "status": "bot",
-  "grund": "167.3 Transaktionen je Tag (Schnelltest)"
+  "grund": "103.6 Transaktionen je Tag (Schnelltest)"
  },
  "4hmdruygpkaRJRNQdQoJxi2padhBio6pASYmc9XZ8oJ5": {
   "t": 1795740744.6195848,
@@ -15756,18 +15809,18 @@
   "status": "vorab_ok"
  },
  "6cHZhGJVkL6erqBXmEyfQwoQi6q6RQ2ajNG2tFQB6k1Y": {
-  "t": 1795740381.4481702,
-  "tx_tag": 43.1,
+  "t": 1796345479.5075388,
+  "tx_tag": 41.7,
   "status": "vorab_ok"
  },
  "FhUtQE9KYyTRaQts38vwRsw9Fis1M1vbgjA5X5cQD5g1": {
-  "t": 1795740381.682609,
-  "tx_tag": 42.8,
+  "t": 1796345479.0201845,
+  "tx_tag": 41.2,
   "status": "vorab_ok"
  },
  "ERp32wdmYTLGNro8XvSFMZY1qmYGCMYw6rpjvTLR42p8": {
-  "t": 1795740381.9466405,
-  "tx_tag": 43.5,
+  "t": 1796345479.2846138,
+  "tx_tag": 41.9,
   "status": "vorab_ok"
  },
  "9E5pr7bEwyqyRQnMdaLwjS51MawsbVF83p9iAzuLL1KN": {
@@ -15777,8 +15830,8 @@
   "grund": "244.7 Transaktionen je Tag (Schnelltest)"
  },
  "39oPHq4z95jHtvWzWPbJc8pEut7CmVz9kfo7yhDuoUWA": {
-  "t": 1795740382.210684,
-  "tx_tag": 39.8,
+  "t": 1796345478.5910397,
+  "tx_tag": 37.9,
   "status": "vorab_ok"
  },
  "L7wQHtQoXmDAfqrczYNA92PBrVAiYGkMwNmzYdaFd9r": {
