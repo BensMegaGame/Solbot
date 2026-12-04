@@ -1,6 +1,17 @@
 {
- "cash": 241.04979795139286,
- "positions": {},
+ "cash": 168.71485856597502,
+ "positions": {
+  "74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": {
+   "sym": "SWARMS",
+   "qty": 10154.649578,
+   "cost": 72.33493938541785,
+   "opened": "2026-12-04T10:41:07Z",
+   "peak": 0.007131,
+   "entry": 0.007123331911140602,
+   "cur_price": 0.007131,
+   "mark": 0.007131
+  }
+ },
  "trades": [
   {
    "t": "2026-09-25T10:30:42Z",
@@ -2998,13 +3009,21 @@
    "slip": 0.0,
    "quote": "jup",
    "reason": "stop"
+  },
+  {
+   "t": "2026-12-04T10:41:07Z",
+   "side": "buy",
+   "sym": "SWARMS",
+   "addr": "74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump",
+   "price": 0.007131,
+   "fill": 0.007123331911,
+   "usd": 72.33,
+   "slip": 0.0,
+   "quote": "jup",
+   "reason": "dip 24h -12% (SOL +4%) 1h +2.8%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-17T02:01:32Z",
-   "v": 295.85
-  },
   {
    "t": "2026-11-17T02:06:34Z",
    "v": 297.44
@@ -23000,6 +23019,10 @@
   {
    "t": "2026-12-04T10:36:03Z",
    "v": 241.05
+  },
+  {
+   "t": "2026-12-04T10:41:07Z",
+   "v": 241.13
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23007,12 +23030,12 @@
  "strategy": "dip_weites_netz",
  "universe_n": 134,
  "coverage": {
-  "t": "2026-12-04T10:36:03Z",
+  "t": "2026-12-04T10:41:07Z",
   "kurse": 107,
   "von": 134,
   "ohne_pool": 76,
   "sol": true,
-  "kandidaten": 0
+  "kandidaten": 1
  },
  "verkauft_am": {
   "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1796283357.2614334,
