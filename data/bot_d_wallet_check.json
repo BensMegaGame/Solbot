@@ -8995,9 +8995,10 @@
   "status": "vorab_ok"
  },
  "7U8PrQZkX45mRFfB47bCqEh8iCjdm2kaWuQUKgVb48z8": {
-  "t": 1796346674.5920615,
-  "tx_tag": 72.4,
-  "status": "vorab_ok"
+  "t": 1796347580.2609508,
+  "status": "vorab_ok",
+  "grund": "Laufzeit - naechster Lauf versucht es erneut",
+  "fehlversuche": 1
  },
  "3B18kuafTS8N8br5awYBwUWBJZiDrZ12djLX6A9yoZx4": {
   "t": 1796346975.2407992,
@@ -15905,9 +15906,9 @@
   "grund": "840.1 Transaktionen je Tag (Schnelltest)"
  },
  "5RfaATZojhMF1uVfgc8kUCuG66Zn2hJRhFjkXanqRTL4": {
-  "t": 1795740983.041618,
-  "tx_tag": 73.4,
-  "status": "vorab_ok"
+  "t": 1796347582.4662282,
+  "status": "inaktiv",
+  "grund": "letzte Transaktion aelter als 3 Tage"
  },
  "EZsU4B33UtTZJqBQU9K8kS81NSgb8S7jdEW61GgimazV": {
   "t": 1796344878.7643754,
@@ -17898,5 +17899,83 @@
   "t": 1796347277.004161,
   "tx_tag": 24.9,
   "status": "vorab_ok"
+ },
+ "y6Tjccm9j5qLfzXAk9xNY1zhF2LZjUap5MSpzUYGXgi": {
+  "t": 1796347580.2619915,
+  "tx_tag": 341.3,
+  "status": "bot",
+  "grund": "341.3 Transaktionen je Tag (Schnelltest)"
+ },
+ "3Bgs6ZhE2Y8AfNEigiZQacWu2H2dJT6DAN5KwNwdQS2a": {
+  "t": 1796347580.534729,
+  "tx_tag": 79.0,
+  "status": "vorab_ok"
+ },
+ "7resqrBeSVkccezRbHdk1DN1xST7gMjBegU7Zv1vQfjJ": {
+  "t": 0,
+  "status": "fehler",
+  "grund": "schnelltest: 429 Client Error: Too Many Requests for url: https://mainnet.helius-rpc.com/?api"
+ },
+ "55WyZJALXCSPF6HUf2Gt8CY8WEn1muxh3sCFtywYgsLW": {
+  "t": 1796347580.9726427,
+  "tx_tag": 20.6,
+  "status": "vorab_ok"
+ },
+ "AVf2V7qRCWyL6txefsaJuHacLdC5kasiBpxZnZE2rzUe": {
+  "t": 1796347581.188521,
+  "tx_tag": 1000.0,
+  "status": "bot",
+  "grund": "1000.0 Transaktionen je Tag (Schnelltest)"
+ },
+ "BYGaWBYhk7Ht1vJqoMBgqgMsrhefa9hhQNjL39SLK8yN": {
+  "t": 1796347581.4608405,
+  "tx_tag": 278.7,
+  "status": "bot",
+  "grund": "278.7 Transaktionen je Tag (Schnelltest)"
+ },
+ "GZZ3ePdxTHKuMZSEyfh5TWXD62WpLNm5ww1WZsAAKsz7": {
+  "t": 1796347581.7168338,
+  "tx_tag": 10.6,
+  "status": "vorab_ok"
+ },
+ "58jmpgCn4wdo9sicsbFPwwEPxncnsY2PLjoruKFmrT7p": {
+  "t": 1796347581.9309464,
+  "tx_tag": 62.8,
+  "status": "vorab_ok"
+ },
+ "FqDJb14BoEgsQHfhQGC2BweToACHTNTFNyBGRoM316Bk": {
+  "t": 1796347582.2014596,
+  "tx_tag": 24.8,
+  "status": "vorab_ok"
+ },
+ "8jhP8a8U2LF53aAuW2zw2CmAR9g1MfXQY8EXyidv59Ea": {
+  "t": 1796347582.7303557,
+  "tx_tag": 120.6,
+  "status": "bot",
+  "grund": "120.6 Transaktionen je Tag (Schnelltest)"
+ },
+ "5qxFYfzS2wWmFHE9Fgw2AHReZgH3SCThkFK8t9jUZsDK": {
+  "t": 1796347582.9882212,
+  "tx_tag": 708.7,
+  "status": "bot",
+  "grund": "708.7 Transaktionen je Tag (Schnelltest)"
+ },
+ "HNyYe7dawtdRAgfKtVeEqrdVpXtmKEaA6gxm5nEDCdKk": {
+  "t": 1796347583.1940358,
+  "tx_tag": 709.8,
+  "status": "bot",
+  "grund": "709.8 Transaktionen je Tag (Schnelltest)"
+ },
+ "2UDxqjoUfQBfXCBGoWx2MdSwteyEUZCo2zGr3Zf29MPg": {
+  "t": 1796347583.4496174,
+  "tx_tag": 138.7,
+  "status": "bot",
+  "grund": "138.7 Transaktionen je Tag (Schnelltest)"
+ },
+ "J9k6JCLG3PyvxFw7gDvBXNKMPsWHxRyo5qXKrj8WFsry": {
+  "t": 1796347583.664458,
+  "tx_tag": 291.5,
+  "status": "bot",
+  "grund": "291.5 Transaktionen je Tag (Schnelltest)"
  }
 }
