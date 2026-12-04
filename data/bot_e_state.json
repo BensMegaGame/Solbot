@@ -1,16 +1,6 @@
 {
- "cash": 57.32669454856352,
+ "cash": 249.7404945485635,
  "positions": {
-  "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": {
-   "sym": "TROLL",
-   "qty": 10139.965333,
-   "cost": 214.2682568298655,
-   "opened": "2026-12-03T20:31:23Z",
-   "peak": 0.02226,
-   "entry": 0.021131064041465742,
-   "mark": 0.0195,
-   "cur_price": 0.0195
-  },
   "CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu": {
    "sym": "CLOUD",
    "qty": 4051.870044566,
@@ -18,8 +8,8 @@
    "opened": "2026-12-04T12:06:23Z",
    "peak": 0.05521,
    "entry": 0.05523817110604429,
-   "mark": 0.05263,
-   "cur_price": 0.05263
+   "mark": 0.05284,
+   "cur_price": 0.05284
   }
  },
  "trades": [
@@ -2197,13 +2187,24 @@
    "slip": 0.0042,
    "quote": "jup",
    "reason": "dip 24h -14% (SOL +4%) 1h -0.4%"
+  },
+  {
+   "t": "2026-12-04T22:56:50Z",
+   "side": "sell",
+   "sym": "TROLL",
+   "addr": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+   "price": 0.01893,
+   "usd": 192.41,
+   "pnl": -21.85,
+   "peak_x": 1.053,
+   "held_h": 26.4,
+   "frac": 1.0,
+   "slip": 0.0009,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-17T14:16:42Z",
-   "v": 576.15
-  },
   {
    "t": "2026-11-17T14:21:37Z",
    "v": 577.16
@@ -22199,15 +22200,19 @@
   {
    "t": "2026-12-04T22:51:29Z",
    "v": 468.31
+  },
+  {
+   "t": "2026-12-04T22:56:50Z",
+   "v": 463.84
   }
  ],
  "started": "2026-09-16T16:55:59Z",
  "strategy": "largecap_dip",
- "universe_n": 62,
+ "universe_n": 56,
  "coverage": {
-  "t": "2026-12-04T22:51:29Z",
-  "kurse": 62,
-  "von": 62,
+  "t": "2026-12-04T22:56:50Z",
+  "kurse": 56,
+  "von": 56,
   "sol": true
  },
  "verkauft_am": {
@@ -22215,7 +22220,7 @@
   "FjPKUGnF5zBpdEv18gT8FJCtxh3MKrFkoeYekgYr1win": 1796304378.6391397,
   "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m": 1796277368.8967717,
   "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796329880.7803383,
-  "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": 1796321199.4303102,
+  "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": 1796425010.4329712,
   "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump": 1796385980.8788798
  }
 }
