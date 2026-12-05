@@ -3638,10 +3638,10 @@
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
  "BTkM5xq4WdSPVZGcCMzgknZpanQGazEwrLVFQ2Bc6G5N": {
-  "t": 1796431282.8646734,
-  "status": "vorab_ok",
+  "t": 1796431582.3458314,
+  "status": "fehler",
   "grund": "Laufzeit - naechster Lauf versucht es erneut",
-  "fehlversuche": 2
+  "fehlversuche": 3
  },
  "DvU94hzQBrY4LCURM6TzDJm8d6sGYxRtokJwo7rBaDgc": {
   "t": 1796173901.2857108,
@@ -5342,16 +5342,15 @@
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
  "2UoZHvfBUB2UjiDcnfhczrukqrfBWTu5JeTqLaAHSzVo": {
-  "t": 1795826490.1438465,
-  "tx_tag": 243.7,
+  "t": 1796431584.535937,
+  "tx_tag": 300.7,
   "status": "bot",
-  "grund": "243.7 Transaktionen je Tag (Schnelltest)"
+  "grund": "300.7 Transaktionen je Tag (Schnelltest)"
  },
  "7WpEMRyV2Drs7FRNeD9XpdT3nCpqyqj2QYyVSJ4XKYnn": {
-  "t": 1795826490.3603811,
-  "tx_tag": 254.7,
-  "status": "bot",
-  "grund": "254.7 Transaktionen je Tag (Schnelltest)"
+  "t": 1796431584.7910967,
+  "tx_tag": 91.5,
+  "status": "vorab_ok"
  },
  "BBQ6yYPAad3wTN5e8jUshryB9eWorKUYftk6pftQZ4J9": {
   "t": 1796429783.6852627,
@@ -5538,12 +5537,12 @@
   "grund": "1000.0 Transaktionen je Tag (Schnelltest)"
  },
  "Dkgt49vJkiUJtkyfoTRsQxJaiTQUikBEL5AYCiN5CKQ4": {
-  "t": 1795826490.871164,
+  "t": 1796431585.0518725,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
  "C9mcBQvV8UN2FLxbw9uCKBLj4NZKeTFdiwhGvkuCk5tb": {
-  "t": 1795826490.6235406,
+  "t": 1796431585.2694821,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
@@ -5558,14 +5557,15 @@
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
  "CkakfbMYpsXd7FRNtz9mZqik1dWjk9EmmxuVhUTQcmq8": {
-  "t": 1795826488.4964697,
+  "t": 1796431583.5812387,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
  "GZMwJAtV4q7Z5jxgCT7yNhivwbD5XXAcePC25BdRDSmt": {
-  "t": 1795826488.2339976,
-  "tx_tag": 96.6,
-  "status": "vorab_ok"
+  "t": 1796431583.3671956,
+  "tx_tag": 199.4,
+  "status": "bot",
+  "grund": "199.4 Transaktionen je Tag (Schnelltest)"
  },
  "CQamntarmJn91k6JWzPKpVEVLXr5nLM5jakxi4CsxRNH": {
   "t": 1793408806.5114079,
@@ -5673,8 +5673,8 @@
   "status": "vorab_ok"
  },
  "8qXbAtKV6QNhnWaocgj2ymGL7KqxLuY1NUgRSo6mXd4h": {
-  "t": 1795826488.9645143,
-  "tx_tag": 73.4,
+  "t": 1796431585.4799063,
+  "tx_tag": 82.8,
   "status": "vorab_ok"
  },
  "CnkiLZQfJycotiNdepWeyhwDLgnQp3GvrZAUQdcxs3PM": {
@@ -5706,10 +5706,10 @@
   "status": "vorab_ok"
  },
  "6uuK4Vn31UwFPa8JUX8wscLaxPt9JTXgp65F47iweThF": {
-  "t": 1795826488.7582061,
-  "tx_tag": 233.6,
+  "t": 1796431583.845231,
+  "tx_tag": 243.4,
   "status": "bot",
-  "grund": "233.6 Transaktionen je Tag (Schnelltest)"
+  "grund": "243.4 Transaktionen je Tag (Schnelltest)"
  },
  "9z259H5KTpUdCqiw6g4QeuF783ywDoRB5iTSv7qwbxAa": {
   "t": 1794013001.5155401,
@@ -10759,8 +10759,8 @@
   "status": "vorab_ok"
  },
  "AqF5XCLfsLEcFsW5u3MmMsdhBeUsHEgE3hWzeyfEKWem": {
-  "t": 1795826488.025678,
-  "tx_tag": 60.7,
+  "t": 1796431583.1134193,
+  "tx_tag": 84.2,
   "status": "vorab_ok"
  },
  "yWaEfCg5UCb1HqMLcyVXALjaRm6syVbWhymWjCmmdYk": {
@@ -10797,7 +10797,7 @@
   "grund": "329.7 Transaktionen je Tag (Schnelltest)"
  },
  "4kaoDi8TSei4JVWw4poRArBakPUJuPfzwRmTbmdz9h58": {
-  "t": 1795826489.2372863,
+  "t": 1796431582.3463607,
   "tx_tag": 1000.0,
   "status": "bot",
   "grund": "1000.0 Transaktionen je Tag (Schnelltest)"
@@ -13682,8 +13682,8 @@
   "status": "vorab_ok"
  },
  "862F9aTnZFPcbmDEPbbmzcZdwox3MrS6BAQYFCxjoRsE": {
-  "t": 1795826489.710756,
-  "tx_tag": 40.5,
+  "t": 1796431582.5604093,
+  "tx_tag": 34.5,
   "status": "vorab_ok"
  },
  "EEr2ZpfH7RV7jn6rCMfns3rHLDPsnh5xGEzxTBkRRX1w": {
@@ -14028,8 +14028,8 @@
   "grund": "188.8 Transaktionen je Tag (Schnelltest)"
  },
  "F4nivuYyp5s9Ntxe5jMJZMGabvcpNEVzQ9ceQwoVd42L": {
-  "t": 1795826487.8084447,
-  "tx_tag": 43.3,
+  "t": 1796431582.8262908,
+  "tx_tag": 1.2,
   "status": "vorab_ok"
  },
  "AdGvpsd1nPa7UDKLTtt4PNWJEkQAnU9cMsYTUjJwtjnn": {
@@ -14224,8 +14224,8 @@
   "grund": "229.9 Transaktionen je Tag (Schnelltest)"
  },
  "9Dp2ya2fM93qxZeyccV6Mkqxp4wjbuRALDE1DubjcqXj": {
-  "t": 1795826489.4465954,
-  "tx_tag": 12.3,
+  "t": 1796431584.0607872,
+  "tx_tag": 7.7,
   "status": "vorab_ok"
  },
  "8bWxqoPwb6xpDoZx3ipYoPHn4YHq3qFU9Dm47gLtst1x": {
@@ -14280,7 +14280,7 @@
   "grund": "116.1 Transaktionen je Tag (Schnelltest)"
  },
  "7PJpueDZiWDgkrcEMHr9RcFN8dg2Y8ZaJ9wjx9htzbzz": {
-  "t": 1795826489.9260044,
+  "t": 1796431584.3182728,
   "status": "inaktiv",
   "grund": "letzte Transaktion aelter als 3 Tage"
  },
@@ -18209,5 +18209,11 @@
   "tx_tag": 283.6,
   "status": "bot",
   "grund": "283.6 Transaktionen je Tag (Schnelltest)"
+ },
+ "BgodezRHfFFpFNHi29dZD34qcqQiGUTPsywiS1eCJVnN": {
+  "t": 1796431585.7012038,
+  "tx_tag": 102.1,
+  "status": "bot",
+  "grund": "102.1 Transaktionen je Tag (Schnelltest)"
  }
 }
