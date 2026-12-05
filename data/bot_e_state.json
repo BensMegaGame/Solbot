@@ -1,17 +1,6 @@
 {
- "cash": 249.7404945485635,
- "positions": {
-  "CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu": {
-   "sym": "CLOUD",
-   "qty": 4051.870044566,
-   "cost": 223.817890821192,
-   "opened": "2026-12-04T12:06:23Z",
-   "peak": 0.05582,
-   "entry": 0.05523817110604429,
-   "mark": 0.05063,
-   "cur_price": 0.05063
-  }
- },
+ "cash": 445.8093605485635,
+ "positions": {},
  "trades": [
   {
    "t": "2026-09-16T17:20:59Z",
@@ -2202,13 +2191,24 @@
    "slip": 0.0009,
    "quote": "jup",
    "reason": "stop"
+  },
+  {
+   "t": "2026-12-05T00:39:57Z",
+   "side": "sell",
+   "sym": "CLOUD",
+   "addr": "CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu",
+   "price": 0.04868,
+   "usd": 196.07,
+   "pnl": -27.75,
+   "peak_x": 1.011,
+   "held_h": 12.6,
+   "frac": 1.0,
+   "slip": 0.0018,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-17T15:56:32Z",
-   "v": 575.74
-  },
   {
    "t": "2026-11-17T16:01:34Z",
    "v": 575.74
@@ -22204,13 +22204,17 @@
   {
    "t": "2026-12-05T00:31:32Z",
    "v": 454.89
+  },
+  {
+   "t": "2026-12-05T00:39:57Z",
+   "v": 445.81
   }
  ],
  "started": "2026-09-16T16:55:59Z",
  "strategy": "largecap_dip",
  "universe_n": 56,
  "coverage": {
-  "t": "2026-12-05T00:31:32Z",
+  "t": "2026-12-05T00:39:57Z",
   "kurse": 56,
   "von": 56,
   "sol": true
@@ -22221,6 +22225,7 @@
   "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m": 1796277368.8967717,
   "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796329880.7803383,
   "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": 1796425010.4329712,
-  "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump": 1796385980.8788798
+  "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump": 1796385980.8788798,
+  "CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu": 1796431197.8835356
  }
 }
