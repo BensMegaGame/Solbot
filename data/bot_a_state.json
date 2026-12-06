@@ -1,5 +1,5 @@
 {
- "cash": 179.99,
+ "cash": 20.22,
  "positions": {
   "ARXwZkNAtzPfdcoqQiduJn8EPv9fKiDfGn2KyggyDrFs": {
    "sym": "ARX",
@@ -20,6 +20,16 @@
    "entry": 1.233053367765932,
    "cur_price": 1.25,
    "mark": 1.25
+  },
+  "PEAQjk7SRS6rXHVFFmpRr7zrC4g5ZuEebpwTxvaLr3b": {
+   "sym": "PEAQ",
+   "qty": 7316.461056688,
+   "cost": 159.77,
+   "opened": "2026-12-06T19:50:15Z",
+   "peak": 0.0216,
+   "entry": 0.021837060125394058,
+   "cur_price": 0.0216,
+   "mark": 0.0216
   }
  },
  "trades": [
@@ -46,6 +56,18 @@
    "slip": 0.0009,
    "quote": "jup",
    "reason": "rel7 +15pp, chance 39%, punkte 2.99"
+  },
+  {
+   "t": "2026-12-06T19:50:15Z",
+   "side": "buy",
+   "sym": "PEAQ",
+   "addr": "PEAQjk7SRS6rXHVFFmpRr7zrC4g5ZuEebpwTxvaLr3b",
+   "price": 0.0216,
+   "fill": 0.021837060125,
+   "usd": 159.77,
+   "slip": 0.0087,
+   "quote": "jup",
+   "reason": "rel7 +18pp, chance 41%, punkte 3.23"
   }
  ],
  "equity": [
@@ -352,17 +374,21 @@
   {
    "t": "2026-12-06T19:45:02Z",
    "v": 499.23
+  },
+  {
+   "t": "2026-12-06T19:50:15Z",
+   "v": 497.5
   }
  ],
  "started": "2026-12-06T13:30:02Z",
  "version": "a4",
  "strategy": "usecase_wende",
  "coverage": {
-  "t": "2026-12-06T19:45:02Z",
+  "t": "2026-12-06T19:50:15Z",
   "usecase": 135,
-  "kandidaten_ok": 3,
-  "gekauft": 0,
-  "sol_7d": -14.4146,
+  "kandidaten_ok": 4,
+  "gekauft": 1,
+  "sol_7d": -14.3669,
   "bereit": true,
   "ausschluss_kategorien": "20/20",
   "adressen": 6985
