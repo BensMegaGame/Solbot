@@ -1,0 +1,6507 @@
+{
+ "t": "2026-12-06T10:22:57Z",
+ "min_mcap": 2000000,
+ "ausschluss": [
+  "meme-token",
+  "solana-meme-coins",
+  "pump-fun",
+  "dog-themed-coins",
+  "cat-themed-coins",
+  "frog-themed-coins",
+  "ai-meme-coins",
+  "political-meme",
+  "celebrity-themed-coins",
+  "stablecoins",
+  "usd-stablecoin",
+  "liquid-staking-tokens",
+  "liquid-staking",
+  "wrapped-tokens",
+  "bridged-tokens",
+  "tokenized-stock",
+  "tokenized-gold",
+  "xstocks-ecosystem",
+  "rwa-tokenized-stocks"
+ ],
+ "coins": [
+  {
+   "id": "solana",
+   "symbol": "sol",
+   "name": "Solana",
+   "market_cap": 35288247696,
+   "total_volume": 6150922354,
+   "current_price": 59.48,
+   "ath": 293.31,
+   "ath_date": "2025-01-19T03:15:27.000Z"
+  },
+  {
+   "id": "chainlink",
+   "symbol": "link",
+   "name": "Chainlink",
+   "market_cap": 5683070299,
+   "total_volume": 387313454,
+   "current_price": 7.41,
+   "ath": 52.7,
+   "ath_date": "2021-05-09T16:13:57.000Z"
+  },
+  {
+   "id": "ondo-us-dollar-yield",
+   "symbol": "usdy",
+   "name": "Ondo US Dollar Yield",
+   "market_cap": 2374435730,
+   "total_volume": 7391033,
+   "current_price": 1.15,
+   "ath": 1.26,
+   "ath_date": "2024-03-26T21:24:08.000Z"
+  },
+  {
+   "id": "hashnote-usyc",
+   "symbol": "usyc",
+   "name": "Circle USYC",
+   "market_cap": 2233908087,
+   "total_volume": 0.0,
+   "current_price": 1.15,
+   "ath": 1.15,
+   "ath_date": "2026-12-04T14:00:00.000Z"
+  },
+  {
+   "id": "blackrock-usd-institutional-digital-liquidity-fund",
+   "symbol": "buidl",
+   "name": "BlackRock USD Institutional Digital Liquidity Fund",
+   "market_cap": 1660326401,
+   "total_volume": 0.0,
+   "current_price": 1.0,
+   "ath": 1.0,
+   "ath_date": "2025-02-11T21:00:10.000Z"
+  },
+  {
+   "id": "ethena",
+   "symbol": "ena",
+   "name": "Ethena",
+   "market_cap": 1229412297,
+   "total_volume": 316832164,
+   "current_price": 0.090323,
+   "ath": 1.52,
+   "ath_date": "2024-04-11T05:15:15.000Z"
+  },
+  {
+   "id": "aave",
+   "symbol": "aave",
+   "name": "Aave",
+   "market_cap": 1225064526,
+   "total_volume": 211060938,
+   "current_price": 79.3,
+   "ath": 661.69,
+   "ath_date": "2021-05-18T13:19:59.000Z"
+  },
+  {
+   "id": "superstate-short-duration-us-government-securities-fund-ustb",
+   "symbol": "ustb",
+   "name": "Invesco Short Duration US Government Securities Fund",
+   "market_cap": 789610302,
+   "total_volume": 0.0,
+   "current_price": 11.3,
+   "ath": 11.3,
+   "ath_date": "2026-12-05T00:10:30.000Z"
+  },
+  {
+   "id": "pump-fun",
+   "symbol": "pump",
+   "name": "Pump.fun",
+   "market_cap": 786299289,
+   "total_volume": 138035361,
+   "current_price": 0.00224122,
+   "ath": 0.00881908,
+   "ath_date": "2025-09-14T08:42:40.000Z"
+  },
+  {
+   "id": "jupiter-exchange-solana",
+   "symbol": "jup",
+   "name": "Jupiter",
+   "market_cap": 650712984,
+   "total_volume": 55396654,
+   "current_price": 0.195905,
+   "ath": 2.0,
+   "ath_date": "2024-01-31T07:02:47.000Z"
+  },
+  {
+   "id": "janus-henderson-anemoy-aaa-clo-fund",
+   "symbol": "jaaa",
+   "name": "Janus Henderson Anemoy AAA CLO Fund",
+   "market_cap": 612990381,
+   "total_volume": 0.0,
+   "current_price": 1.059,
+   "ath": 1.059,
+   "ath_date": "2026-12-04T12:30:10.000Z"
+  },
+  {
+   "id": "syrupusdc",
+   "symbol": "syrupusdc",
+   "name": "syrupUSDC",
+   "market_cap": 597940254,
+   "total_volume": 4358515,
+   "current_price": 1.2,
+   "ath": 1.2,
+   "ath_date": "2026-11-28T12:14:00.000Z"
+  },
+  {
+   "id": "render-token",
+   "symbol": "render",
+   "name": "Render",
+   "market_cap": 578386590,
+   "total_volume": 49482196,
+   "current_price": 1.038,
+   "ath": 13.53,
+   "ath_date": "2024-03-17T08:30:24.000Z"
+  },
+  {
+   "id": "jupiter-perpetuals-liquidity-provider-token",
+   "symbol": "jlp",
+   "name": "Jupiter Perpetuals Liquidity Provider Token",
+   "market_cap": 573087832,
+   "total_volume": 6558683,
+   "current_price": 3.25,
+   "ath": 5.99,
+   "ath_date": "2025-10-06T09:35:59.000Z"
+  },
+  {
+   "id": "starknet",
+   "symbol": "strk",
+   "name": "Starknet",
+   "market_cap": 530558085,
+   "total_volume": 813893981,
+   "current_price": 0.067037,
+   "ath": 4.41,
+   "ath_date": "2024-02-20T04:05:13.000Z"
+  },
+  {
+   "id": "injective-protocol",
+   "symbol": "inj",
+   "name": "Injective",
+   "market_cap": 520258670,
+   "total_volume": 157255961,
+   "current_price": 5.2,
+   "ath": 52.62,
+   "ath_date": "2024-03-14T07:06:22.000Z"
+  },
+  {
+   "id": "pancakeswap-token",
+   "symbol": "cake",
+   "name": "PancakeSwap",
+   "market_cap": 464633604,
+   "total_volume": 50993869,
+   "current_price": 1.3,
+   "ath": 43.96,
+   "ath_date": "2021-04-30T02:08:22.000Z"
+  },
+  {
+   "id": "payfi-strategy-token-usdc",
+   "symbol": "pstusdc",
+   "name": "PayFi Strategy Token USDC",
+   "market_cap": 401306031,
+   "total_volume": 135872,
+   "current_price": 1.15,
+   "ath": 1.16,
+   "ath_date": "2026-07-10T15:15:10.000Z"
+  },
+  {
+   "id": "ignition-fbtc",
+   "symbol": "fbtc",
+   "name": "Function FBTC",
+   "market_cap": 365484627,
+   "total_volume": 2389613,
+   "current_price": 44685,
+   "ath": 127954,
+   "ath_date": "2025-10-06T04:50:40.000Z"
+  },
+  {
+   "id": "pyth-network",
+   "symbol": "pyth",
+   "name": "Pyth Network",
+   "market_cap": 319626803,
+   "total_volume": 25875955,
+   "current_price": 0.04056133,
+   "ath": 1.2,
+   "ath_date": "2024-03-15T23:01:15.000Z"
+  },
+  {
+   "id": "ousg",
+   "symbol": "ousg",
+   "name": "Ondo Short-Term U.S. Government Bond Fund",
+   "market_cap": 310405135,
+   "total_volume": 0.0,
+   "current_price": 117.5,
+   "ath": 117.5,
+   "ath_date": "2026-12-04T21:55:00.000Z"
+  },
+  {
+   "id": "raydium",
+   "symbol": "ray",
+   "name": "Raydium",
+   "market_cap": 300682939,
+   "total_volume": 28312140,
+   "current_price": 1.11,
+   "ath": 16.83,
+   "ath_date": "2021-09-12T12:20:23.000Z"
+  },
+  {
+   "id": "solv-btc",
+   "symbol": "solvbtc",
+   "name": "Solv Protocol BTC",
+   "market_cap": 260881511,
+   "total_volume": 5364.81,
+   "current_price": 44495,
+   "ath": 125693,
+   "ath_date": "2025-10-06T09:25:17.000Z"
+  },
+  {
+   "id": "onyc",
+   "symbol": "onyc",
+   "name": "OnRe Tokenized Reinsurance",
+   "market_cap": 249634416,
+   "total_volume": 8756938,
+   "current_price": 1.17,
+   "ath": 1.17,
+   "ath_date": "2026-12-04T17:15:00.000Z"
+  },
+  {
+   "id": "olympus",
+   "symbol": "ohm",
+   "name": "Olympus",
+   "market_cap": 205316190,
+   "total_volume": 771197,
+   "current_price": 13.82,
+   "ath": 1415.26,
+   "ath_date": "2021-04-24T16:00:00.000Z"
+  },
+  {
+   "id": "world-liberty-financial",
+   "symbol": "wlfi",
+   "name": "World Liberty Financial",
+   "market_cap": 193300861,
+   "total_volume": 41093021,
+   "current_price": 0.00724883,
+   "ath": 0.331336,
+   "ath_date": "2025-09-01T04:20:09.000Z"
+  },
+  {
+   "id": "grass",
+   "symbol": "grass",
+   "name": "Grass",
+   "market_cap": 178154749,
+   "total_volume": 18943423,
+   "current_price": 0.24266,
+   "ath": 3.89,
+   "ath_date": "2024-11-08T04:26:05.000Z"
+  },
+  {
+   "id": "virtual-protocol",
+   "symbol": "virtual",
+   "name": "Virtuals Protocol",
+   "market_cap": 173854913,
+   "total_volume": 26394438,
+   "current_price": 0.263882,
+   "ath": 5.07,
+   "ath_date": "2025-01-01T22:15:38.000Z"
+  },
+  {
+   "id": "nest-blackopal-liquidstone-ii-vault",
+   "symbol": "nopal",
+   "name": "Nest BlackOpal LiquidStone II Vault",
+   "market_cap": 168988199,
+   "total_volume": 0.0,
+   "current_price": 1.12,
+   "ath": 1.25,
+   "ath_date": "2026-06-16T02:07:00.000Z"
+  },
+  {
+   "id": "backpack",
+   "symbol": "bp",
+   "name": "Backpack",
+   "market_cap": 149949539,
+   "total_volume": 4966832,
+   "current_price": 0.599899,
+   "ath": 1.65,
+   "ath_date": "2026-10-01T03:57:10.000Z"
+  },
+  {
+   "id": "soon-2",
+   "symbol": "soon",
+   "name": "SOON",
+   "market_cap": 142179537,
+   "total_volume": 6223904,
+   "current_price": 0.218564,
+   "ath": 4.3,
+   "ath_date": "2025-11-14T12:10:58.000Z"
+  },
+  {
+   "id": "tbtc",
+   "symbol": "tbtc",
+   "name": "tBTC",
+   "market_cap": 135310176,
+   "total_volume": 22122010,
+   "current_price": 44623,
+   "ath": 125646,
+   "ath_date": "2025-10-06T09:18:25.000Z"
+  },
+  {
+   "id": "zebec-network",
+   "symbol": "zbcn",
+   "name": "Zebec Network",
+   "market_cap": 134683612,
+   "total_volume": 9081342,
+   "current_price": 0.00134706,
+   "ath": 0.00700261,
+   "ath_date": "2025-05-29T19:20:44.000Z"
+  },
+  {
+   "id": "geodnet",
+   "symbol": "geod",
+   "name": "Geodnet",
+   "market_cap": 133863605,
+   "total_volume": 1215536,
+   "current_price": 0.177442,
+   "ath": 0.374342,
+   "ath_date": "2025-01-25T12:51:06.000Z"
+  },
+  {
+   "id": "kamino",
+   "symbol": "kmno",
+   "name": "Kamino",
+   "market_cap": 117787250,
+   "total_volume": 8133939,
+   "current_price": 0.01915201,
+   "ath": 0.247842,
+   "ath_date": "2024-12-15T08:45:25.000Z"
+  },
+  {
+   "id": "collector-crypt",
+   "symbol": "cards",
+   "name": "Collector Crypt",
+   "market_cap": 116203850,
+   "total_volume": 4315336,
+   "current_price": 0.129673,
+   "ath": 0.382501,
+   "ath_date": "2026-10-21T23:00:40.000Z"
+  },
+  {
+   "id": "zama",
+   "symbol": "zama",
+   "name": "Zama",
+   "market_cap": 113001619,
+   "total_volume": 9060922,
+   "current_price": 0.04616732,
+   "ath": 0.107368,
+   "ath_date": "2026-09-23T05:54:10.000Z"
+  },
+  {
+   "id": "swissborg",
+   "symbol": "borg",
+   "name": "SwissBorg",
+   "market_cap": 112515122,
+   "total_volume": 407510,
+   "current_price": 0.114689,
+   "ath": 1.64,
+   "ath_date": "2021-05-04T09:14:50.000Z"
+  },
+  {
+   "id": "apyusd",
+   "symbol": "apyusd",
+   "name": "apyUSD",
+   "market_cap": 110366609,
+   "total_volume": 1455696,
+   "current_price": 1.21,
+   "ath": 4799.87,
+   "ath_date": "2026-04-16T06:11:00.000Z"
+  },
+  {
+   "id": "basic-attention-token",
+   "symbol": "bat",
+   "name": "Basic Attention",
+   "market_cap": 88693845,
+   "total_volume": 8627320,
+   "current_price": 0.059275,
+   "ath": 1.9,
+   "ath_date": "2021-11-27T16:23:51.000Z"
+  },
+  {
+   "id": "instadapp",
+   "symbol": "fluid",
+   "name": "Fluid",
+   "market_cap": 86914667,
+   "total_volume": 2078074,
+   "current_price": 1.038,
+   "ath": 24.4,
+   "ath_date": "2021-06-16T12:02:32.000Z"
+  },
+  {
+   "id": "debridge",
+   "symbol": "dbr",
+   "name": "deBridge",
+   "market_cap": 85018867,
+   "total_volume": 2072396,
+   "current_price": 0.01301407,
+   "ath": 0.05521,
+   "ath_date": "2024-12-21T16:26:03.000Z"
+  },
+  {
+   "id": "ozapay",
+   "symbol": "oza",
+   "name": "Ozapay",
+   "market_cap": 84656666,
+   "total_volume": 2020.61,
+   "current_price": 0.093072,
+   "ath": 0.09469,
+   "ath_date": "2026-12-04T16:43:10.000Z"
+  },
+  {
+   "id": "meteora",
+   "symbol": "met",
+   "name": "Meteora",
+   "market_cap": 78902075,
+   "total_volume": 8826658,
+   "current_price": 0.137872,
+   "ath": 0.686913,
+   "ath_date": "2025-10-23T05:01:20.000Z"
+  },
+  {
+   "id": "bc-token",
+   "symbol": "bc",
+   "name": "BCGame Coin",
+   "market_cap": 78530275,
+   "total_volume": 368063,
+   "current_price": 0.02445782,
+   "ath": 0.099905,
+   "ath_date": "2026-11-18T18:03:40.000Z"
+  },
+  {
+   "id": "apollo-diversified-credit-securitize-fund",
+   "symbol": "acred",
+   "name": "Apollo Diversified Credit Securitize Fund",
+   "market_cap": 76516692,
+   "total_volume": 0.0,
+   "current_price": 1110.21,
+   "ath": 1123.79,
+   "ath_date": "2026-09-11T12:40:00.000Z"
+  },
+  {
+   "id": "chiliz",
+   "symbol": "chz",
+   "name": "Chiliz",
+   "market_cap": 74461839,
+   "total_volume": 26489210,
+   "current_price": 0.00699287,
+   "ath": 0.878633,
+   "ath_date": "2021-03-13T00:04:21.000Z"
+  },
+  {
+   "id": "doublezero",
+   "symbol": "2z",
+   "name": "DoubleZero",
+   "market_cap": 66035770,
+   "total_volume": 2642763,
+   "current_price": 0.01220944,
+   "ath": 0.893679,
+   "ath_date": "2025-10-02T05:11:45.000Z"
+  },
+  {
+   "id": "orca",
+   "symbol": "orca",
+   "name": "Orca",
+   "market_cap": 64283990,
+   "total_volume": 7931580,
+   "current_price": 1.057,
+   "ath": 20.33,
+   "ath_date": "2021-10-02T12:14:11.000Z"
+  },
+  {
+   "id": "ishares-core-s-p-500-etf-ondo-tokenized-etf",
+   "symbol": "ivvon",
+   "name": "iShares Core S&P 500 ETF (Ondo Tokenized ETF)",
+   "market_cap": 62573839,
+   "total_volume": 841.07,
+   "current_price": 739.79,
+   "ath": 1301.87,
+   "ath_date": "2026-10-03T22:43:30.000Z"
+  },
+  {
+   "id": "gala",
+   "symbol": "gala",
+   "name": "GALA",
+   "market_cap": 60087611,
+   "total_volume": 20865957,
+   "current_price": 0.00115922,
+   "ath": 0.824837,
+   "ath_date": "2021-11-25T17:03:48.000Z"
+  },
+  {
+   "id": "swop-2",
+   "symbol": "swop",
+   "name": "Swop",
+   "market_cap": 59582241,
+   "total_volume": 0.0,
+   "current_price": 0.00595823,
+   "ath": 0.01391529,
+   "ath_date": "2025-08-30T12:02:22.000Z"
+  },
+  {
+   "id": "vaneck-treasury-fund",
+   "symbol": "vbill",
+   "name": "VanEck Treasury Fund",
+   "market_cap": 58403339,
+   "total_volume": 0.0,
+   "current_price": 1.0,
+   "ath": 1.0,
+   "ath_date": "2025-05-28T17:55:13.000Z"
+  },
+  {
+   "id": "seeker",
+   "symbol": "skr",
+   "name": "Seeker",
+   "market_cap": 58223810,
+   "total_volume": 2124923,
+   "current_price": 0.00779687,
+   "ath": 0.055818,
+   "ath_date": "2026-01-21T19:32:20.000Z"
+  },
+  {
+   "id": "aethir",
+   "symbol": "ath",
+   "name": "Aethir",
+   "market_cap": 53814704,
+   "total_volume": 6556321,
+   "current_price": 0.0026731,
+   "ath": 0.118536,
+   "ath_date": "2024-06-12T02:00:49.000Z"
+  },
+  {
+   "id": "peaq-2",
+   "symbol": "peaq",
+   "name": "peaq",
+   "market_cap": 52474836,
+   "total_volume": 1672648,
+   "current_price": 0.01985402,
+   "ath": 0.750473,
+   "ath_date": "2024-12-10T00:55:30.000Z"
+  },
+  {
+   "id": "infinity-gaming",
+   "symbol": "$inf8",
+   "name": "Infinity Gaming",
+   "market_cap": 51818085,
+   "total_volume": 181373,
+   "current_price": 0.258991,
+   "ath": 0.280831,
+   "ath_date": "2026-12-01T12:01:00.000Z"
+  },
+  {
+   "id": "blackrock-daily-reinvestment-stablecoin-reserve-vehicle",
+   "symbol": "brsrv",
+   "name": "BlackRock Daily Reinvestment Stablecoin Reserve Vehicle",
+   "market_cap": 50624490,
+   "total_volume": 0.0,
+   "current_price": 1.0,
+   "ath": 1.0,
+   "ath_date": "2026-08-10T17:15:00.000Z"
+  },
+  {
+   "id": "wormhole",
+   "symbol": "w",
+   "name": "Wormhole",
+   "market_cap": 50194285,
+   "total_volume": 15161214,
+   "current_price": 0.00729901,
+   "ath": 1.66,
+   "ath_date": "2024-04-03T03:46:35.000Z"
+  },
+  {
+   "id": "spdr-s-p-500-etf-ondo-tokenized-etf",
+   "symbol": "spyon",
+   "name": "SPDR S&P 500 ETF (Ondo Tokenized ETF)",
+   "market_cap": 50019161,
+   "total_volume": 610567,
+   "current_price": 731.58,
+   "ath": 790.96,
+   "ath_date": "2026-08-13T14:39:00.000Z"
+  },
+  {
+   "id": "capybobo",
+   "symbol": "pybobo",
+   "name": "Capybobo",
+   "market_cap": 47130480,
+   "total_volume": 495178,
+   "current_price": 0.00031897,
+   "ath": 0.00112111,
+   "ath_date": "2026-01-26T04:31:42.000Z"
+  },
+  {
+   "id": "unitas",
+   "symbol": "up",
+   "name": "Unitas",
+   "market_cap": 42061960,
+   "total_volume": 8024915,
+   "current_price": 0.195051,
+   "ath": 0.522624,
+   "ath_date": "2026-08-31T23:29:20.000Z"
+  },
+  {
+   "id": "meta-2-2",
+   "symbol": "meta",
+   "name": "MetaDAO",
+   "market_cap": 41167270,
+   "total_volume": 723477,
+   "current_price": 1.82,
+   "ath": 10.84,
+   "ath_date": "2025-10-21T09:10:23.000Z"
+  },
+  {
+   "id": "prize-protocol",
+   "symbol": "prize",
+   "name": "Prize Protocol",
+   "market_cap": 40767573,
+   "total_volume": 113023,
+   "current_price": 0.00066226,
+   "ath": 0.00150186,
+   "ath_date": "2026-09-05T17:57:50.000Z"
+  },
+  {
+   "id": "ore",
+   "symbol": "ore",
+   "name": "ORE",
+   "market_cap": 40757015,
+   "total_volume": 1315678,
+   "current_price": 77.42,
+   "ath": 1451.62,
+   "ath_date": "2024-07-29T21:07:18.000Z"
+  },
+  {
+   "id": "fight-2",
+   "symbol": "fight",
+   "name": "FIGHT",
+   "market_cap": 39873413,
+   "total_volume": 40164324,
+   "current_price": 0.01945147,
+   "ath": 0.0311556,
+   "ath_date": "2026-01-22T03:33:37.000Z"
+  },
+  {
+   "id": "unitywallet-token",
+   "symbol": "unt",
+   "name": "UnityWallet Token",
+   "market_cap": 38895308,
+   "total_volume": 1688.75,
+   "current_price": 0.05907,
+   "ath": 0.153578,
+   "ath_date": "2026-09-05T16:12:30.000Z"
+  },
+  {
+   "id": "invesco-qqq-etf-ondo-tokenized-etf",
+   "symbol": "qqqon",
+   "name": "Invesco QQQ ETF (Ondo Tokenized ETF)",
+   "market_cap": 38751654,
+   "total_volume": 500840,
+   "current_price": 653.64,
+   "ath": 765.86,
+   "ath_date": "2026-10-06T15:15:50.000Z"
+  },
+  {
+   "id": "arcium",
+   "symbol": "arx",
+   "name": "Arcium",
+   "market_cap": 38438639,
+   "total_volume": 11744893,
+   "current_price": 0.184053,
+   "ath": 0.466923,
+   "ath_date": "2026-06-22T11:50:00.000Z"
+  },
+  {
+   "id": "stonk-3",
+   "symbol": "stonk",
+   "name": "STONK",
+   "market_cap": 38277252,
+   "total_volume": 3791973,
+   "current_price": 0.050357,
+   "ath": 0.401304,
+   "ath_date": "2026-09-21T19:45:30.000Z"
+  },
+  {
+   "id": "helium",
+   "symbol": "hnt",
+   "name": "Helium",
+   "market_cap": 37799945,
+   "total_volume": 2524663,
+   "current_price": 0.183144,
+   "ath": 54.88,
+   "ath_date": "2021-11-12T15:08:25.000Z"
+  },
+  {
+   "id": "chip-2",
+   "symbol": "chip",
+   "name": "USD.AI",
+   "market_cap": 37097205,
+   "total_volume": 5137565,
+   "current_price": 0.01853399,
+   "ath": 0.140189,
+   "ath_date": "2026-04-23T01:38:00.000Z"
+  },
+  {
+   "id": "zignaly",
+   "symbol": "zig",
+   "name": "ZIG Finance",
+   "market_cap": 37000498,
+   "total_volume": 1213582,
+   "current_price": 0.02641142,
+   "ath": 0.224179,
+   "ath_date": "2021-04-15T07:39:42.000Z"
+  },
+  {
+   "id": "apecoin",
+   "symbol": "ape",
+   "name": "ApeCoin",
+   "market_cap": 36331176,
+   "total_volume": 20654604,
+   "current_price": 0.03634396,
+   "ath": 26.7,
+   "ath_date": "2022-04-28T13:44:21.000Z"
+  },
+  {
+   "id": "ondo-high-growth-powered-by-blackrock",
+   "symbol": "blkgrwon",
+   "name": "Ondo High Growth Powered by BlackRock",
+   "market_cap": 36069790,
+   "total_volume": 1868.25,
+   "current_price": 4.39,
+   "ath": 5.97,
+   "ath_date": "2026-10-06T13:25:00.000Z"
+  },
+  {
+   "id": "usdu",
+   "symbol": "usdu",
+   "name": "USDu",
+   "market_cap": 35572649,
+   "total_volume": 147492,
+   "current_price": 0.998792,
+   "ath": 1.028,
+   "ath_date": "2026-11-02T14:56:00.000Z"
+  },
+  {
+   "id": "threshold-network-token",
+   "symbol": "t",
+   "name": "Threshold Network",
+   "market_cap": 34437499,
+   "total_volume": 2283287,
+   "current_price": 0.00307283,
+   "ath": 0.226934,
+   "ath_date": "2022-03-02T00:36:02.000Z"
+  },
+  {
+   "id": "cortex-2",
+   "symbol": "cx",
+   "name": "Cortex",
+   "market_cap": 34177381,
+   "total_volume": 0.0,
+   "current_price": 0.02239016,
+   "ath": 0.168948,
+   "ath_date": "2026-06-29T22:56:10.000Z"
+  },
+  {
+   "id": "sushi",
+   "symbol": "sushi",
+   "name": "Sushi",
+   "market_cap": 33951645,
+   "total_volume": 9867030,
+   "current_price": 0.118286,
+   "ath": 23.38,
+   "ath_date": "2021-03-13T15:44:36.000Z"
+  },
+  {
+   "id": "mexc-staked-sol",
+   "symbol": "mxsol",
+   "name": "MEXC Staked SOL",
+   "market_cap": 33711771,
+   "total_volume": 56839,
+   "current_price": 64.97,
+   "ath": 134.47,
+   "ath_date": "2026-09-27T10:04:00.000Z"
+  },
+  {
+   "id": "mango-markets",
+   "symbol": "mngo",
+   "name": "Mango",
+   "market_cap": 31381116,
+   "total_volume": 1655.64,
+   "current_price": 0.02808251,
+   "ath": 0.498845,
+   "ath_date": "2021-09-09T10:12:55.000Z"
+  },
+  {
+   "id": "rif-token",
+   "symbol": "rif",
+   "name": "Rootstock Infrastructure Framework",
+   "market_cap": 30468350,
+   "total_volume": 7723528,
+   "current_price": 0.03046503,
+   "ath": 0.455938,
+   "ath_date": "2021-04-12T13:44:18.000Z"
+  },
+  {
+   "id": "io",
+   "symbol": "io",
+   "name": "io.net",
+   "market_cap": 30210379,
+   "total_volume": 7498069,
+   "current_price": 0.068302,
+   "ath": 6.43,
+   "ath_date": "2024-06-12T13:14:55.000Z"
+  },
+  {
+   "id": "deapcoin",
+   "symbol": "dep",
+   "name": "DEAPCOIN",
+   "market_cap": 27530331,
+   "total_volume": 73942,
+   "current_price": 0.0009222,
+   "ath": 0.07894,
+   "ath_date": "2021-11-24T15:45:00.000Z"
+  },
+  {
+   "id": "obligate-trade-finance-yield",
+   "symbol": "otfy",
+   "name": "Obligate Trade Finance Yield",
+   "market_cap": 26315718,
+   "total_volume": 3351.47,
+   "current_price": 1.032,
+   "ath": 1.033,
+   "ath_date": "2026-12-04T15:55:30.000Z"
+  },
+  {
+   "id": "bless-2",
+   "symbol": "bless",
+   "name": "Bless",
+   "market_cap": 26309388,
+   "total_volume": 5633116,
+   "current_price": 0.01421466,
+   "ath": 0.218135,
+   "ath_date": "2025-10-15T13:47:01.000Z"
+  },
+  {
+   "id": "holoworld",
+   "symbol": "holo",
+   "name": "Holoworld",
+   "market_cap": 26308907,
+   "total_volume": 2358801,
+   "current_price": 0.03034513,
+   "ath": 0.775714,
+   "ath_date": "2025-09-11T04:11:26.000Z"
+  },
+  {
+   "id": "nosana",
+   "symbol": "nos",
+   "name": "Nosana",
+   "market_cap": 24781503,
+   "total_volume": 547947,
+   "current_price": 0.247816,
+   "ath": 7.83,
+   "ath_date": "2024-03-06T11:15:02.000Z"
+  },
+  {
+   "id": "bio-protocol",
+   "symbol": "bio",
+   "name": "Bio Protocol",
+   "market_cap": 24586381,
+   "total_volume": 8103695,
+   "current_price": 0.01145883,
+   "ath": 0.888995,
+   "ath_date": "2025-01-03T05:16:10.000Z"
+  },
+  {
+   "id": "ishares-0-3-month-treasury-bond-etf-ondo-tokenized-etf",
+   "symbol": "sgovon",
+   "name": "iShares 0-3 Month Treasury Bond ETF (Ondo Tokenized ETF)",
+   "market_cap": 24428900,
+   "total_volume": 1918.53,
+   "current_price": 102.87,
+   "ath": 117.49,
+   "ath_date": "2026-09-18T06:32:40.000Z"
+  },
+  {
+   "id": "ishares-silver-trust-ondo-tokenized-stock",
+   "symbol": "slvon",
+   "name": "iShares Silver Trust (Ondo Tokenized Stock)",
+   "market_cap": 21676264,
+   "total_volume": 639221,
+   "current_price": 41.5,
+   "ath": 109.63,
+   "ath_date": "2026-01-29T06:20:58.000Z"
+  },
+  {
+   "id": "quantus",
+   "symbol": "qtc",
+   "name": "Quantus",
+   "market_cap": 20485329,
+   "total_volume": 4017608,
+   "current_price": 53.43,
+   "ath": 186.19,
+   "ath_date": "2026-10-08T10:21:20.000Z"
+  },
+  {
+   "id": "zylo-ecosystem",
+   "symbol": "zylo",
+   "name": "Zylo Ecosystem",
+   "market_cap": 20296232,
+   "total_volume": 124194,
+   "current_price": 0.02422296,
+   "ath": 0.04120513,
+   "ath_date": "2026-08-30T14:06:40.000Z"
+  },
+  {
+   "id": "openai-republic-pre-ipo",
+   "symbol": "preopai",
+   "name": "OpenAI (Republic Pre-IPO)",
+   "market_cap": 20292834,
+   "total_volume": 421393,
+   "current_price": 697.81,
+   "ath": 1033.95,
+   "ath_date": "2026-05-27T05:05:00.000Z"
+  },
+  {
+   "id": "ondo-magnificent-7-and-crypto-portfolio",
+   "symbol": "mag7xon",
+   "name": "Ondo Magnificent 7 and Crypto Portfolio",
+   "market_cap": 20287462,
+   "total_volume": 1397.35,
+   "current_price": 4.59,
+   "ath": 6.53,
+   "ath_date": "2026-10-06T14:06:50.000Z"
+  },
+  {
+   "id": "ishares-20-year-treasury-bond-etf-ondo-tokenized-etf",
+   "symbol": "tlton",
+   "name": "iShares 20+ Year Treasury Bond ETF (Ondo Tokenized ETF)",
+   "market_cap": 19386794,
+   "total_volume": 1334.3,
+   "current_price": 84.74,
+   "ath": 95.54,
+   "ath_date": "2025-10-26T21:27:32.000Z"
+  },
+  {
+   "id": "metaplex",
+   "symbol": "mplx",
+   "name": "Metaplex",
+   "market_cap": 18682988,
+   "total_volume": 2340766,
+   "current_price": 0.03970226,
+   "ath": 0.896784,
+   "ath_date": "2022-09-19T19:29:58.000Z"
+  },
+  {
+   "id": "neuberger-securitize-high-income-tokenized-fund",
+   "symbol": "hinc",
+   "name": "Neuberger Securitize High Income Tokenized Fund",
+   "market_cap": 18420713,
+   "total_volume": 0.0,
+   "current_price": 980.04,
+   "ath": 1004.86,
+   "ath_date": "2026-08-28T08:10:10.000Z"
+  },
+  {
+   "id": "magic-eden",
+   "symbol": "me",
+   "name": "Magic Eden",
+   "market_cap": 16759256,
+   "total_volume": 2104020,
+   "current_price": 0.02630687,
+   "ath": 17.0,
+   "ath_date": "2024-12-10T06:00:45.000Z"
+  },
+  {
+   "id": "ondo-ai-leaders-portfolio",
+   "symbol": "brainon",
+   "name": "Ondo AI Leaders Portfolio",
+   "market_cap": 16701133,
+   "total_volume": 3192.68,
+   "current_price": 3.81,
+   "ath": 5.9,
+   "ath_date": "2026-10-07T05:42:10.000Z"
+  },
+  {
+   "id": "ishares-core-msci-eafe-etf-ondo-tokenized-etf",
+   "symbol": "iefaon",
+   "name": "iShares Core MSCI EAFE ETF (Ondo Tokenized ETF)",
+   "market_cap": 16609727,
+   "total_volume": 198110,
+   "current_price": 96.93,
+   "ath": 107.39,
+   "ath_date": "2026-02-15T17:16:27.000Z"
+  },
+  {
+   "id": "defi-janus-henderson-anemoy-aaa-clo-fund",
+   "symbol": "dejaaa",
+   "name": "DeFi Janus Henderson Anemoy AAA CLO Fund",
+   "market_cap": 16101386,
+   "total_volume": 0.0,
+   "current_price": 1.058,
+   "ath": 2.05,
+   "ath_date": "2026-04-05T20:49:00.000Z"
+  },
+  {
+   "id": "strikecoin",
+   "symbol": "strx",
+   "name": "StrikeX",
+   "market_cap": 15399501,
+   "total_volume": 16330.0,
+   "current_price": 0.0175007,
+   "ath": 0.332212,
+   "ath_date": "2021-11-22T10:51:17.000Z"
+  },
+  {
+   "id": "carv",
+   "symbol": "carv",
+   "name": "CARV",
+   "market_cap": 14921898,
+   "total_volume": 1125001,
+   "current_price": 0.02000458,
+   "ath": 1.36,
+   "ath_date": "2024-11-02T07:50:28.000Z"
+  },
+  {
+   "id": "credible-finance",
+   "symbol": "cred",
+   "name": "Credible Finance",
+   "market_cap": 14780537,
+   "total_volume": 7255.02,
+   "current_price": 0.652181,
+   "ath": 1.042,
+   "ath_date": "2026-07-27T06:08:50.000Z"
+  },
+  {
+   "id": "ishares-core-us-aggregate-bond-etf-ondo-tokenized-etf",
+   "symbol": "aggon",
+   "name": "iShares Core US Aggregate Bond ETF (Ondo Tokenized ETF)",
+   "market_cap": 14560088,
+   "total_volume": 4638.71,
+   "current_price": 97.34,
+   "ath": 107.89,
+   "ath_date": "2026-02-26T02:25:12.000Z"
+  },
+  {
+   "id": "woo-network",
+   "symbol": "woo",
+   "name": "WOO",
+   "market_cap": 14153461,
+   "total_volume": 3051289,
+   "current_price": 0.00762475,
+   "ath": 1.78,
+   "ath_date": "2021-11-15T05:44:18.000Z"
+  },
+  {
+   "id": "tree-capital",
+   "symbol": "tree",
+   "name": "Tree",
+   "market_cap": 14063462,
+   "total_volume": 180318,
+   "current_price": 0.156227,
+   "ath": 0.429346,
+   "ath_date": "2025-08-12T10:37:00.000Z"
+  },
+  {
+   "id": "silencio",
+   "symbol": "slc",
+   "name": "Silencio",
+   "market_cap": 14006196,
+   "total_volume": 180455,
+   "current_price": 0.00039465,
+   "ath": 0.00061185,
+   "ath_date": "2025-02-02T12:41:09.000Z"
+  },
+  {
+   "id": "croatian-ff-fan-token",
+   "symbol": "vatreni",
+   "name": "Croatian Football Federation Token",
+   "market_cap": 13874106,
+   "total_volume": 4455.18,
+   "current_price": 0.843415,
+   "ath": 2.63,
+   "ath_date": "2026-04-10T00:48:00.000Z"
+  },
+  {
+   "id": "home",
+   "symbol": "home",
+   "name": "HOME",
+   "market_cap": 13587247,
+   "total_volume": 2362113,
+   "current_price": 0.00310412,
+   "ath": 0.074757,
+   "ath_date": "2026-06-07T09:01:30.000Z"
+  },
+  {
+   "id": "stepn",
+   "symbol": "gmt",
+   "name": "GMT",
+   "market_cap": 12836148,
+   "total_volume": 4103270,
+   "current_price": 0.00412572,
+   "ath": 4.11,
+   "ath_date": "2022-04-27T19:29:53.000Z"
+  },
+  {
+   "id": "concierge-io",
+   "symbol": "ava",
+   "name": "AVA (Travala)",
+   "market_cap": 12760342,
+   "total_volume": 3909009,
+   "current_price": 0.182223,
+   "ath": 6.45,
+   "ath_date": "2021-04-13T23:24:28.000Z"
+  },
+  {
+   "id": "ishares-us-equity-factor-rotation-active-etf-ondo-tokenized",
+   "symbol": "dynfon",
+   "name": "iShares US Equity Factor Rotation Active ETF (Ondo Tokenized)",
+   "market_cap": 12571038,
+   "total_volume": 0.0,
+   "current_price": 63.69,
+   "ath": 78.54,
+   "ath_date": "2026-09-29T11:40:30.000Z"
+  },
+  {
+   "id": "spacex-republic-pre-ipo",
+   "symbol": "prespcx",
+   "name": "SpaceX (Republic Pre-IPO)",
+   "market_cap": 12408443,
+   "total_volume": 196602,
+   "current_price": 130.68,
+   "ath": 947.28,
+   "ath_date": "2026-05-25T08:23:00.000Z"
+  },
+  {
+   "id": "tina",
+   "symbol": "tina",
+   "name": "TINA",
+   "market_cap": 12278778,
+   "total_volume": 79870,
+   "current_price": 0.00245578,
+   "ath": 0.00266498,
+   "ath_date": "2026-11-23T14:27:50.000Z"
+  },
+  {
+   "id": "audius",
+   "symbol": "audio",
+   "name": "Audius",
+   "market_cap": 12251520,
+   "total_volume": 1951245,
+   "current_price": 0.00828825,
+   "ath": 4.95,
+   "ath_date": "2021-03-27T07:45:35.000Z"
+  },
+  {
+   "id": "ishares-core-s-p-total-us-stock-market-etf-ondo-tokenized-etf",
+   "symbol": "itoton",
+   "name": "iShares Core S&P Total US Stock Market ETF (Ondo Tokenized ETF)",
+   "market_cap": 12133221,
+   "total_volume": 0.0,
+   "current_price": 161.54,
+   "ath": 182.7,
+   "ath_date": "2026-10-13T08:08:50.000Z"
+  },
+  {
+   "id": "connect-token-wct",
+   "symbol": "wct",
+   "name": "WalletConnect Token",
+   "market_cap": 11662422,
+   "total_volume": 5462046,
+   "current_price": 0.02304134,
+   "ath": 1.34,
+   "ath_date": "2025-05-30T23:55:32.000Z"
+  },
+  {
+   "id": "antfun",
+   "symbol": "antfun",
+   "name": "AntFun",
+   "market_cap": 11638430,
+   "total_volume": 292457,
+   "current_price": 0.00616563,
+   "ath": 0.091529,
+   "ath_date": "2026-09-15T14:28:00.000Z"
+  },
+  {
+   "id": "flock-2",
+   "symbol": "flock",
+   "name": "FLOCK",
+   "market_cap": 11511569,
+   "total_volume": 1166431,
+   "current_price": 0.02167094,
+   "ath": 0.667394,
+   "ath_date": "2025-09-08T18:56:42.000Z"
+  },
+  {
+   "id": "rhea-2",
+   "symbol": "rhea",
+   "name": "RHEA",
+   "market_cap": 11436120,
+   "total_volume": 1169440,
+   "current_price": 0.02777806,
+   "ath": 0.199879,
+   "ath_date": "2026-09-27T23:25:30.000Z"
+  },
+  {
+   "id": "ishares-international-country-rotation-active-etf-ondo-tokenized",
+   "symbol": "coroon",
+   "name": "iShares International Country Rotation Active ETF (Ondo Tokenized)",
+   "market_cap": 11419800,
+   "total_volume": 0.0,
+   "current_price": 34.57,
+   "ath": 41.37,
+   "ath_date": "2026-09-29T11:40:30.000Z"
+  },
+  {
+   "id": "kled-ai",
+   "symbol": "kled",
+   "name": "Kled AI",
+   "market_cap": 11280309,
+   "total_volume": 449861,
+   "current_price": 0.01128572,
+   "ath": 0.056163,
+   "ath_date": "2026-01-15T06:06:15.000Z"
+  },
+  {
+   "id": "ishares-msci-eafe-etf-ondo-tokenized-etf",
+   "symbol": "efaon",
+   "name": "iShares MSCI EAFE ETF (Ondo Tokenized ETF)",
+   "market_cap": 10955364,
+   "total_volume": 0.0,
+   "current_price": 104.39,
+   "ath": 119.9,
+   "ath_date": "2026-09-29T11:40:30.000Z"
+  },
+  {
+   "id": "ishares-tips-bond-etf-ondo-tokenized-etf",
+   "symbol": "tipon",
+   "name": "iShares TIPS Bond ETF (Ondo Tokenized ETF)",
+   "market_cap": 10954111,
+   "total_volume": 0.0,
+   "current_price": 109.12,
+   "ath": 132.81,
+   "ath_date": "2026-06-13T19:44:00.000Z"
+  },
+  {
+   "id": "solstice",
+   "symbol": "slx",
+   "name": "Solstice",
+   "market_cap": 10592107,
+   "total_volume": 1805488,
+   "current_price": 0.01957447,
+   "ath": 0.658167,
+   "ath_date": "2026-06-27T18:16:40.000Z"
+  },
+  {
+   "id": "world-mobile-token",
+   "symbol": "wmtx",
+   "name": "World Mobile Token",
+   "market_cap": 10580460,
+   "total_volume": 168474,
+   "current_price": 0.01243505,
+   "ath": 0.979732,
+   "ath_date": "2022-02-16T23:00:01.000Z"
+  },
+  {
+   "id": "tensor",
+   "symbol": "tnsr",
+   "name": "Tensor",
+   "market_cap": 10552527,
+   "total_volume": 5954975,
+   "current_price": 0.01419312,
+   "ath": 2.23,
+   "ath_date": "2024-04-08T07:35:40.000Z"
+  },
+  {
+   "id": "idlemine",
+   "symbol": "idle",
+   "name": "IdleMine",
+   "market_cap": 10421949,
+   "total_volume": 118890,
+   "current_price": 0.00104203,
+   "ath": 0.00337292,
+   "ath_date": "2026-01-28T04:16:11.000Z"
+  },
+  {
+   "id": "spdr-gold-shares-ondo-tokenized",
+   "symbol": "gldon",
+   "name": "SPDR Gold Shares (Ondo Tokenized)",
+   "market_cap": 10206011,
+   "total_volume": 1218495,
+   "current_price": 349.45,
+   "ath": 512.56,
+   "ath_date": "2026-01-28T22:28:12.000Z"
+  },
+  {
+   "id": "bonfida",
+   "symbol": "fida",
+   "name": "Bonfida",
+   "market_cap": 10122753,
+   "total_volume": 1409722,
+   "current_price": 0.01021779,
+   "ath": 18.77,
+   "ath_date": "2021-11-03T12:34:33.000Z"
+  },
+  {
+   "id": "pocket-network",
+   "symbol": "pokt",
+   "name": "Pocket Network",
+   "market_cap": 9565627,
+   "total_volume": 779071,
+   "current_price": 0.00402773,
+   "ath": 3.11,
+   "ath_date": "2022-01-15T23:15:26.000Z"
+  },
+  {
+   "id": "ondo-diversified-growrth-powered-by-blackrock",
+   "symbol": "blkdigon",
+   "name": "Ondo Diversified Growth Powered by BlackRock",
+   "market_cap": 9513958,
+   "total_volume": 3269.34,
+   "current_price": 4.64,
+   "ath": 5.27,
+   "ath_date": "2026-10-09T12:09:10.000Z"
+  },
+  {
+   "id": "bubblemaps",
+   "symbol": "bmt",
+   "name": "Bubblemaps",
+   "market_cap": 9440828,
+   "total_volume": 4920352,
+   "current_price": 0.01209557,
+   "ath": 0.317341,
+   "ath_date": "2025-03-18T07:20:52.000Z"
+  },
+  {
+   "id": "alethea-artificial-liquid-intelligence-token",
+   "symbol": "ali",
+   "name": "Artificial Liquid Intelligence",
+   "market_cap": 9355513,
+   "total_volume": 115315,
+   "current_price": 0.0009479,
+   "ath": 0.201312,
+   "ath_date": "2022-04-01T17:23:27.000Z"
+  },
+  {
+   "id": "perle",
+   "symbol": "prl",
+   "name": "Perle",
+   "market_cap": 9293121,
+   "total_volume": 1654833,
+   "current_price": 0.053108,
+   "ath": 0.46776,
+   "ath_date": "2026-08-19T00:36:20.000Z"
+  },
+  {
+   "id": "1win-token",
+   "symbol": "1win",
+   "name": "1win Token",
+   "market_cap": 9181595,
+   "total_volume": 674130,
+   "current_price": 0.03438817,
+   "ath": 0.061849,
+   "ath_date": "2026-11-07T09:13:40.000Z"
+  },
+  {
+   "id": "staked-usd-infra",
+   "symbol": "susd.infra",
+   "name": "Staked USD.infra",
+   "market_cap": 9155897,
+   "total_volume": 14497.8,
+   "current_price": 1.015,
+   "ath": 1.03,
+   "ath_date": "2026-11-29T07:30:10.000Z"
+  },
+  {
+   "id": "chaingpt",
+   "symbol": "cgpt",
+   "name": "ChainGPT",
+   "market_cap": 9079508,
+   "total_volume": 1238793,
+   "current_price": 0.00971928,
+   "ath": 0.555799,
+   "ath_date": "2024-03-12T04:05:22.000Z"
+  },
+  {
+   "id": "realio-network",
+   "symbol": "rio",
+   "name": "Realio Network Token",
+   "market_cap": 8918589,
+   "total_volume": 251084,
+   "current_price": 0.02732453,
+   "ath": 5.12,
+   "ath_date": "2020-09-16T07:46:05.000Z"
+  },
+  {
+   "id": "ishares-core-msci-emerging-markets-etf-ondo-tokenized-etf",
+   "symbol": "iemgon",
+   "name": "iShares Core MSCI Emerging Markets ETF (Ondo Tokenized ETF)",
+   "market_cap": 8905039,
+   "total_volume": 53.45,
+   "current_price": 73.04,
+   "ath": 129.85,
+   "ath_date": "2025-11-29T18:21:19.000Z"
+  },
+  {
+   "id": "orderly-network",
+   "symbol": "order",
+   "name": "Orderly",
+   "market_cap": 8852399,
+   "total_volume": 1341475,
+   "current_price": 0.02018986,
+   "ath": 0.491538,
+   "ath_date": "2025-10-06T03:08:22.000Z"
+  },
+  {
+   "id": "autonolas",
+   "symbol": "olas",
+   "name": "Autonolas",
+   "market_cap": 8695201,
+   "total_volume": 139777,
+   "current_price": 0.02839235,
+   "ath": 8.47,
+   "ath_date": "2024-01-02T22:34:54.000Z"
+  },
+  {
+   "id": "huma-finance",
+   "symbol": "huma",
+   "name": "Huma Finance",
+   "market_cap": 8663579,
+   "total_volume": 4266793,
+   "current_price": 0.00499609,
+   "ath": 0.115647,
+   "ath_date": "2025-05-26T04:20:35.000Z"
+  },
+  {
+   "id": "starpower",
+   "symbol": "star",
+   "name": "Starpower",
+   "market_cap": 8635984,
+   "total_volume": 1686462,
+   "current_price": 0.02135658,
+   "ath": 0.232835,
+   "ath_date": "2026-07-17T09:07:50.000Z"
+  },
+  {
+   "id": "billions-network",
+   "symbol": "bill",
+   "name": "Billions Network",
+   "market_cap": 8521638,
+   "total_volume": 2266499,
+   "current_price": 0.00351311,
+   "ath": 0.233475,
+   "ath_date": "2026-05-15T08:41:00.000Z"
+  },
+  {
+   "id": "galatasaray-fan-token",
+   "symbol": "gal",
+   "name": "Galatasaray Fan Token",
+   "market_cap": 8349236,
+   "total_volume": 831288,
+   "current_price": 0.905618,
+   "ath": 33.63,
+   "ath_date": "2021-05-14T18:50:14.000Z"
+  },
+  {
+   "id": "portal-2",
+   "symbol": "portal",
+   "name": "Portal",
+   "market_cap": 8305864,
+   "total_volume": 3973558,
+   "current_price": 0.00928649,
+   "ath": 3.36,
+   "ath_date": "2024-02-29T02:05:01.000Z"
+  },
+  {
+   "id": "ishares-russell-1000-growth-etf-ondo-tokenized-etf",
+   "symbol": "iwfon",
+   "name": "iShares Russell 1000 Growth ETF (Ondo Tokenized ETF)",
+   "market_cap": 8188874,
+   "total_volume": 0.0,
+   "current_price": 431.58,
+   "ath": 537.96,
+   "ath_date": "2026-06-01T08:26:00.000Z"
+  },
+  {
+   "id": "wecan",
+   "symbol": "wecan",
+   "name": "Wecan",
+   "market_cap": 8155725,
+   "total_volume": 26366,
+   "current_price": 0.00135929,
+   "ath": 0.01762879,
+   "ath_date": "2023-12-21T09:10:00.000Z"
+  },
+  {
+   "id": "doodles",
+   "symbol": "dood",
+   "name": "Doodles",
+   "market_cap": 8080581,
+   "total_volume": 3583514,
+   "current_price": 0.00103536,
+   "ath": 0.01753469,
+   "ath_date": "2025-10-06T21:09:59.000Z"
+  },
+  {
+   "id": "kyros-restaked-sol",
+   "symbol": "kysol",
+   "name": "Kyros Restaked SOL",
+   "market_cap": 7968753,
+   "total_volume": 2.99,
+   "current_price": 78.35,
+   "ath": 344.77,
+   "ath_date": "2025-01-19T03:11:56.000Z"
+  },
+  {
+   "id": "natix-network",
+   "symbol": "natix",
+   "name": "NATIX Network",
+   "market_cap": 7546556,
+   "total_volume": 136046,
+   "current_price": 0.00011892,
+   "ath": 0.00197488,
+   "ath_date": "2025-05-29T19:00:45.000Z"
+  },
+  {
+   "id": "save",
+   "symbol": "save",
+   "name": "Save",
+   "market_cap": 7500287,
+   "total_volume": 7.04,
+   "current_price": 0.150007,
+   "ath": 1.2,
+   "ath_date": "2024-12-13T22:15:54.000Z"
+  },
+  {
+   "id": "imo",
+   "symbol": "imo",
+   "name": "IMO",
+   "market_cap": 7452212,
+   "total_volume": 68339,
+   "current_price": 0.543832,
+   "ath": 4.15,
+   "ath_date": "2024-12-05T10:22:58.000Z"
+  },
+  {
+   "id": "chex-token",
+   "symbol": "chex",
+   "name": "Chintai",
+   "market_cap": 7422541,
+   "total_volume": 47550,
+   "current_price": 0.00593452,
+   "ath": 0.804342,
+   "ath_date": "2024-12-16T18:50:34.000Z"
+  },
+  {
+   "id": "ishares-us-industry-rotation-active-etf-ondo-tokenized",
+   "symbol": "inroon",
+   "name": "iShares US Industry Rotation Active ETF (Ondo Tokenized)",
+   "market_cap": 7298929,
+   "total_volume": 0.0,
+   "current_price": 34.9,
+   "ath": 38.58,
+   "ath_date": "2026-10-08T15:25:10.000Z"
+  },
+  {
+   "id": "ondo-high-income-powered-by-blackrock",
+   "symbol": "blkhion",
+   "name": "Ondo High Income Powered by BlackRock",
+   "market_cap": 7181876,
+   "total_volume": 2973.61,
+   "current_price": 4.89,
+   "ath": 6.03,
+   "ath_date": "2026-10-06T13:31:20.000Z"
+  },
+  {
+   "id": "ishares-large-cap-core-active-etf-ondo-tokenized",
+   "symbol": "blcron",
+   "name": "iShares Large Cap Core Active ETF (Ondo Tokenized)",
+   "market_cap": 7136164,
+   "total_volume": 0.0,
+   "current_price": 47.01,
+   "ath": 54.83,
+   "ath_date": "2026-09-29T11:40:30.000Z"
+  },
+  {
+   "id": "lingo",
+   "symbol": "lingo",
+   "name": "Lingo",
+   "market_cap": 7062221,
+   "total_volume": 150382,
+   "current_price": 0.01008393,
+   "ath": 0.686987,
+   "ath_date": "2024-12-16T12:21:03.000Z"
+  },
+  {
+   "id": "fluent-network",
+   "symbol": "blend",
+   "name": "Fluent",
+   "market_cap": 6795052,
+   "total_volume": 2701641,
+   "current_price": 0.0339501,
+   "ath": 0.251926,
+   "ath_date": "2026-04-29T04:39:00.000Z"
+  },
+  {
+   "id": "humidifi",
+   "symbol": "wet",
+   "name": "HumidiFi",
+   "market_cap": 6753880,
+   "total_volume": 687627,
+   "current_price": 0.02936716,
+   "ath": 0.333169,
+   "ath_date": "2025-12-10T04:07:09.000Z"
+  },
+  {
+   "id": "coin98",
+   "symbol": "c98",
+   "name": "Coin98",
+   "market_cap": 6673214,
+   "total_volume": 8913825,
+   "current_price": 0.00666577,
+   "ath": 6.42,
+   "ath_date": "2021-08-25T04:26:13.000Z"
+  },
+  {
+   "id": "nullmask",
+   "symbol": "mask",
+   "name": "Nullmask",
+   "market_cap": 6572642,
+   "total_volume": 451174,
+   "current_price": 0.01174515,
+   "ath": 0.060059,
+   "ath_date": "2026-10-16T20:55:00.000Z"
+  },
+  {
+   "id": "solayer",
+   "symbol": "layer",
+   "name": "Solayer",
+   "market_cap": 6557067,
+   "total_volume": 10127674,
+   "current_price": 0.03130479,
+   "ath": 3.39,
+   "ath_date": "2025-05-04T22:55:39.000Z"
+  },
+  {
+   "id": "og-fan-token",
+   "symbol": "og",
+   "name": "OG Fan Token",
+   "market_cap": 6532367,
+   "total_volume": 634806,
+   "current_price": 1.31,
+   "ath": 24.78,
+   "ath_date": "2025-09-10T14:17:25.000Z"
+  },
+  {
+   "id": "ishares-msci-emerging-markets-etf-ondo-tokenized-etf",
+   "symbol": "eemon",
+   "name": "iShares MSCI Emerging Markets ETF (Ondo Tokenized ETF)",
+   "market_cap": 6489318,
+   "total_volume": 343.63,
+   "current_price": 59.36,
+   "ath": 77.32,
+   "ath_date": "2026-05-31T17:01:30.000Z"
+  },
+  {
+   "id": "liquid-mercury",
+   "symbol": "merc",
+   "name": "Liquid Mercury",
+   "market_cap": 6354572,
+   "total_volume": 246.89,
+   "current_price": 0.00155217,
+   "ath": 1.001,
+   "ath_date": "2024-06-06T09:15:06.000Z"
+  },
+  {
+   "id": "graphite-protocol",
+   "symbol": "gp",
+   "name": "Graphite Protocol",
+   "market_cap": 6338173,
+   "total_volume": 296308,
+   "current_price": 0.177011,
+   "ath": 6.89,
+   "ath_date": "2025-07-26T15:48:16.000Z"
+  },
+  {
+   "id": "vnx",
+   "symbol": "vnx",
+   "name": "VNX",
+   "market_cap": 6177480,
+   "total_volume": 25.31,
+   "current_price": 0.02106859,
+   "ath": 0.07466,
+   "ath_date": "2025-05-15T14:15:30.000Z"
+  },
+  {
+   "id": "atletico-madrid",
+   "symbol": "atm",
+   "name": "Atletico Madrid Fan Token",
+   "market_cap": 6151486,
+   "total_volume": 1451746,
+   "current_price": 0.653097,
+   "ath": 58.46,
+   "ath_date": "2021-05-16T05:28:09.000Z"
+  },
+  {
+   "id": "proshares-ultrapro-qqq-ondo-tokenized",
+   "symbol": "tqqqon",
+   "name": "ProShares UltraPro QQQ (Ondo Tokenized)",
+   "market_cap": 6073556,
+   "total_volume": 1143301,
+   "current_price": 49.11,
+   "ath": 88.32,
+   "ath_date": "2026-06-03T13:34:00.000Z"
+  },
+  {
+   "id": "access-protocol",
+   "symbol": "acs",
+   "name": "Access Protocol",
+   "market_cap": 5967114,
+   "total_volume": 91387,
+   "current_price": 0.00010615,
+   "ath": 0.02687893,
+   "ath_date": "2023-02-15T17:23:46.000Z"
+  },
+  {
+   "id": "smardex",
+   "symbol": "sdex",
+   "name": "SMARDEX",
+   "market_cap": 5944555,
+   "total_volume": 12022.27,
+   "current_price": 0.00060558,
+   "ath": 0.02634045,
+   "ath_date": "2024-03-11T07:15:49.000Z"
+  },
+  {
+   "id": "delysium",
+   "symbol": "agi",
+   "name": "Delysium",
+   "market_cap": 5933450,
+   "total_volume": 333477,
+   "current_price": 0.00227499,
+   "ath": 0.672035,
+   "ath_date": "2024-03-09T15:55:28.000Z"
+  },
+  {
+   "id": "infinex-2",
+   "symbol": "inx",
+   "name": "Infinex",
+   "market_cap": 5698005,
+   "total_volume": 1781329,
+   "current_price": 0.00286066,
+   "ath": 0.03339159,
+   "ath_date": "2026-01-30T11:03:44.000Z"
+  },
+  {
+   "id": "ishares-russell-2000-value-etf-ondo-tokenized-etf",
+   "symbol": "iwnon",
+   "name": "iShares Russell 2000 Value ETF (Ondo Tokenized ETF)",
+   "market_cap": 5202371,
+   "total_volume": 0.0,
+   "current_price": 210.61,
+   "ath": 234.18,
+   "ath_date": "2026-08-17T11:45:10.000Z"
+  },
+  {
+   "id": "drift-protocol",
+   "symbol": "drift",
+   "name": "Drift Protocol",
+   "market_cap": 5197876,
+   "total_volume": 2581486,
+   "current_price": 0.00707793,
+   "ath": 2.6,
+   "ath_date": "2024-11-08T17:41:24.000Z"
+  },
+  {
+   "id": "sonic-svm",
+   "symbol": "sonic",
+   "name": "Sonic SVM",
+   "market_cap": 5072590,
+   "total_volume": 1057365,
+   "current_price": 0.01409125,
+   "ath": 1.23,
+   "ath_date": "2025-01-07T20:26:11.000Z"
+  },
+  {
+   "id": "riv-coin",
+   "symbol": "riv",
+   "name": "RIV Coin",
+   "market_cap": 4925881,
+   "total_volume": 377059,
+   "current_price": 0.00199117,
+   "ath": 0.04727658,
+   "ath_date": "2026-05-08T09:33:00.000Z"
+  },
+  {
+   "id": "fc-barcelona-fan-token",
+   "symbol": "bar",
+   "name": "FC Barcelona Fan Token",
+   "market_cap": 4858481,
+   "total_volume": 1623704,
+   "current_price": 0.161579,
+   "ath": 72.55,
+   "ath_date": "2021-04-21T02:48:40.000Z"
+  },
+  {
+   "id": "solomon",
+   "symbol": "solo",
+   "name": "Solomon",
+   "market_cap": 4848530,
+   "total_volume": 7075.45,
+   "current_price": 0.460835,
+   "ath": 1.41,
+   "ath_date": "2025-12-03T17:16:57.000Z"
+  },
+  {
+   "id": "ishares-a-i-innovation-and-tech-active-etf-ondo-tokenized",
+   "symbol": "baion",
+   "name": "iShares A.I. Innovation and Tech Active ETF (Ondo Tokenized)",
+   "market_cap": 4818094,
+   "total_volume": 0.0,
+   "current_price": 34.8,
+   "ath": 55.21,
+   "ath_date": "2026-06-22T20:16:20.000Z"
+  },
+  {
+   "id": "as-roma-fan-token",
+   "symbol": "asr",
+   "name": "AS Roma Fan Token",
+   "market_cap": 4804690,
+   "total_volume": 1868001,
+   "current_price": 0.519685,
+   "ath": 26.64,
+   "ath_date": "2020-12-29T07:38:37.000Z"
+  },
+  {
+   "id": "xmaquina",
+   "symbol": "deus",
+   "name": "XMAQUINA",
+   "market_cap": 4781465,
+   "total_volume": 18324.73,
+   "current_price": 0.0082705,
+   "ath": 0.066606,
+   "ath_date": "2026-05-29T10:00:00.000Z"
+  },
+  {
+   "id": "micron-technology-backpack-securities",
+   "symbol": "mu",
+   "name": "Micron Technology (Backpack Securities)",
+   "market_cap": 4743364,
+   "total_volume": 204881,
+   "current_price": 729.73,
+   "ath": 1247.24,
+   "ath_date": "2026-06-25T13:37:20.000Z"
+  },
+  {
+   "id": "oraichain-token",
+   "symbol": "orai",
+   "name": "Oraichain",
+   "market_cap": 4715159,
+   "total_volume": 173321,
+   "current_price": 0.242597,
+   "ath": 105.76,
+   "ath_date": "2021-02-19T15:29:50.000Z"
+  },
+  {
+   "id": "p2p-protocol",
+   "symbol": "p2p",
+   "name": "P2P Protocol",
+   "market_cap": 4631409,
+   "total_volume": 630.7,
+   "current_price": 0.387272,
+   "ath": 0.548022,
+   "ath_date": "2026-04-09T21:16:00.000Z"
+  },
+  {
+   "id": "gunz",
+   "symbol": "gun",
+   "name": "Gunz",
+   "market_cap": 4585246,
+   "total_volume": 2750865,
+   "current_price": 0.00107719,
+   "ath": 0.115004,
+   "ath_date": "2025-03-31T06:10:26.000Z"
+  },
+  {
+   "id": "ondo-5-targeted-income-tr-portfolio",
+   "symbol": "yld5on",
+   "name": "Ondo 5 Targeted Income TR Portfolio",
+   "market_cap": 4545684,
+   "total_volume": 2618.93,
+   "current_price": 4.89,
+   "ath": 5.2,
+   "ath_date": "2026-11-16T14:24:50.000Z"
+  },
+  {
+   "id": "crypto-of-thrones",
+   "symbol": "cot",
+   "name": "Crypto of Thrones",
+   "market_cap": 4527931,
+   "total_volume": 4527.44,
+   "current_price": 0.00454548,
+   "ath": 0.00696499,
+   "ath_date": "2026-11-27T16:38:50.000Z"
+  },
+  {
+   "id": "paris-saint-germain-fan-token",
+   "symbol": "psg",
+   "name": "Paris Saint-Germain Fan Token",
+   "market_cap": 4503466,
+   "total_volume": 1004874,
+   "current_price": 0.248168,
+   "ath": 58.79,
+   "ath_date": "2021-04-26T20:13:36.000Z"
+  },
+  {
+   "id": "edel",
+   "symbol": "edel",
+   "name": "Edel",
+   "market_cap": 4495154,
+   "total_volume": 539756,
+   "current_price": 0.00631657,
+   "ath": 0.110892,
+   "ath_date": "2025-11-19T22:35:57.000Z"
+  },
+  {
+   "id": "paal-ai",
+   "symbol": "paal",
+   "name": "PAAL AI",
+   "market_cap": 4440906,
+   "total_volume": 119173,
+   "current_price": 0.004446,
+   "ath": 0.859797,
+   "ath_date": "2024-03-10T00:04:37.000Z"
+  },
+  {
+   "id": "gamercoin",
+   "symbol": "ghx",
+   "name": "GamerCoin",
+   "market_cap": 4425060,
+   "total_volume": 77223,
+   "current_price": 0.00629606,
+   "ath": 0.916669,
+   "ath_date": "2021-04-14T05:49:51.000Z"
+  },
+  {
+   "id": "anthropic-prestocks-2",
+   "symbol": "anthropic",
+   "name": "Anthropic PreStocks",
+   "market_cap": 4258845,
+   "total_volume": 25015,
+   "current_price": 84.92,
+   "ath": 1408.85,
+   "ath_date": "2026-05-09T04:48:00.000Z"
+  },
+  {
+   "id": "rip-cars",
+   "symbol": "cars",
+   "name": "Rip Cars",
+   "market_cap": 4102400,
+   "total_volume": 8160.92,
+   "current_price": 0.159011,
+   "ath": 0.2839,
+   "ath_date": "2026-11-07T15:06:20.000Z"
+  },
+  {
+   "id": "united-states-oil-fund-ondo-tokenized",
+   "symbol": "usoon",
+   "name": "United States Oil Fund (Ondo Tokenized)",
+   "market_cap": 4054507,
+   "total_volume": 159304,
+   "current_price": 133.14,
+   "ath": 186.31,
+   "ath_date": "2026-10-25T13:25:20.000Z"
+  },
+  {
+   "id": "ishares-bitcoin-trust-ondo-tokenized",
+   "symbol": "ibiton",
+   "name": "iShares Bitcoin Trust (Ondo Tokenized)",
+   "market_cap": 4017212,
+   "total_volume": 1684.91,
+   "current_price": 25.25,
+   "ath": 53.19,
+   "ath_date": "2026-09-29T11:40:30.000Z"
+  },
+  {
+   "id": "roam-token",
+   "symbol": "roam",
+   "name": "ROAM Token",
+   "market_cap": 3946782,
+   "total_volume": 1257154,
+   "current_price": 0.01058229,
+   "ath": 0.409919,
+   "ath_date": "2025-03-06T10:26:24.000Z"
+  },
+  {
+   "id": "zeus-network",
+   "symbol": "zeus",
+   "name": "Zeus Network",
+   "market_cap": 3934962,
+   "total_volume": 3467568,
+   "current_price": 0.0042255,
+   "ath": 1.11,
+   "ath_date": "2024-04-08T01:00:52.000Z"
+  },
+  {
+   "id": "solidus-aitech",
+   "symbol": "acn",
+   "name": "AITECH Cloud Network",
+   "market_cap": 3928429,
+   "total_volume": 1031984,
+   "current_price": 0.00220247,
+   "ath": 0.493943,
+   "ath_date": "2024-03-12T21:09:55.000Z"
+  },
+  {
+   "id": "elephant-money-trunk",
+   "symbol": "trunk",
+   "name": "Elephant Money (TRUNK)",
+   "market_cap": 3890187,
+   "total_volume": 98015,
+   "current_price": 0.03116887,
+   "ath": 0.899901,
+   "ath_date": "2024-08-17T23:47:05.000Z"
+  },
+  {
+   "id": "ondo-big-5-core-allocation-portfolio",
+   "symbol": "big5on",
+   "name": "Ondo Big 5 Core Allocation Portfolio",
+   "market_cap": 3847109,
+   "total_volume": 9.48,
+   "current_price": 21.91,
+   "ath": 25.01,
+   "ath_date": "2026-11-12T16:24:40.000Z"
+  },
+  {
+   "id": "o-intelligence-coin",
+   "symbol": "oi",
+   "name": "O Intelligence Coin",
+   "market_cap": 3846828,
+   "total_volume": 35.68,
+   "current_price": 3846847,
+   "ath": 213062243,
+   "ath_date": "2025-02-22T16:16:16.000Z"
+  },
+  {
+   "id": "payai-network-2",
+   "symbol": "payai",
+   "name": "PayAI Network",
+   "market_cap": 3808950,
+   "total_volume": 652043,
+   "current_price": 0.0038092,
+   "ath": 0.01895245,
+   "ath_date": "2025-12-21T17:25:19.000Z"
+  },
+  {
+   "id": "parcl",
+   "symbol": "prcl",
+   "name": "Parcl",
+   "market_cap": 3799534,
+   "total_volume": 77131,
+   "current_price": 0.00416035,
+   "ath": 0.736957,
+   "ath_date": "2024-04-22T02:16:47.000Z"
+  },
+  {
+   "id": "solcasino-token",
+   "symbol": "scs",
+   "name": "Solcasino Token",
+   "market_cap": 3719169,
+   "total_volume": 11767.7,
+   "current_price": 0.00121187,
+   "ath": 0.03099588,
+   "ath_date": "2024-03-27T14:42:12.000Z"
+  },
+  {
+   "id": "dao-maker",
+   "symbol": "dao",
+   "name": "DAO Maker",
+   "market_cap": 3712061,
+   "total_volume": 501262,
+   "current_price": 0.01479385,
+   "ath": 8.71,
+   "ath_date": "2021-04-21T09:13:06.000Z"
+  },
+  {
+   "id": "real-4",
+   "symbol": "real",
+   "name": "Real",
+   "market_cap": 3543634,
+   "total_volume": 60.36,
+   "current_price": 0.00354362,
+   "ath": 0.177836,
+   "ath_date": "2025-09-24T10:45:06.000Z"
+  },
+  {
+   "id": "mil",
+   "symbol": "mil",
+   "name": "MIL",
+   "market_cap": 3454101,
+   "total_volume": 16057.02,
+   "current_price": 0.00284407,
+   "ath": 0.00984706,
+   "ath_date": "2026-01-22T05:48:06.000Z"
+  },
+  {
+   "id": "bankroll-2",
+   "symbol": "bankroll",
+   "name": "Bankroll",
+   "market_cap": 3368202,
+   "total_volume": 2803.89,
+   "current_price": 0.00336862,
+   "ath": 0.01171804,
+   "ath_date": "2026-10-23T15:09:20.000Z"
+  },
+  {
+   "id": "bitrise-token",
+   "symbol": "brise",
+   "name": "Bitgert",
+   "market_cap": 3353481,
+   "total_volume": 480524,
+   "current_price": 7.854e-09,
+   "ath": 1.84e-06,
+   "ath_date": "2022-03-07T00:25:04.000Z"
+  },
+  {
+   "id": "ishares-russell-2000-etf-ondo-tokenized-etf",
+   "symbol": "iwmon",
+   "name": "iShares Russell 2000 ETF (Ondo Tokenized ETF)",
+   "market_cap": 3229039,
+   "total_volume": 0.0,
+   "current_price": 276.1,
+   "ath": 316.11,
+   "ath_date": "2026-09-29T11:40:30.000Z"
+  },
+  {
+   "id": "paradex",
+   "symbol": "dime",
+   "name": "Paradex",
+   "market_cap": 3228132,
+   "total_volume": 27547,
+   "current_price": 0.01766001,
+   "ath": 0.102264,
+   "ath_date": "2026-10-11T08:27:50.000Z"
+  },
+  {
+   "id": "sodax",
+   "symbol": "soda",
+   "name": "SODAX",
+   "market_cap": 3217089,
+   "total_volume": 8674.55,
+   "current_price": 0.0029824,
+   "ath": 0.096354,
+   "ath_date": "2026-01-01T19:34:31.000Z"
+  },
+  {
+   "id": "juventus-fan-token",
+   "symbol": "juv",
+   "name": "Juventus Fan Token",
+   "market_cap": 3204945,
+   "total_volume": 871566,
+   "current_price": 0.190567,
+   "ath": 37.83,
+   "ath_date": "2020-12-21T05:19:35.000Z"
+  },
+  {
+   "id": "xborg",
+   "symbol": "xbg",
+   "name": "XBorg",
+   "market_cap": 3188272,
+   "total_volume": 5532.24,
+   "current_price": 0.00610101,
+   "ath": 0.41625,
+   "ath_date": "2024-12-15T17:05:28.000Z"
+  },
+  {
+   "id": "aspecta",
+   "symbol": "asp",
+   "name": "Aspecta",
+   "market_cap": 3165311,
+   "total_volume": 434164,
+   "current_price": 0.00651327,
+   "ath": 0.582459,
+   "ath_date": "2025-07-24T02:02:36.000Z"
+  },
+  {
+   "id": "ishares-china-large-cap-etf-ondo-tokenized",
+   "symbol": "fxion",
+   "name": "iShares China Large-Cap ETF (Ondo Tokenized)",
+   "market_cap": 3139701,
+   "total_volume": 3167427,
+   "current_price": 31.2,
+   "ath": 64.76,
+   "ath_date": "2026-09-07T09:47:40.000Z"
+  },
+  {
+   "id": "wilder-world",
+   "symbol": "wild",
+   "name": "Wilder World",
+   "market_cap": 3098868,
+   "total_volume": 67175,
+   "current_price": 0.00619813,
+   "ath": 7.44,
+   "ath_date": "2021-11-27T07:44:06.000Z"
+  },
+  {
+   "id": "ishares-core-s-p-midcap-etf-ondo-tokenized-etf",
+   "symbol": "ijhon",
+   "name": "iShares Core S&P MidCap ETF (Ondo Tokenized ETF)",
+   "market_cap": 3064931,
+   "total_volume": 0.0,
+   "current_price": 74.81,
+   "ath": 80.55,
+   "ath_date": "2026-08-17T03:21:30.000Z"
+  },
+  {
+   "id": "umbra",
+   "symbol": "umbra",
+   "name": "Umbra",
+   "market_cap": 3053253,
+   "total_volume": 69496,
+   "current_price": 0.220541,
+   "ath": 2.48,
+   "ath_date": "2025-10-12T23:45:11.000Z"
+  },
+  {
+   "id": "avici",
+   "symbol": "avici",
+   "name": "Avici",
+   "market_cap": 2790454,
+   "total_volume": 15698.53,
+   "current_price": 0.216324,
+   "ath": 7.56,
+   "ath_date": "2025-11-26T10:21:52.000Z"
+  },
+  {
+   "id": "hylo-leveraged-sol",
+   "symbol": "xsol",
+   "name": "Hylo Leveraged SOL",
+   "market_cap": 2782083,
+   "total_volume": 135202,
+   "current_price": 0.00930877,
+   "ath": 2.08,
+   "ath_date": "2025-10-26T17:43:20.000Z"
+  },
+  {
+   "id": "helium-mobile",
+   "symbol": "mobile",
+   "name": "Helium Mobile",
+   "market_cap": 2713949,
+   "total_volume": 2786.01,
+   "current_price": 3.04e-05,
+   "ath": 0.00777336,
+   "ath_date": "2023-12-18T22:39:20.000Z"
+  },
+  {
+   "id": "arsenal-fan-token",
+   "symbol": "afc",
+   "name": "Arsenal Fan Token",
+   "market_cap": 2641754,
+   "total_volume": 408397,
+   "current_price": 0.10022,
+   "ath": 8.13,
+   "ath_date": "2021-10-27T03:08:38.000Z"
+  },
+  {
+   "id": "heyanon",
+   "symbol": "anon",
+   "name": "Hey Anon",
+   "market_cap": 2597506,
+   "total_volume": 238423,
+   "current_price": 0.168886,
+   "ath": 24.73,
+   "ath_date": "2025-01-16T05:01:24.000Z"
+  },
+  {
+   "id": "ishares-total-return-active-etf-ondo-tokenized",
+   "symbol": "brtron",
+   "name": "iShares Total Return Active ETF (Ondo Tokenized)",
+   "market_cap": 2595188,
+   "total_volume": 0.0,
+   "current_price": 49.03,
+   "ath": 54.09,
+   "ath_date": "2026-09-29T11:40:30.000Z"
+  },
+  {
+   "id": "vitadao",
+   "symbol": "vita",
+   "name": "VitaDAO",
+   "market_cap": 2569226,
+   "total_volume": 9214.32,
+   "current_price": 0.097726,
+   "ath": 7.05,
+   "ath_date": "2025-01-03T13:30:38.000Z"
+  },
+  {
+   "id": "manchester-city-fan-token",
+   "symbol": "city",
+   "name": "Manchester City Fan Token",
+   "market_cap": 2511268,
+   "total_volume": 914626,
+   "current_price": 0.174037,
+   "ath": 36.19,
+   "ath_date": "2021-08-27T04:41:58.000Z"
+  },
+  {
+   "id": "the-digital-dinar",
+   "symbol": "dinar",
+   "name": "The Digital Dinar",
+   "market_cap": 2477702,
+   "total_volume": 0.0,
+   "current_price": 0.151028,
+   "ath": 0.214119,
+   "ath_date": "2026-09-27T08:18:20.000Z"
+  },
+  {
+   "id": "victorum-2",
+   "symbol": "vicpay",
+   "name": "Victorum",
+   "market_cap": 2431311,
+   "total_volume": 0.0,
+   "current_price": 0.00252856,
+   "ath": 0.143139,
+   "ath_date": "2026-03-10T09:18:07.000Z"
+  },
+  {
+   "id": "foxsy-ai",
+   "symbol": "foxsy",
+   "name": "Foxsy AI",
+   "market_cap": 2425430,
+   "total_volume": 1104260,
+   "current_price": 0.00188481,
+   "ath": 0.122755,
+   "ath_date": "2024-07-18T06:26:28.000Z"
+  },
+  {
+   "id": "ac-milan-fan-token",
+   "symbol": "acm",
+   "name": "AC Milan Fan Token",
+   "market_cap": 2423671,
+   "total_volume": 792618,
+   "current_price": 0.164101,
+   "ath": 23.2,
+   "ath_date": "2021-02-24T03:58:10.000Z"
+  },
+  {
+   "id": "international-stable-currency",
+   "symbol": "isc",
+   "name": "International Stable Currency",
+   "market_cap": 2404532,
+   "total_volume": 4627.15,
+   "current_price": 2.15,
+   "ath": 3.15,
+   "ath_date": "2025-12-03T23:29:44.000Z"
+  },
+  {
+   "id": "roundhill-memory-etf-ondo-tokenized",
+   "symbol": "dramon",
+   "name": "Roundhill Memory ETF (Ondo Tokenized)",
+   "market_cap": 2318500,
+   "total_volume": 182454,
+   "current_price": 41.45,
+   "ath": 97.93,
+   "ath_date": "2026-07-05T12:19:30.000Z"
+  },
+  {
+   "id": "math",
+   "symbol": "math",
+   "name": "MATH",
+   "market_cap": 2245477,
+   "total_volume": 31715,
+   "current_price": 0.01177833,
+   "ath": 3.15,
+   "ath_date": "2021-03-20T11:38:09.000Z"
+  },
+  {
+   "id": "suku",
+   "symbol": "suku",
+   "name": "SUKU",
+   "market_cap": 2221349,
+   "total_volume": 26020,
+   "current_price": 0.00320962,
+   "ath": 1.51,
+   "ath_date": "2021-11-04T01:14:11.000Z"
+  },
+  {
+   "id": "gold-11",
+   "symbol": "gold",
+   "name": "GOLD",
+   "market_cap": 2153856,
+   "total_volume": 32584,
+   "current_price": 3738.03,
+   "ath": 9999.99,
+   "ath_date": "2026-03-04T14:10:15.000Z"
+  },
+  {
+   "id": "trabzonspor-fan-token",
+   "symbol": "tra",
+   "name": "Trabzonspor Fan Token",
+   "market_cap": 2145802,
+   "total_volume": 309266,
+   "current_price": 0.232623,
+   "ath": 9.77,
+   "ath_date": "2022-03-31T19:50:50.000Z"
+  },
+  {
+   "id": "sat-rush",
+   "symbol": "rush",
+   "name": "Sat Rush",
+   "market_cap": 2057760,
+   "total_volume": 19681.58,
+   "current_price": 62.88,
+   "ath": 101.28,
+   "ath_date": "2026-10-08T04:45:40.000Z"
+  },
+  {
+   "id": "layer3",
+   "symbol": "l3",
+   "name": "Layer3",
+   "market_cap": 2044045,
+   "total_volume": 259279,
+   "current_price": 0.0010004,
+   "ath": 0.154039,
+   "ath_date": "2025-03-27T17:56:06.000Z"
+  },
+  {
+   "id": "star-atlas",
+   "symbol": "atlas",
+   "name": "Star Atlas",
+   "market_cap": 2032422,
+   "total_volume": 380152,
+   "current_price": 7.592e-05,
+   "ath": 0.267549,
+   "ath_date": "2021-09-03T21:59:47.000Z"
+  },
+  {
+   "id": "m2-global-wealth-limited-mmx",
+   "symbol": "mmx",
+   "name": "MMX",
+   "market_cap": 2028637,
+   "total_volume": 0.0,
+   "current_price": 0.00405858,
+   "ath": 3.47,
+   "ath_date": "2023-11-24T05:04:35.000Z"
+  },
+  {
+   "id": "loopin-network",
+   "symbol": "loopin",
+   "name": "LooPIN Network",
+   "market_cap": 2004145,
+   "total_volume": 1.56,
+   "current_price": 0.03444739,
+   "ath": 3.72,
+   "ath_date": "2024-11-19T23:40:50.000Z"
+  }
+ ],
+ "ausgeschlossen": [
+  {
+   "id": "tether",
+   "symbol": "usdt",
+   "name": "Tether",
+   "market_cap": 172545580275,
+   "total_volume": 101817282057,
+   "current_price": 0.999238,
+   "ath": 1.32,
+   "ath_date": "2018-07-23T16:00:00.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "usd-coin",
+   "symbol": "usdc",
+   "name": "USDC",
+   "market_cap": 68757153674,
+   "total_volume": 23465094840,
+   "current_price": 0.999575,
+   "ath": 1.043,
+   "ath_date": "2018-11-14T16:00:00.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "usds",
+   "symbol": "usds",
+   "name": "USDS",
+   "market_cap": 6722538077,
+   "total_volume": 523409454,
+   "current_price": 0.999894,
+   "ath": 1.057,
+   "ath_date": "2024-10-28T21:40:51.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "wrapped-bitcoin",
+   "symbol": "wbtc",
+   "name": "Wrapped Bitcoin",
+   "market_cap": 5250807989,
+   "total_volume": 724757468,
+   "current_price": 44675,
+   "ath": 125932,
+   "ath_date": "2025-10-06T10:55:19.000Z",
+   "grund": [
+    "wrapped-tokens"
+   ]
+  },
+  {
+   "id": "ethena-usde",
+   "symbol": "usde",
+   "name": "Ethena USDe",
+   "market_cap": 4813173382,
+   "total_volume": 53726740,
+   "current_price": 0.999181,
+   "ath": 1.034,
+   "ath_date": "2025-12-09T09:10:12.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "coinbase-wrapped-btc",
+   "symbol": "cbbtc",
+   "name": "Coinbase Wrapped BTC",
+   "market_cap": 4757894263,
+   "total_volume": 1033942895,
+   "current_price": 44718,
+   "ath": 125954,
+   "ath_date": "2025-10-06T10:58:50.000Z",
+   "grund": [
+    "wrapped-tokens"
+   ]
+  },
+  {
+   "id": "global-dollar",
+   "symbol": "usdg",
+   "name": "Global Dollar",
+   "market_cap": 2510015693,
+   "total_volume": 359244140,
+   "current_price": 1.0,
+   "ath": 1.65,
+   "ath_date": "2025-01-29T16:11:05.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "paypal-usd",
+   "symbol": "pyusd",
+   "name": "PayPal USD",
+   "market_cap": 2315276974,
+   "total_volume": 71450174,
+   "current_price": 1.0,
+   "ath": 1.021,
+   "ath_date": "2023-10-23T14:44:57.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "usd1-wlfi",
+   "symbol": "usd1",
+   "name": "USD1",
+   "market_cap": 2135923638,
+   "total_volume": 1328682987,
+   "current_price": 0.99884,
+   "ath": 1.048,
+   "ath_date": "2026-07-09T10:14:50.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "pax-gold",
+   "symbol": "paxg",
+   "name": "PAX Gold",
+   "market_cap": 1681299947,
+   "total_volume": 144972050,
+   "current_price": 3758.97,
+   "ath": 5619.09,
+   "ath_date": "2026-01-28T22:30:56.000Z",
+   "grund": [
+    "tokenized-gold"
+   ]
+  },
+  {
+   "id": "open-usd",
+   "symbol": "ousd",
+   "name": "Open USD",
+   "market_cap": 1483789500,
+   "total_volume": 351948,
+   "current_price": 0.999662,
+   "ath": 1.046,
+   "ath_date": "2026-12-01T20:57:50.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "ethena-staked-usde",
+   "symbol": "susde",
+   "name": "Ethena Staked USDe",
+   "market_cap": 981240144,
+   "total_volume": 12286981,
+   "current_price": 1.26,
+   "ath": 1.29,
+   "ath_date": "2025-01-29T09:52:32.000Z",
+   "grund": [
+    "liquid-staking-tokens"
+   ]
+  },
+  {
+   "id": "usdgo",
+   "symbol": "usdgo",
+   "name": "USDGO",
+   "market_cap": 956084316,
+   "total_volume": 29040235,
+   "current_price": 1.0,
+   "ath": 1.002,
+   "ath_date": "2026-03-11T00:04:22.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "wrapped-solana",
+   "symbol": "wsol",
+   "name": "Wrapped SOL",
+   "market_cap": 813898159,
+   "total_volume": 503103709,
+   "current_price": 59.46,
+   "ath": 290.3,
+   "ath_date": "2025-01-19T03:20:39.000Z",
+   "grund": [
+    "wrapped-tokens"
+   ]
+  },
+  {
+   "id": "jito-staked-sol",
+   "symbol": "jitosol",
+   "name": "Jito Staked SOL",
+   "market_cap": 595348646,
+   "total_volume": 34047466,
+   "current_price": 78.09,
+   "ath": 339.52,
+   "ath_date": "2025-01-19T03:21:54.000Z",
+   "grund": [
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "binance-staked-sol",
+   "symbol": "bnsol",
+   "name": "Binance Staked SOL",
+   "market_cap": 543712048,
+   "total_volume": 3066861,
+   "current_price": 67.92,
+   "ath": 297.96,
+   "ath_date": "2025-01-19T03:30:53.000Z",
+   "grund": [
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "euro-coin",
+   "symbol": "eurc",
+   "name": "EURC",
+   "market_cap": 511595052,
+   "total_volume": 39176058,
+   "current_price": 1.077,
+   "ath": 1.35,
+   "ath_date": "2023-03-14T01:50:50.000Z",
+   "grund": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "sofiusd",
+   "symbol": "sofid",
+   "name": "SoFiUSD",
+   "market_cap": 410966598,
+   "total_volume": 312118624,
+   "current_price": 0.999522,
+   "ath": 1.002,
+   "ath_date": "2026-08-07T03:23:20.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "susdai",
+   "symbol": "susdai",
+   "name": "Staked USDai",
+   "market_cap": 399375864,
+   "total_volume": 8595093,
+   "current_price": 1.13,
+   "ath": 1.19,
+   "ath_date": "2025-08-22T13:13:17.000Z",
+   "grund": [
+    "liquid-staking-tokens"
+   ]
+  },
+  {
+   "id": "hastra-prime",
+   "symbol": "prime",
+   "name": "Hastra PRIME",
+   "market_cap": 339046136,
+   "total_volume": 4635517,
+   "current_price": 1.073,
+   "ath": 1.5,
+   "ath_date": "2026-03-11T07:16:40.000Z",
+   "grund": [
+    "liquid-staking-tokens"
+   ]
+  },
+  {
+   "id": "usdtb",
+   "symbol": "usdtb",
+   "name": "USDtb",
+   "market_cap": 317920197,
+   "total_volume": 1129327,
+   "current_price": 0.999667,
+   "ath": 1.057,
+   "ath_date": "2025-09-20T05:20:33.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "re-protocol-reusd",
+   "symbol": "reusd",
+   "name": "Re Protocol reUSD",
+   "market_cap": 312945930,
+   "total_volume": 5048722,
+   "current_price": 1.12,
+   "ath": 1.12,
+   "ath_date": "2026-12-04T15:55:30.000Z",
+   "grund": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "drift-staked-sol",
+   "symbol": "dsol",
+   "name": "Drift Staked SOL",
+   "market_cap": 294395677,
+   "total_volume": 0.0,
+   "current_price": 128.92,
+   "ath": 1045150,
+   "ath_date": "2026-04-23T16:41:00.000Z",
+   "grund": [
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "jupiter-staked-sol",
+   "symbol": "jupsol",
+   "name": "Jupiter Staked SOL",
+   "market_cap": 279290465,
+   "total_volume": 1336358,
+   "current_price": 72.66,
+   "ath": 309.67,
+   "ath_date": "2025-01-19T03:22:28.000Z",
+   "grund": [
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "apxusd",
+   "symbol": "apxusd",
+   "name": "apxUSD",
+   "market_cap": 233267821,
+   "total_volume": 2953853,
+   "current_price": 0.836474,
+   "ath": 1.012,
+   "ath_date": "2026-03-12T16:27:03.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "hastra-wrapped-ylds",
+   "symbol": "wylds",
+   "name": "Hastra Wrapped YLDS",
+   "market_cap": 227058003,
+   "total_volume": 0.0,
+   "current_price": 0.999125,
+   "ath": 1.071,
+   "ath_date": "2026-02-07T09:31:02.000Z",
+   "grund": [
+    "wrapped-tokens"
+   ]
+  },
+  {
+   "id": "spx6900",
+   "symbol": "spx",
+   "name": "SPX6900",
+   "market_cap": 218680381,
+   "total_volume": 6644264,
+   "current_price": 0.234876,
+   "ath": 2.27,
+   "ath_date": "2025-07-28T03:24:33.000Z",
+   "grund": [
+    "meme-token",
+    "bridged-tokens"
+   ]
+  },
+  {
+   "id": "dfdv-staked-sol",
+   "symbol": "dfdvsol",
+   "name": "DFDV Staked SOL",
+   "market_cap": 215565946,
+   "total_volume": 0.0,
+   "current_price": 116.55,
+   "ath": 4971.86,
+   "ath_date": "2026-04-17T17:00:00.000Z",
+   "grund": [
+    "liquid-staking-tokens"
+   ]
+  },
+  {
+   "id": "pudgy-penguins",
+   "symbol": "pengu",
+   "name": "Pudgy Penguins",
+   "market_cap": 215551680,
+   "total_volume": 82645139,
+   "current_price": 0.00342828,
+   "ath": 0.068447,
+   "ath_date": "2024-12-17T05:05:22.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins"
+   ]
+  },
+  {
+   "id": "official-trump",
+   "symbol": "trump",
+   "name": "Official Trump",
+   "market_cap": 215544385,
+   "total_volume": 137096986,
+   "current_price": 0.732846,
+   "ath": 73.43,
+   "ath_date": "2025-01-19T03:50:34.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins"
+   ]
+  },
+  {
+   "id": "lombard-staked-btc",
+   "symbol": "lbtc",
+   "name": "Lombard BTC",
+   "market_cap": 205495984,
+   "total_volume": 2745969,
+   "current_price": 44759,
+   "ath": 125812,
+   "ath_date": "2025-10-06T11:07:38.000Z",
+   "grund": [
+    "liquid-staking-tokens"
+   ]
+  },
+  {
+   "id": "usx",
+   "symbol": "usx",
+   "name": "USX",
+   "market_cap": 187505280,
+   "total_volume": 135308,
+   "current_price": 0.999276,
+   "ath": 1.21,
+   "ath_date": "2026-07-14T11:48:30.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "societe-generale-forge-eurcv",
+   "symbol": "eurcv",
+   "name": "EUR CoinVertible",
+   "market_cap": 184356695,
+   "total_volume": 56337347,
+   "current_price": 1.079,
+   "ath": 1.22,
+   "ath_date": "2026-01-26T21:25:46.000Z",
+   "grund": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "bonk",
+   "symbol": "bonk",
+   "name": "Bonk",
+   "market_cap": 156473435,
+   "total_volume": 27895728,
+   "current_price": 1.78e-06,
+   "ath": 5.825e-05,
+   "ath_date": "2024-11-19T20:01:06.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "dog-themed-coins"
+   ]
+  },
+  {
+   "id": "gate-wrapped-btc",
+   "symbol": "gtbtc",
+   "name": "Gate Wrapped BTC",
+   "market_cap": 155521166,
+   "total_volume": 256005,
+   "current_price": 44900,
+   "ath": 125984,
+   "ath_date": "2025-10-06T11:07:22.000Z",
+   "grund": [
+    "wrapped-tokens"
+   ]
+  },
+  {
+   "id": "agora-dollar",
+   "symbol": "ausd",
+   "name": "AUSD",
+   "market_cap": 150869429,
+   "total_volume": 8465281,
+   "current_price": 0.998947,
+   "ath": 1.022,
+   "ath_date": "2024-10-05T13:15:26.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "cash-4",
+   "symbol": "cash",
+   "name": "CASH",
+   "market_cap": 136105575,
+   "total_volume": 1738801,
+   "current_price": 0.999121,
+   "ath": 1.058,
+   "ath_date": "2025-11-15T12:50:58.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "msol",
+   "symbol": "msol",
+   "name": "Marinade Staked SOL",
+   "market_cap": 130439589,
+   "total_volume": 2825941,
+   "current_price": 84.43,
+   "ath": 363.77,
+   "ath_date": "2025-01-19T03:26:02.000Z",
+   "grund": [
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "nvidia-xstock",
+   "symbol": "nvdax",
+   "name": "NVIDIA xStock",
+   "market_cap": 120812121,
+   "total_volume": 7401071,
+   "current_price": 134.78,
+   "ath": 243.56,
+   "ath_date": "2026-10-06T15:01:30.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "dogwifcoin",
+   "symbol": "wif",
+   "name": "dogwifhat",
+   "market_cap": 120215925,
+   "total_volume": 47467747,
+   "current_price": 0.120252,
+   "ath": 4.83,
+   "ath_date": "2024-03-31T01:34:58.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "dog-themed-coins"
+   ]
+  },
+  {
+   "id": "socean-staked-sol",
+   "symbol": "inf",
+   "name": "Sanctum Infinity",
+   "market_cap": 108614365,
+   "total_volume": 400940,
+   "current_price": 87.2,
+   "ath": 745.31,
+   "ath_date": "2026-09-15T22:56:30.000Z",
+   "grund": [
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "hastra-auto",
+   "symbol": "auto",
+   "name": "Hastra AUTO",
+   "market_cap": 108491070,
+   "total_volume": 552519,
+   "current_price": 1.04,
+   "ath": 1.056,
+   "ath_date": "2026-11-29T07:18:20.000Z",
+   "grund": [
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "tether-gold-tokens",
+   "symbol": "xaut0",
+   "name": "Tether Gold Tokens",
+   "market_cap": 107123587,
+   "total_volume": 1845615,
+   "current_price": 3753.76,
+   "ath": 5601.7,
+   "ath_date": "2026-01-28T22:36:27.000Z",
+   "grund": [
+    "bridged-tokens",
+    "tokenized-gold"
+   ]
+  },
+  {
+   "id": "phantom-staked-sol",
+   "symbol": "psol",
+   "name": "Phantom Staked SOL",
+   "market_cap": 98605264,
+   "total_volume": 95915,
+   "current_price": 66.01,
+   "ath": 261.11,
+   "ath_date": "2025-09-18T09:21:13.000Z",
+   "grund": [
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "wrapped-savings-rusd",
+   "symbol": "wsrusd",
+   "name": "Wrapped Savings rUSD",
+   "market_cap": 93041477,
+   "total_volume": 0.0,
+   "current_price": 1.11,
+   "ath": 1.11,
+   "ath_date": "2026-12-06T10:05:00.000Z",
+   "grund": [
+    "wrapped-tokens"
+   ]
+  },
+  {
+   "id": "strategy-pp-variable-xstock",
+   "symbol": "strcx",
+   "name": "Strategy PP Variable xStock",
+   "market_cap": 92374591,
+   "total_volume": 117936,
+   "current_price": 86.77,
+   "ath": 139.97,
+   "ath_date": "2026-06-02T22:11:00.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "circle-xstock",
+   "symbol": "crclx",
+   "name": "Circle xStock",
+   "market_cap": 92120451,
+   "total_volume": 24214124,
+   "current_price": 44.19,
+   "ath": 257.13,
+   "ath_date": "2025-07-18T06:16:12.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "allunity-chf",
+   "symbol": "chfau",
+   "name": "AllUnity CHF",
+   "market_cap": 89882899,
+   "total_volume": 18905.34,
+   "current_price": 1.17,
+   "ath": 1.25,
+   "ath_date": "2026-08-20T14:49:00.000Z",
+   "grund": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "yzy",
+   "symbol": "yzy",
+   "name": "YZY",
+   "market_cap": 87888795,
+   "total_volume": 758.63,
+   "current_price": 0.293979,
+   "ath": 2.95,
+   "ath_date": "2025-08-20T18:38:44.000Z",
+   "grund": [
+    "meme-token",
+    "celebrity-themed-coins"
+   ]
+  },
+  {
+   "id": "frax-usd",
+   "symbol": "frxusd",
+   "name": "Frax USD",
+   "market_cap": 87395360,
+   "total_volume": 8207850,
+   "current_price": 1.0,
+   "ath": 1.088,
+   "ath_date": "2026-04-12T03:19:00.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "jito-governance-token",
+   "symbol": "jto",
+   "name": "Jito",
+   "market_cap": 86195014,
+   "total_volume": 13520855,
+   "current_price": 0.156142,
+   "ath": 6.01,
+   "ath_date": "2023-12-07T08:04:48.000Z",
+   "grund": [
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "usd-infra",
+   "symbol": "usd.infra",
+   "name": "USD.infra",
+   "market_cap": 85896404,
+   "total_volume": 26821,
+   "current_price": 0.998664,
+   "ath": 1.045,
+   "ath_date": "2026-11-29T07:30:20.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "omnibridge-bridged-zcash-solana",
+   "symbol": "zec",
+   "name": "OmniBridge Bridged Zcash (Solana)",
+   "market_cap": 82855915,
+   "total_volume": 54063666,
+   "current_price": 803.78,
+   "ath": 1687.78,
+   "ath_date": "2026-09-26T21:49:10.000Z",
+   "grund": [
+    "bridged-tokens"
+   ]
+  },
+  {
+   "id": "sp500-xstock",
+   "symbol": "spyx",
+   "name": "SP500 xStock",
+   "market_cap": 82317149,
+   "total_volume": 3131434,
+   "current_price": 725.82,
+   "ath": 786.11,
+   "ath_date": "2026-10-12T03:52:30.000Z",
+   "grund": [
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "nasdaq-xstock",
+   "symbol": "qqqx",
+   "name": "Nasdaq xStock",
+   "market_cap": 80178791,
+   "total_volume": 1188774,
+   "current_price": 651.38,
+   "ath": 2014.76,
+   "ath_date": "2025-07-05T18:59:42.000Z",
+   "grund": [
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "useless-3",
+   "symbol": "useless",
+   "name": "Useless Coin",
+   "market_cap": 78519000,
+   "total_volume": 9529576,
+   "current_price": 0.078477,
+   "ath": 0.434591,
+   "ath_date": "2025-10-14T06:50:41.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins"
+   ]
+  },
+  {
+   "id": "spacex-xstocks",
+   "symbol": "spcxx",
+   "name": "SpaceX xStock",
+   "market_cap": 77379487,
+   "total_volume": 2958093,
+   "current_price": 132.4,
+   "ath": 225.31,
+   "ath_date": "2026-06-16T01:00:00.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "the-vault-staked-sol",
+   "symbol": "vsol",
+   "name": "The Vault Staked SOL",
+   "market_cap": 77013910,
+   "total_volume": 31723,
+   "current_price": 70.34,
+   "ath": 288.13,
+   "ath_date": "2025-01-18T21:07:10.000Z",
+   "grund": [
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "jpool",
+   "symbol": "jsol",
+   "name": "JPool Staked SOL",
+   "market_cap": 76277026,
+   "total_volume": 9262.98,
+   "current_price": 82.69,
+   "ath": 652.43,
+   "ath_date": "2023-11-23T17:21:27.000Z",
+   "grund": [
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "microstrategy-xstock",
+   "symbol": "mstrx",
+   "name": "MicroStrategy xStock",
+   "market_cap": 73090860,
+   "total_volume": 4597502,
+   "current_price": 59.93,
+   "ath": 462.34,
+   "ath_date": "2025-07-17T21:29:46.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "non-playable-coin",
+   "symbol": "npc",
+   "name": "Non-Playable Coin",
+   "market_cap": 70998985,
+   "total_volume": 1703210,
+   "current_price": 0.00883176,
+   "ath": 0.066169,
+   "ath_date": "2024-11-18T00:46:10.000Z",
+   "grund": [
+    "meme-token"
+   ]
+  },
+  {
+   "id": "wrappedm-by-m0",
+   "symbol": "wm",
+   "name": "WrappedM by M0",
+   "market_cap": 68524285,
+   "total_volume": 0.0,
+   "current_price": 0.99933,
+   "ath": 15.4,
+   "ath_date": "2025-09-04T08:49:45.000Z",
+   "grund": [
+    "wrapped-tokens"
+   ]
+  },
+  {
+   "id": "tesla-xstock",
+   "symbol": "tslax",
+   "name": "Tesla xStock",
+   "market_cap": 67376871,
+   "total_volume": 6487760,
+   "current_price": 408.22,
+   "ath": 496.55,
+   "ath_date": "2025-12-22T06:58:38.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "universal-btc",
+   "symbol": "unibtc",
+   "name": "Universal BTC",
+   "market_cap": 65930472,
+   "total_volume": 5641.03,
+   "current_price": 45743,
+   "ath": 125288,
+   "ath_date": "2025-10-06T11:36:45.000Z",
+   "grund": [
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "alphabet-xstock",
+   "symbol": "googlx",
+   "name": "Alphabet xStock",
+   "market_cap": 65799816,
+   "total_volume": 2203958,
+   "current_price": 283.57,
+   "ath": 408.3,
+   "ath_date": "2026-05-18T14:26:00.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "matrixdock-gold",
+   "symbol": "xaum",
+   "name": "Matrixdock Gold",
+   "market_cap": 65645764,
+   "total_volume": 503737,
+   "current_price": 3781.5,
+   "ath": 5574.96,
+   "ath_date": "2026-01-29T05:21:03.000Z",
+   "grund": [
+    "tokenized-gold"
+   ]
+  },
+  {
+   "id": "circle-internet-group-ondo-tokenized-stock",
+   "symbol": "crclon",
+   "name": "Circle Internet Group (Ondo Tokenized Stock)",
+   "market_cap": 59819615,
+   "total_volume": 1860483,
+   "current_price": 44.16,
+   "ath": 158.37,
+   "ath_date": "2025-10-10T05:49:47.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "dog-go-to-the-moon-rune",
+   "symbol": "dog",
+   "name": "Dog (Bitcoin)",
+   "market_cap": 58957236,
+   "total_volume": 488736,
+   "current_price": 0.00058954,
+   "ath": 0.0099237,
+   "ath_date": "2024-12-11T08:05:38.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "dog-themed-coins"
+   ]
+  },
+  {
+   "id": "bybit-staked-sol",
+   "symbol": "bbsol",
+   "name": "Bybit Staked SOL",
+   "market_cap": 58332489,
+   "total_volume": 79995991,
+   "current_price": 70.25,
+   "ath": 308.6,
+   "ath_date": "2025-01-19T03:17:15.000Z",
+   "grund": [
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "fartcoin",
+   "symbol": "fartcoin",
+   "name": "Fartcoin",
+   "market_cap": 58139050,
+   "total_volume": 19520738,
+   "current_price": 0.058108,
+   "ath": 2.48,
+   "ath_date": "2025-01-19T12:41:07.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun",
+    "ai-meme-coins"
+   ]
+  },
+  {
+   "id": "brz",
+   "symbol": "brz",
+   "name": "Brazilian Digital",
+   "market_cap": 57032078,
+   "total_volume": 341083,
+   "current_price": 0.17138,
+   "ath": 9.99,
+   "ath_date": "2023-10-29T15:35:00.000Z",
+   "grund": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "blazestake-staked-sol",
+   "symbol": "bsol",
+   "name": "BlazeStake Staked SOL",
+   "market_cap": 52097098,
+   "total_volume": 172987,
+   "current_price": 79.04,
+   "ath": 344.04,
+   "ath_date": "2025-01-19T03:27:31.000Z",
+   "grund": [
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "wrapped-ethereum-sollet",
+   "symbol": "soeth",
+   "name": "Wrapped Ethereum (Sollet)",
+   "market_cap": 51720598,
+   "total_volume": 11062.29,
+   "current_price": 106.97,
+   "ath": 3424.49,
+   "ath_date": "2022-04-07T19:27:51.000Z",
+   "grund": [
+    "wrapped-tokens"
+   ]
+  },
+  {
+   "id": "wormhole-bridged-hype",
+   "symbol": "hype",
+   "name": "Wormhole Bridged HYPE",
+   "market_cap": 50625244,
+   "total_volume": 56843888,
+   "current_price": 61.42,
+   "ath": 97.96,
+   "ath_date": "2026-09-23T05:16:50.000Z",
+   "grund": [
+    "bridged-tokens"
+   ]
+  },
+  {
+   "id": "ordinals",
+   "symbol": "ordi",
+   "name": "ORDI",
+   "market_cap": 44343922,
+   "total_volume": 12978890,
+   "current_price": 2.11,
+   "ath": 95.52,
+   "ath_date": "2024-03-04T17:45:22.000Z",
+   "grund": [
+    "meme-token"
+   ]
+  },
+  {
+   "id": "solv-protocol-solvbtc-bbn",
+   "symbol": "xsolvbtc",
+   "name": "Solv Protocol Staked BTC",
+   "market_cap": 42955004,
+   "total_volume": 56.4,
+   "current_price": 45968,
+   "ath": 175368,
+   "ath_date": "2025-08-10T12:51:48.000Z",
+   "grund": [
+    "liquid-staking-tokens"
+   ]
+  },
+  {
+   "id": "melania-meme",
+   "symbol": "melania",
+   "name": "Melania Meme",
+   "market_cap": 40367316,
+   "total_volume": 4709429,
+   "current_price": 0.04034443,
+   "ath": 13.05,
+   "ath_date": "2025-01-19T23:00:55.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins"
+   ]
+  },
+  {
+   "id": "gate-staked-sol",
+   "symbol": "gtsol",
+   "name": "Gate Staked SOL",
+   "market_cap": 39513706,
+   "total_volume": 111542,
+   "current_price": 63.58,
+   "ath": 104.44,
+   "ath_date": "2026-11-04T15:25:10.000Z",
+   "grund": [
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "jelly-my-jelly",
+   "symbol": "jellyjelly",
+   "name": "Jelly-My-Jelly",
+   "market_cap": 38666096,
+   "total_volume": 7824011,
+   "current_price": 0.03866609,
+   "ath": 0.473157,
+   "ath_date": "2025-11-04T13:30:40.000Z",
+   "grund": [
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "baby-doge-coin",
+   "symbol": "babydoge",
+   "name": "Baby Doge Coin",
+   "market_cap": 38013845,
+   "total_volume": 1607850,
+   "current_price": 2.06385e-10,
+   "ath": 6.498e-09,
+   "ath_date": "2024-12-09T23:26:04.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "dog-themed-coins"
+   ]
+  },
+  {
+   "id": "strategy-stretch-preferred-ondo-tokenized",
+   "symbol": "strcon",
+   "name": "Strategy Stretch Preferred (Ondo Tokenized)",
+   "market_cap": 37988655,
+   "total_volume": 189851,
+   "current_price": 93.7,
+   "ath": 112.66,
+   "ath_date": "2026-09-30T09:40:50.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "hex-trust-wrapped-xrp",
+   "symbol": "wxrp",
+   "name": "Hex Trust Wrapped XRP",
+   "market_cap": 37474024,
+   "total_volume": 853554,
+   "current_price": 0.749459,
+   "ath": 2.41,
+   "ath_date": "2026-09-06T16:53:40.000Z",
+   "grund": [
+    "wrapped-tokens"
+   ]
+  },
+  {
+   "id": "straitsx-xusd",
+   "symbol": "xusd",
+   "name": "StraitsX XUSD",
+   "market_cap": 37185274,
+   "total_volume": 4980040,
+   "current_price": 1.0,
+   "ath": 1.77,
+   "ath_date": "2025-03-16T23:07:33.000Z",
+   "grund": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "comedian",
+   "symbol": "ban",
+   "name": "Comedian",
+   "market_cap": 36997324,
+   "total_volume": 3975581,
+   "current_price": 0.03696588,
+   "ath": 0.37799,
+   "ath_date": "2024-11-18T01:35:57.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "jupusd",
+   "symbol": "jupusd",
+   "name": "JupUSD",
+   "market_cap": 35875528,
+   "total_volume": 1882404,
+   "current_price": 0.999106,
+   "ath": 1.023,
+   "ath_date": "2026-04-26T05:01:00.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "okx-wrapped-btc",
+   "symbol": "xbtc",
+   "name": "OKX Wrapped BTC",
+   "market_cap": 35617928,
+   "total_volume": 11052144,
+   "current_price": 44720,
+   "ath": 126175,
+   "ath_date": "2025-10-06T11:06:20.000Z",
+   "grund": [
+    "wrapped-tokens"
+   ]
+  },
+  {
+   "id": "nvidia-ondo-tokenized-stock",
+   "symbol": "nvdaon",
+   "name": "NVIDIA (Ondo Tokenized Stock)",
+   "market_cap": 32578971,
+   "total_volume": 1714195,
+   "current_price": 134.79,
+   "ath": 243.39,
+   "ath_date": "2026-10-06T13:31:50.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "helius-staked-sol",
+   "symbol": "hsol",
+   "name": "Helius Staked SOL",
+   "market_cap": 31638636,
+   "total_volume": 18185.72,
+   "current_price": 71.27,
+   "ath": 7454.05,
+   "ath_date": "2026-04-23T15:43:00.000Z",
+   "grund": [
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "gohome",
+   "symbol": "gohome",
+   "name": "GOHOME",
+   "market_cap": 30306852,
+   "total_volume": 199315,
+   "current_price": 57.75,
+   "ath": 277.7,
+   "ath_date": "2025-03-30T11:14:20.000Z",
+   "grund": [
+    "meme-token"
+   ]
+  },
+  {
+   "id": "anthropic-xstock",
+   "symbol": "antx",
+   "name": "Anthropic xStock",
+   "market_cap": 28427937,
+   "total_volume": 4034139,
+   "current_price": 127.28,
+   "ath": 129.54,
+   "ath_date": "2026-12-06T01:36:40.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "intel-xstock",
+   "symbol": "intcx",
+   "name": "Intel xStock",
+   "market_cap": 27268714,
+   "total_volume": 60421,
+   "current_price": 57.12,
+   "ath": 608.91,
+   "ath_date": "2026-05-03T13:17:00.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "book-of-meme",
+   "symbol": "bome",
+   "name": "BOOK OF MEME",
+   "market_cap": 26653846,
+   "total_volume": 13548365,
+   "current_price": 0.00038603,
+   "ath": 0.02688878,
+   "ath_date": "2024-03-16T05:51:17.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "frog-themed-coins"
+   ]
+  },
+  {
+   "id": "tokenised-gbp",
+   "symbol": "tgbp",
+   "name": "Tokenised GBP",
+   "market_cap": 25776533,
+   "total_volume": 342259,
+   "current_price": 1.3,
+   "ath": 1.86,
+   "ath_date": "2026-07-09T10:14:00.000Z",
+   "grund": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "nyc-token",
+   "symbol": "nyc",
+   "name": "NYC",
+   "market_cap": 25376524,
+   "total_volume": 1.007,
+   "current_price": 0.084588,
+   "ath": 0.142001,
+   "ath_date": "2026-01-13T19:00:34.000Z",
+   "grund": [
+    "meme-token"
+   ]
+  },
+  {
+   "id": "moo-deng",
+   "symbol": "moodeng",
+   "name": "Moo Deng",
+   "market_cap": 24597798,
+   "total_volume": 6487730,
+   "current_price": 0.0248357,
+   "ath": 0.680378,
+   "ath_date": "2024-11-15T06:06:28.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "ai-rig-complex",
+   "symbol": "arc",
+   "name": "AI Rig Complex",
+   "market_cap": 24432182,
+   "total_volume": 2175020,
+   "current_price": 0.02443747,
+   "ath": 0.623197,
+   "ath_date": "2025-01-21T19:35:28.000Z",
+   "grund": [
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "micron-technology-ondo-tokenized-stock",
+   "symbol": "muon",
+   "name": "Micron Technology (Ondo Tokenized Stock)",
+   "market_cap": 24276725,
+   "total_volume": 233701,
+   "current_price": 730.32,
+   "ath": 1253.71,
+   "ath_date": "2026-06-25T13:36:10.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "sandisk-corporation-xstock",
+   "symbol": "sndkx",
+   "name": "Sandisk Corporation xStock",
+   "market_cap": 23490020,
+   "total_volume": 929.12,
+   "current_price": 98.43,
+   "ath": 291.0,
+   "ath_date": "2026-06-26T00:49:50.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "alphabet-class-a-ondo-tokenized-stock",
+   "symbol": "googlon",
+   "name": "Alphabet Class A (Ondo Tokenized Stock)",
+   "market_cap": 23108118,
+   "total_volume": 1169674,
+   "current_price": 283.54,
+   "ath": 407.56,
+   "ath_date": "2026-05-18T14:19:00.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "zerebro",
+   "symbol": "zerebro",
+   "name": "Zerebro",
+   "market_cap": 22893253,
+   "total_volume": 9742830,
+   "current_price": 0.0228948,
+   "ath": 0.784071,
+   "ath_date": "2025-01-01T23:41:04.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun",
+    "ai-meme-coins"
+   ]
+  },
+  {
+   "id": "securitize-corp",
+   "symbol": "secz",
+   "name": "Securitize",
+   "market_cap": 22867927,
+   "total_volume": 0.0,
+   "current_price": 5.69,
+   "ath": 16.66,
+   "ath_date": "2026-09-28T20:04:50.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "popcat",
+   "symbol": "popcat",
+   "name": "Popcat",
+   "market_cap": 22668535,
+   "total_volume": 6434410,
+   "current_price": 0.02314088,
+   "ath": 2.05,
+   "ath_date": "2024-11-17T07:50:59.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "cat-themed-coins"
+   ]
+  },
+  {
+   "id": "tesla-ondo-tokenized-stock",
+   "symbol": "tslaon",
+   "name": "Tesla (Ondo Tokenized Stock)",
+   "market_cap": 22570002,
+   "total_volume": 466494,
+   "current_price": 408.41,
+   "ath": 497.31,
+   "ath_date": "2025-12-22T06:50:58.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "usdpt-western-union",
+   "symbol": "usdpt",
+   "name": "USDPT | Western Union",
+   "market_cap": 22530449,
+   "total_volume": 78214,
+   "current_price": 0.999394,
+   "ath": 1.45,
+   "ath_date": "2026-07-24T21:57:40.000Z",
+   "grund": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "cat-in-a-dogs-world",
+   "symbol": "mew",
+   "name": "cat in a dogs world",
+   "market_cap": 22360675,
+   "total_volume": 2680341,
+   "current_price": 0.00025151,
+   "ath": 0.01288153,
+   "ath_date": "2024-11-17T08:03:04.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "dog-themed-coins",
+    "cat-themed-coins"
+   ]
+  },
+  {
+   "id": "sanctum-2",
+   "symbol": "sanc",
+   "name": "Sanctum",
+   "market_cap": 22317751,
+   "total_volume": 820211,
+   "current_price": 0.04572785,
+   "ath": 0.625172,
+   "ath_date": "2024-11-13T11:17:35.000Z",
+   "grund": [
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "paxos-standard",
+   "symbol": "usdp",
+   "name": "Pax Dollar",
+   "market_cap": 22176352,
+   "total_volume": 2180355,
+   "current_price": 0.995226,
+   "ath": 1.18,
+   "ath_date": "2024-04-16T08:20:21.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "peanut-the-squirrel",
+   "symbol": "pnut",
+   "name": "Peanut the Squirrel",
+   "market_cap": 22087957,
+   "total_volume": 13093808,
+   "current_price": 0.02208165,
+   "ath": 2.44,
+   "ath_date": "2024-11-13T17:20:47.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "rekt-4",
+   "symbol": "rekt",
+   "name": "Rekt",
+   "market_cap": 22082539,
+   "total_volume": 243885,
+   "current_price": 5.2491e-08,
+   "ath": 1.41e-06,
+   "ath_date": "2025-08-08T10:38:01.000Z",
+   "grund": [
+    "meme-token"
+   ]
+  },
+  {
+   "id": "loaded-lions",
+   "symbol": "lion",
+   "name": "Loaded Lions",
+   "market_cap": 21027725,
+   "total_volume": 30074,
+   "current_price": 0.00068539,
+   "ath": 0.03159196,
+   "ath_date": "2025-08-27T18:22:49.000Z",
+   "grund": [
+    "meme-token"
+   ]
+  },
+  {
+   "id": "alchemist-ai",
+   "symbol": "alch",
+   "name": "Alchemist AI",
+   "market_cap": 19790768,
+   "total_volume": 2648475,
+   "current_price": 0.01977952,
+   "ath": 0.243323,
+   "ath_date": "2025-12-17T20:32:38.000Z",
+   "grund": [
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "neet",
+   "symbol": "neet",
+   "name": "Not in Employment, Education, or Training",
+   "market_cap": 19737458,
+   "total_volume": 1257834,
+   "current_price": 0.01974116,
+   "ath": 0.055605,
+   "ath_date": "2026-09-25T05:50:10.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "troll-2",
+   "symbol": "troll",
+   "name": "TROLL",
+   "market_cap": 19715427,
+   "total_volume": 1311352,
+   "current_price": 0.01973843,
+   "ath": 0.282604,
+   "ath_date": "2025-08-22T13:48:29.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "cad-digital",
+   "symbol": "cadd",
+   "name": "CAD Digital",
+   "market_cap": 18115059,
+   "total_volume": 95059,
+   "current_price": 0.700907,
+   "ath": 0.853848,
+   "ath_date": "2026-09-17T10:29:40.000Z",
+   "grund": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "hims-hers-health-ondo-tokenized-stock",
+   "symbol": "himson",
+   "name": "Hims & Hers Health (Ondo Tokenized Stock)",
+   "market_cap": 18043142,
+   "total_volume": 325381,
+   "current_price": 14.8,
+   "ath": 64.06,
+   "ath_date": "2025-10-15T11:19:34.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "frax-share",
+   "symbol": "frax",
+   "name": "Frax (prev. FXS)",
+   "market_cap": 17880007,
+   "total_volume": 309724,
+   "current_price": 0.154932,
+   "ath": 42.8,
+   "ath_date": "2022-01-12T07:22:27.000Z",
+   "grund": [
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "anonymous-cat",
+   "symbol": "zcat",
+   "name": "Anonymous Cat",
+   "market_cap": 17174110,
+   "total_volume": 876873,
+   "current_price": 0.01778538,
+   "ath": 0.175532,
+   "ath_date": "2026-09-07T00:53:50.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "cat-themed-coins"
+   ]
+  },
+  {
+   "id": "hylo-usd",
+   "symbol": "hyusd",
+   "name": "Hylo USD",
+   "market_cap": 16547602,
+   "total_volume": 2175274,
+   "current_price": 0.997325,
+   "ath": 100.36,
+   "ath_date": "2026-05-10T21:24:00.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "anthropic-ondo-tokenized-stock",
+   "symbol": "anton",
+   "name": "Anthropic (Ondo Tokenized Stock)",
+   "market_cap": 16301169,
+   "total_volume": 990184,
+   "current_price": 127.23,
+   "ath": 129.34,
+   "ath_date": "2026-12-06T01:34:30.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "solana-bridged-trx-solana",
+   "symbol": "trx",
+   "name": "Solana Bridged TRX (Solana)",
+   "market_cap": 15858238,
+   "total_volume": 48003,
+   "current_price": 0.317176,
+   "ath": 0.375764,
+   "ath_date": "2026-05-26T13:04:00.000Z",
+   "grund": [
+    "bridged-tokens"
+   ]
+  },
+  {
+   "id": "spacex-ondo-tokenized-stock",
+   "symbol": "spcxon",
+   "name": "SpaceX (Ondo Tokenized Stock)",
+   "market_cap": 15239410,
+   "total_volume": 512220,
+   "current_price": 132.13,
+   "ath": 239.65,
+   "ath_date": "2026-06-13T09:04:30.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "super-inu-2",
+   "symbol": "si",
+   "name": "Super Inu",
+   "market_cap": 14947980,
+   "total_volume": 2120256,
+   "current_price": 0.01504252,
+   "ath": 0.067787,
+   "ath_date": "2026-09-30T13:25:00.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "dog-themed-coins"
+   ]
+  },
+  {
+   "id": "schuman-europ",
+   "symbol": "europ",
+   "name": "EUR\u00d8P",
+   "market_cap": 14918633,
+   "total_volume": 248293,
+   "current_price": 1.08,
+   "ath": 1.19,
+   "ath_date": "2026-01-29T13:18:02.000Z",
+   "grund": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "xsgd",
+   "symbol": "xsgd",
+   "name": "XSGD",
+   "market_cap": 14825414,
+   "total_volume": 1396068,
+   "current_price": 0.771124,
+   "ath": 1.36,
+   "ath_date": "2021-11-14T03:25:59.000Z",
+   "grund": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "qkacoin",
+   "symbol": "qka",
+   "name": "Qkacoin",
+   "market_cap": 14533380,
+   "total_volume": 1844.71,
+   "current_price": 0.45893,
+   "ath": 2.5,
+   "ath_date": "2025-07-28T21:54:26.000Z",
+   "grund": [
+    "meme-token"
+   ]
+  },
+  {
+   "id": "moonbirds",
+   "symbol": "birb",
+   "name": "Moonbirds",
+   "market_cap": 14401953,
+   "total_volume": 7690495,
+   "current_price": 0.050536,
+   "ath": 0.476945,
+   "ath_date": "2026-02-03T01:15:57.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins"
+   ]
+  },
+  {
+   "id": "dogelon-mars",
+   "symbol": "elon",
+   "name": "Dogelon Mars",
+   "market_cap": 13982079,
+   "total_volume": 1488267,
+   "current_price": 1.3975e-08,
+   "ath": 2.59e-06,
+   "ath_date": "2021-10-30T12:39:32.000Z",
+   "grund": [
+    "meme-token",
+    "dog-themed-coins"
+   ]
+  },
+  {
+   "id": "spacex-backpack-securities",
+   "symbol": "spcx",
+   "name": "SpaceX (Backpack Securities)",
+   "market_cap": 13941946,
+   "total_volume": 7037063,
+   "current_price": 132.26,
+   "ath": 223.88,
+   "ath_date": "2026-06-16T14:04:00.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "ai-xovia",
+   "symbol": "aix",
+   "name": "AI XOVIA",
+   "market_cap": 13685307,
+   "total_volume": 409.48,
+   "current_price": 0.136855,
+   "ath": 45.0,
+   "ath_date": "2025-08-04T16:19:24.000Z",
+   "grund": [
+    "meme-token",
+    "ai-meme-coins"
+   ]
+  },
+  {
+   "id": "microstrategy-ondo-tokenized-stock",
+   "symbol": "mstron",
+   "name": "MicroStrategy (Ondo Tokenized Stock)",
+   "market_cap": 12983719,
+   "total_volume": 1898862,
+   "current_price": 59.69,
+   "ath": 362.7,
+   "ath_date": "2025-10-06T06:08:13.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "stable-coin-2",
+   "symbol": "sbc",
+   "name": "Stable Coin",
+   "market_cap": 12747025,
+   "total_volume": 13315.69,
+   "current_price": 1.001,
+   "ath": 1.009,
+   "ath_date": "2026-06-13T21:43:10.000Z",
+   "grund": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "apple-xstock",
+   "symbol": "aaplx",
+   "name": "Apple xStock",
+   "market_cap": 12726203,
+   "total_volume": 6589578,
+   "current_price": 346.96,
+   "ath": 361.55,
+   "ath_date": "2026-11-29T16:38:30.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "openeden-open-dollar",
+   "symbol": "usdo",
+   "name": "OpenEden OpenDollar",
+   "market_cap": 12673123,
+   "total_volume": 309.56,
+   "current_price": 0.992926,
+   "ath": 2.97,
+   "ath_date": "2025-04-20T19:25:39.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "pumpcade",
+   "symbol": "pumpcade",
+   "name": "PUMPCADE",
+   "market_cap": 12391112,
+   "total_volume": 236811,
+   "current_price": 0.01240372,
+   "ath": 0.0484425,
+   "ath_date": "2026-04-15T13:53:00.000Z",
+   "grund": [
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "currenc-group-inc",
+   "symbol": "curr",
+   "name": "CURRENC Group Inc.",
+   "market_cap": 11464706,
+   "total_volume": 0.0,
+   "current_price": 2.43,
+   "ath": 4.06,
+   "ath_date": "2026-09-02T20:05:00.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "hylo-staked-sol",
+   "symbol": "hylosol",
+   "name": "Hylo Staked SOL",
+   "market_cap": 11378482,
+   "total_volume": 4578.46,
+   "current_price": 64.73,
+   "ath": 109632,
+   "ath_date": "2026-04-13T17:46:00.000Z",
+   "grund": [
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "doge-head-coin",
+   "symbol": "dhc",
+   "name": "Doge Head Coin",
+   "market_cap": 11307971,
+   "total_volume": 12690.94,
+   "current_price": 1.15,
+   "ath": 2.38,
+   "ath_date": "2026-10-02T13:37:40.000Z",
+   "grund": [
+    "dog-themed-coins"
+   ]
+  },
+  {
+   "id": "sk-hynix-xstock",
+   "symbol": "skhyx",
+   "name": "SK Hynix xStock",
+   "market_cap": 11210818,
+   "total_volume": 8384.9,
+   "current_price": 131.62,
+   "ath": 199.49,
+   "ath_date": "2026-09-09T22:54:50.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "gigachad-2",
+   "symbol": "giga",
+   "name": "Gigachad",
+   "market_cap": 11149059,
+   "total_volume": 1791866,
+   "current_price": 0.00116088,
+   "ath": 0.095127,
+   "ath_date": "2025-01-03T08:26:00.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins"
+   ]
+  },
+  {
+   "id": "solomon-usdv",
+   "symbol": "usdv",
+   "name": "Solomon USDv",
+   "market_cap": 11095637,
+   "total_volume": 38500,
+   "current_price": 1.16,
+   "ath": 1.27,
+   "ath_date": "2026-10-05T05:46:10.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "theros",
+   "symbol": "theros",
+   "name": "Theros",
+   "market_cap": 10958831,
+   "total_volume": 378.57,
+   "current_price": 0.128666,
+   "ath": 0.299852,
+   "ath_date": "2026-09-27T12:55:10.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins"
+   ]
+  },
+  {
+   "id": "gold-token-sa-dgld-tokenized-gold",
+   "symbol": "dgld",
+   "name": "Digital Gold",
+   "market_cap": 10683385,
+   "total_volume": 35339,
+   "current_price": 3792.23,
+   "ath": 10607.93,
+   "ath_date": "2026-02-24T06:40:55.000Z",
+   "grund": [
+    "tokenized-gold"
+   ]
+  },
+  {
+   "id": "tdccp",
+   "symbol": "tdccp",
+   "name": "TDCCP",
+   "market_cap": 10391172,
+   "total_volume": 15543.1,
+   "current_price": 0.01623629,
+   "ath": 0.441232,
+   "ath_date": "2025-09-08T04:37:29.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins"
+   ]
+  },
+  {
+   "id": "fartboy",
+   "symbol": "$fartboy",
+   "name": "Fartboy",
+   "market_cap": 10309956,
+   "total_volume": 172359,
+   "current_price": 0.01031634,
+   "ath": 0.194444,
+   "ath_date": "2025-02-13T02:22:27.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "aixbt",
+   "symbol": "aixbt",
+   "name": "aixbt",
+   "market_cap": 10209728,
+   "total_volume": 2492080,
+   "current_price": 0.0102089,
+   "ath": 0.942578,
+   "ath_date": "2025-01-16T03:56:02.000Z",
+   "grund": [
+    "meme-token",
+    "ai-meme-coins"
+   ]
+  },
+  {
+   "id": "eusd-2",
+   "symbol": "eusd",
+   "name": "eUSD",
+   "market_cap": 10186581,
+   "total_volume": 327638,
+   "current_price": 0.998021,
+   "ath": 1.059,
+   "ath_date": "2026-11-09T18:13:30.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "catwifhat-2",
+   "symbol": "$cwif",
+   "name": "catwifhat",
+   "market_cap": 10182904,
+   "total_volume": 2064.49,
+   "current_price": 1.0184e-08,
+   "ath": 2.24e-06,
+   "ath_date": "2024-06-02T08:59:56.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "cat-themed-coins"
+   ]
+  },
+  {
+   "id": "verse-world",
+   "symbol": "verse",
+   "name": "Verse World",
+   "market_cap": 10181734,
+   "total_volume": 6565.7,
+   "current_price": 0.01018179,
+   "ath": 0.910916,
+   "ath_date": "2025-06-09T13:00:43.000Z",
+   "grund": [
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "claudia-2",
+   "symbol": "claudia",
+   "name": "Claudia",
+   "market_cap": 10040651,
+   "total_volume": 2948012,
+   "current_price": 0.01061147,
+   "ath": 0.0196919,
+   "ath_date": "2026-12-01T18:18:40.000Z",
+   "grund": [
+    "meme-token"
+   ]
+  },
+  {
+   "id": "gold-xstock",
+   "symbol": "gldx",
+   "name": "Gold xStock",
+   "market_cap": 9948798,
+   "total_volume": 1083867,
+   "current_price": 348.18,
+   "ath": 510.77,
+   "ath_date": "2026-01-28T16:00:00.000Z",
+   "grund": [
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "amazon-xstock",
+   "symbol": "amznx",
+   "name": "Amazon xStock",
+   "market_cap": 9884615,
+   "total_volume": 3515060,
+   "current_price": 252.8,
+   "ath": 1080.7,
+   "ath_date": "2025-07-05T00:30:19.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "act-i-the-ai-prophecy",
+   "symbol": "act",
+   "name": "Act I The AI Prophecy",
+   "market_cap": 9806705,
+   "total_volume": 19701895,
+   "current_price": 0.01035406,
+   "ath": 0.919768,
+   "ath_date": "2024-11-14T00:35:39.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun",
+    "ai-meme-coins"
+   ]
+  },
+  {
+   "id": "coinbase-xstock",
+   "symbol": "coinx",
+   "name": "Coinbase xStock",
+   "market_cap": 9780890,
+   "total_volume": 18125864,
+   "current_price": 88.09,
+   "ath": 444.29,
+   "ath_date": "2025-07-18T06:16:47.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "goatseus-maximus",
+   "symbol": "goat",
+   "name": "Goatseus Maximus",
+   "market_cap": 9655812,
+   "total_volume": 1482837,
+   "current_price": 0.00965755,
+   "ath": 1.35,
+   "ath_date": "2024-11-17T05:01:21.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun",
+    "ai-meme-coins"
+   ]
+  },
+  {
+   "id": "sofi-technologies-ondo-tokenized-stock",
+   "symbol": "sofion",
+   "name": "SoFi Technologies (Ondo Tokenized Stock)",
+   "market_cap": 9358143,
+   "total_volume": 152697,
+   "current_price": 12.76,
+   "ath": 27.25,
+   "ath_date": "2026-01-15T09:37:44.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "amazon-ondo-tokenized-stock",
+   "symbol": "amznon",
+   "name": "Amazon (Ondo Tokenized Stock)",
+   "market_cap": 9302698,
+   "total_volume": 153341,
+   "current_price": 252.52,
+   "ath": 286.39,
+   "ath_date": "2026-08-03T13:47:10.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "marinade",
+   "symbol": "mnde",
+   "name": "Marinade",
+   "market_cap": 9156464,
+   "total_volume": 115075,
+   "current_price": 0.01675782,
+   "ath": 1.64,
+   "ath_date": "2021-10-08T16:00:00.000Z",
+   "grund": [
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "pippin",
+   "symbol": "pippin",
+   "name": "pippin",
+   "market_cap": 9100845,
+   "total_volume": 3022600,
+   "current_price": 0.00910309,
+   "ath": 0.897199,
+   "ath_date": "2026-02-26T07:35:05.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun",
+    "ai-meme-coins"
+   ]
+  },
+  {
+   "id": "meta-platforms-ondo-tokenized-stock",
+   "symbol": "metaon",
+   "name": "Meta Platforms (Ondo Tokenized Stock)",
+   "market_cap": 9061643,
+   "total_volume": 314737,
+   "current_price": 619.63,
+   "ath": 788.74,
+   "ath_date": "2025-09-18T06:49:34.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "meta-xstock",
+   "symbol": "metax",
+   "name": "Meta xStock",
+   "market_cap": 8950485,
+   "total_volume": 2975444,
+   "current_price": 620.3,
+   "ath": 1359.31,
+   "ath_date": "2025-07-03T02:50:58.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "ava-ai",
+   "symbol": "ava",
+   "name": "Ava AI",
+   "market_cap": 8942327,
+   "total_volume": 6512201,
+   "current_price": 0.00895325,
+   "ath": 0.331799,
+   "ath_date": "2025-01-15T05:46:02.000Z",
+   "grund": [
+    "meme-token",
+    "pump-fun",
+    "ai-meme-coins"
+   ]
+  },
+  {
+   "id": "wrapped-frax",
+   "symbol": "wfrax",
+   "name": "Wrapped FRAX",
+   "market_cap": 8826546,
+   "total_volume": 320353,
+   "current_price": 0.154242,
+   "ath": 4.4,
+   "ath_date": "2025-05-19T18:40:37.000Z",
+   "grund": [
+    "wrapped-tokens"
+   ]
+  },
+  {
+   "id": "yu",
+   "symbol": "yu",
+   "name": "Yala Stablecoin",
+   "market_cap": 8710457,
+   "total_volume": 0.0,
+   "current_price": 0.38373,
+   "ath": 1.008,
+   "ath_date": "2025-08-28T06:46:31.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "haroldonsol",
+   "symbol": "harold",
+   "name": "Harold",
+   "market_cap": 8681498,
+   "total_volume": 38.05,
+   "current_price": 0.00868194,
+   "ath": 0.02963426,
+   "ath_date": "2025-01-12T00:05:38.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins"
+   ]
+  },
+  {
+   "id": "jobcoin-2",
+   "symbol": "jobcoin",
+   "name": "JOBCOIN",
+   "market_cap": 8524286,
+   "total_volume": 79674,
+   "current_price": 0.00852541,
+   "ath": 0.01823708,
+   "ath_date": "2026-01-16T11:32:49.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "simon-s-cat",
+   "symbol": "cat",
+   "name": "Simon's Cat",
+   "market_cap": 8505992,
+   "total_volume": 655231,
+   "current_price": 1.13e-06,
+   "ath": 6.811e-05,
+   "ath_date": "2024-12-16T10:15:31.000Z",
+   "grund": [
+    "meme-token",
+    "cat-themed-coins"
+   ]
+  },
+  {
+   "id": "osaka-protocol",
+   "symbol": "osak",
+   "name": "Osaka Protocol",
+   "market_cap": 8444857,
+   "total_volume": 58508,
+   "current_price": 1.0999e-08,
+   "ath": 4.37636e-07,
+   "ath_date": "2024-03-06T16:15:21.000Z",
+   "grund": [
+    "meme-token",
+    "dog-themed-coins"
+   ]
+  },
+  {
+   "id": "robinhood-xstock",
+   "symbol": "hoodx",
+   "name": "Robinhood xStock",
+   "market_cap": 7917524,
+   "total_volume": 7931098,
+   "current_price": 68.05,
+   "ath": 533.13,
+   "ath_date": "2025-07-03T03:10:47.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "pdd-holdings-ondo-tokenized",
+   "symbol": "pddon",
+   "name": "PDD Holdings (Ondo Tokenized)",
+   "market_cap": 7813168,
+   "total_volume": 203875,
+   "current_price": 82.88,
+   "ath": 122.53,
+   "ath_date": "2026-01-12T04:56:35.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "bonk-staked-sol",
+   "symbol": "bonksol",
+   "name": "Bonk Staked SOL",
+   "market_cap": 7771534,
+   "total_volume": 0.0,
+   "current_price": 127.26,
+   "ath": 5972.9,
+   "ath_date": "2026-04-23T15:52:00.000Z",
+   "grund": [
+    "meme-token",
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "bertram-the-pomeranian",
+   "symbol": "bert",
+   "name": "Bertram The Pomeranian",
+   "market_cap": 7746204,
+   "total_volume": 665137,
+   "current_price": 0.00792951,
+   "ath": 0.188598,
+   "ath_date": "2024-11-15T05:00:48.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun",
+    "dog-themed-coins"
+   ]
+  },
+  {
+   "id": "taiwan-semiconductor-manufacturing-ondo-tokenized-stock",
+   "symbol": "tsmon",
+   "name": "Taiwan Semiconductor Manufacturing (Ondo Tokenized Stock)",
+   "market_cap": 7605069,
+   "total_volume": 228626,
+   "current_price": 360.56,
+   "ath": 491.91,
+   "ath_date": "2026-10-06T00:37:20.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "griffain",
+   "symbol": "griffain",
+   "name": "GRIFFAIN",
+   "market_cap": 7558426,
+   "total_volume": 3209620,
+   "current_price": 0.00755182,
+   "ath": 0.62487,
+   "ath_date": "2025-01-21T19:30:30.000Z",
+   "grund": [
+    "meme-token",
+    "pump-fun",
+    "ai-meme-coins"
+   ]
+  },
+  {
+   "id": "ninja-squad",
+   "symbol": "nst",
+   "name": "Ninja Squad Token",
+   "market_cap": 7310253,
+   "total_volume": 445641,
+   "current_price": 0.848662,
+   "ath": 8.5,
+   "ath_date": "2024-12-06T07:41:39.000Z",
+   "grund": [
+    "meme-token"
+   ]
+  },
+  {
+   "id": "apple-ondo-tokenized-stock",
+   "symbol": "aaplon",
+   "name": "Apple (Ondo Tokenized Stock)",
+   "market_cap": 7218605,
+   "total_volume": 510014,
+   "current_price": 346.7,
+   "ath": 361.33,
+   "ath_date": "2026-11-30T02:05:50.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "vine",
+   "symbol": "vine",
+   "name": "Vine",
+   "market_cap": 7198546,
+   "total_volume": 8563135,
+   "current_price": 0.00716208,
+   "ath": 0.469941,
+   "ath_date": "2025-01-26T02:00:27.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "intel-ondo-tokenized-stock",
+   "symbol": "intcon",
+   "name": "Intel (Ondo Tokenized Stock)",
+   "market_cap": 7099131,
+   "total_volume": 210922,
+   "current_price": 57.44,
+   "ath": 275.94,
+   "ath_date": "2025-11-09T06:21:58.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "lido-staked-sol",
+   "symbol": "stsol",
+   "name": "Lido Staked SOL",
+   "market_cap": 7057365,
+   "total_volume": 117415,
+   "current_price": 66.48,
+   "ath": 350.04,
+   "ath_date": "2025-01-19T03:21:29.000Z",
+   "grund": [
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "tqqq-xstock",
+   "symbol": "tqqqx",
+   "name": "TQQQ xStock",
+   "market_cap": 7026690,
+   "total_volume": 11452.34,
+   "current_price": 47.33,
+   "ath": 235.95,
+   "ath_date": "2025-10-29T06:55:50.000Z",
+   "grund": [
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "the-black-bull",
+   "symbol": "ansem",
+   "name": "The Black Bull",
+   "market_cap": 6953052,
+   "total_volume": 986305,
+   "current_price": 0.01568561,
+   "ath": 0.443616,
+   "ath_date": "2026-07-06T22:05:30.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "microsoft-xstock",
+   "symbol": "msftx",
+   "name": "Microsoft xStock",
+   "market_cap": 6936551,
+   "total_volume": 966319,
+   "current_price": 448.25,
+   "ath": 767.64,
+   "ath_date": "2025-09-29T05:18:50.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "corgiai",
+   "symbol": "corgiai",
+   "name": "CorgiAI",
+   "market_cap": 6809604,
+   "total_volume": 16248.79,
+   "current_price": 1.886e-05,
+   "ath": 0.0042301,
+   "ath_date": "2024-03-02T14:59:31.000Z",
+   "grund": [
+    "meme-token",
+    "dog-themed-coins",
+    "ai-meme-coins"
+   ]
+  },
+  {
+   "id": "amd-xstock",
+   "symbol": "amdx",
+   "name": "AMD xStock",
+   "market_cap": 6767580,
+   "total_volume": 466717,
+   "current_price": 447.52,
+   "ath": 657.46,
+   "ath_date": "2026-10-06T15:20:10.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "big-dog-fink",
+   "symbol": "bink",
+   "name": "Big Dog Fink",
+   "market_cap": 6678789,
+   "total_volume": 18.23,
+   "current_price": 4.484e-05,
+   "ath": 0.00516508,
+   "ath_date": "2024-11-26T09:36:33.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins"
+   ]
+  },
+  {
+   "id": "marsmi",
+   "symbol": "marsmi",
+   "name": "MarsMi",
+   "market_cap": 6582654,
+   "total_volume": 369107,
+   "current_price": 0.00658269,
+   "ath": 0.187525,
+   "ath_date": "2025-07-27T22:20:32.000Z",
+   "grund": [
+    "meme-token",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "marvell-technology-ondo-tokenized-stock",
+   "symbol": "mrvlon",
+   "name": "Marvell Technology (Ondo Tokenized Stock)",
+   "market_cap": 6524629,
+   "total_volume": 311984,
+   "current_price": 150.66,
+   "ath": 340.8,
+   "ath_date": "2026-06-03T04:12:00.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "chill-guy",
+   "symbol": "chillguy",
+   "name": "Just a chill guy",
+   "market_cap": 6465563,
+   "total_volume": 4722344,
+   "current_price": 0.00646605,
+   "ath": 0.657518,
+   "ath_date": "2024-11-27T02:40:57.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun",
+    "dog-themed-coins"
+   ]
+  },
+  {
+   "id": "rootstock",
+   "symbol": "rbtc",
+   "name": "Bitcoin on Rootstock",
+   "market_cap": 6416826,
+   "total_volume": 490869,
+   "current_price": 44685,
+   "ath": 129296,
+   "ath_date": "2025-10-06T06:18:02.000Z",
+   "grund": [
+    "wrapped-tokens"
+   ]
+  },
+  {
+   "id": "bitmine-immersion-technologies-ondo-tokenized-stocks",
+   "symbol": "bmnron",
+   "name": "BitMine Immersion Technologies (Ondo Tokenized Stock)",
+   "market_cap": 6372249,
+   "total_volume": 525347,
+   "current_price": 11.78,
+   "ath": 34.16,
+   "ath_date": "2026-01-14T08:36:35.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "magic-internet-money-runes",
+   "symbol": "mim",
+   "name": "MAGIC\u2022INTERNET\u2022MONEY (Bitcoin)",
+   "market_cap": 6163464,
+   "total_volume": 14135.39,
+   "current_price": 0.0002935,
+   "ath": 0.0088468,
+   "ath_date": "2025-06-16T15:47:14.000Z",
+   "grund": [
+    "meme-token"
+   ]
+  },
+  {
+   "id": "bitget-staked-sol",
+   "symbol": "bgsol",
+   "name": "Bitget Staked SOL",
+   "market_cap": 6143610,
+   "total_volume": 325356,
+   "current_price": 70.53,
+   "ath": 280.03,
+   "ath_date": "2025-09-18T09:18:20.000Z",
+   "grund": [
+    "liquid-staking-tokens"
+   ]
+  },
+  {
+   "id": "pepecoin-2",
+   "symbol": "pepecoin",
+   "name": "PepeCoin",
+   "market_cap": 6081184,
+   "total_volume": 93153,
+   "current_price": 0.060067,
+   "ath": 7.51,
+   "ath_date": "2024-04-10T19:26:48.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "frog-themed-coins"
+   ]
+  },
+  {
+   "id": "slerf",
+   "symbol": "slerf",
+   "name": "Slerf [OLD]",
+   "market_cap": 5812024,
+   "total_volume": 1846.28,
+   "current_price": 0.01162416,
+   "ath": 1.3,
+   "ath_date": "2024-03-18T21:25:04.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins"
+   ]
+  },
+  {
+   "id": "ponke",
+   "symbol": "ponke",
+   "name": "PONKE",
+   "market_cap": 5806187,
+   "total_volume": 2242286,
+   "current_price": 0.01045557,
+   "ath": 0.836512,
+   "ath_date": "2024-11-18T20:12:44.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins"
+   ]
+  },
+  {
+   "id": "marvell-xstock",
+   "symbol": "mrvlx",
+   "name": "Marvell xStock",
+   "market_cap": 5795245,
+   "total_volume": 20767,
+   "current_price": 145.55,
+   "ath": 346.24,
+   "ath_date": "2026-06-03T07:16:00.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "microsoft-ondo-tokenized-stock",
+   "symbol": "msfton",
+   "name": "Microsoft (Ondo Tokenized Stock)",
+   "market_cap": 5761899,
+   "total_volume": 331998,
+   "current_price": 447.82,
+   "ath": 567.33,
+   "ath_date": "2026-10-28T21:58:50.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "alphabet-class-c-ondo-tokenized-stock",
+   "symbol": "googon",
+   "name": "Alphabet Class C (Ondo Tokenized Stock)",
+   "market_cap": 5729199,
+   "total_volume": 2806.72,
+   "current_price": 280.67,
+   "ath": 378.62,
+   "ath_date": "2026-09-29T11:40:30.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "broadcom-xstock",
+   "symbol": "avgox",
+   "name": "Broadcom xStock",
+   "market_cap": 5567011,
+   "total_volume": 19313.05,
+   "current_price": 316.0,
+   "ath": 507.28,
+   "ath_date": "2026-06-03T08:31:30.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "swarms",
+   "symbol": "swarms",
+   "name": "Swarms",
+   "market_cap": 5522543,
+   "total_volume": 5787409,
+   "current_price": 0.00552359,
+   "ath": 0.605474,
+   "ath_date": "2025-01-07T00:50:45.000Z",
+   "grund": [
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "vnx-gold",
+   "symbol": "vnxau",
+   "name": "VNX Gold",
+   "market_cap": 5255770,
+   "total_volume": 7036.4,
+   "current_price": 119.45,
+   "ath": 184.69,
+   "ath_date": "2026-01-28T01:40:40.000Z",
+   "grund": [
+    "tokenized-gold"
+   ]
+  },
+  {
+   "id": "tsmc-xstock",
+   "symbol": "tsmx",
+   "name": "TSMC xStock",
+   "market_cap": 5189406,
+   "total_volume": 38.34,
+   "current_price": 355.55,
+   "ath": 1806.06,
+   "ath_date": "2026-09-26T15:57:10.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "smolecoin",
+   "symbol": "smole",
+   "name": "smolecoin",
+   "market_cap": 5148840,
+   "total_volume": 145.63,
+   "current_price": 1.226e-05,
+   "ath": 0.00050863,
+   "ath_date": "2024-03-20T23:22:15.000Z",
+   "grund": [
+    "meme-token"
+   ]
+  },
+  {
+   "id": "mansory-token",
+   "symbol": "mnsry",
+   "name": "Mansory Token",
+   "market_cap": 4977690,
+   "total_volume": 154663,
+   "current_price": 0.00553083,
+   "ath": 0.084804,
+   "ath_date": "2025-04-30T06:26:41.000Z",
+   "grund": [
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "blackcoin-3",
+   "symbol": "blackcoin",
+   "name": "BLACKCOIN",
+   "market_cap": 4940487,
+   "total_volume": 6466.66,
+   "current_price": 0.00494065,
+   "ath": 0.00773723,
+   "ath_date": "2026-10-06T22:10:40.000Z",
+   "grund": [
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "coinbase-ondo-tokenized-stock",
+   "symbol": "coinon",
+   "name": "Coinbase (Ondo Tokenized Stock)",
+   "market_cap": 4853775,
+   "total_volume": 675779,
+   "current_price": 88.04,
+   "ath": 400.82,
+   "ath_date": "2025-10-10T06:06:15.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "vnx-swiss-franc",
+   "symbol": "vchf",
+   "name": "VNX Swiss Franc",
+   "market_cap": 4811257,
+   "total_volume": 6192.98,
+   "current_price": 1.18,
+   "ath": 1.32,
+   "ath_date": "2026-01-27T10:37:58.000Z",
+   "grund": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "wolf-2",
+   "symbol": "wolf",
+   "name": "WOLF",
+   "market_cap": 4752992,
+   "total_volume": 630.73,
+   "current_price": 0.00475312,
+   "ath": 0.04783106,
+   "ath_date": "2025-08-27T10:32:48.000Z",
+   "grund": [
+    "meme-token",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "solayer-staked-sol",
+   "symbol": "ssol",
+   "name": "Solayer Staked SOL",
+   "market_cap": 4688753,
+   "total_volume": 4332.23,
+   "current_price": 70.23,
+   "ath": 304.31,
+   "ath_date": "2025-01-19T03:25:44.000Z",
+   "grund": [
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "dogwifjob",
+   "symbol": "job",
+   "name": "DogWifJob",
+   "market_cap": 4687452,
+   "total_volume": 1337867,
+   "current_price": 0.0048121,
+   "ath": 0.00780208,
+   "ath_date": "2026-12-02T21:40:20.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun",
+    "dog-themed-coins"
+   ]
+  },
+  {
+   "id": "zarp-stablecoin",
+   "symbol": "zarp",
+   "name": "ZARP Stablecoin",
+   "market_cap": 4673319,
+   "total_volume": 3699.94,
+   "current_price": 0.056611,
+   "ath": 0.063823,
+   "ath_date": "2026-08-19T15:27:50.000Z",
+   "grund": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "pepper",
+   "symbol": "pepper",
+   "name": "PEPPER",
+   "market_cap": 4608640,
+   "total_volume": 29875,
+   "current_price": 5.26932e-10,
+   "ath": 2.92343e-07,
+   "ath_date": "2024-10-12T23:18:26.000Z",
+   "grund": [
+    "meme-token"
+   ]
+  },
+  {
+   "id": "broadcom-ondo-tokenized-stock",
+   "symbol": "avgoon",
+   "name": "Broadcom (Ondo Tokenized Stock)",
+   "market_cap": 4600712,
+   "total_volume": 1301212,
+   "current_price": 316.64,
+   "ath": 506.32,
+   "ath_date": "2026-06-03T00:53:00.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "novatti-australian-digital-dollar",
+   "symbol": "audd",
+   "name": "Australian Digital Dollar",
+   "market_cap": 4166094,
+   "total_volume": 97525,
+   "current_price": 0.654117,
+   "ath": 2.87,
+   "ath_date": "2025-10-03T18:11:11.000Z",
+   "grund": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "unicorn-fart-dust",
+   "symbol": "ufd",
+   "name": "Unicorn Fart Dust",
+   "market_cap": 4127584,
+   "total_volume": 63378,
+   "current_price": 0.00412763,
+   "ath": 0.403185,
+   "ath_date": "2025-01-19T03:15:39.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "mcdull",
+   "symbol": "mcdull",
+   "name": "McDull (Meme)",
+   "market_cap": 4059194,
+   "total_volume": 354.35,
+   "current_price": 4.56661e-07,
+   "ath": 2.316e-05,
+   "ath_date": "2025-01-18T11:57:10.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins"
+   ]
+  },
+  {
+   "id": "buttcoin-7",
+   "symbol": "buttcoin",
+   "name": "Buttcoin",
+   "market_cap": 4034114,
+   "total_volume": 495119,
+   "current_price": 0.00403521,
+   "ath": 0.04941144,
+   "ath_date": "2026-02-07T12:21:02.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "stader",
+   "symbol": "sd",
+   "name": "Stader",
+   "market_cap": 4024300,
+   "total_volume": 373878,
+   "current_price": 0.052559,
+   "ath": 30.17,
+   "ath_date": "2022-03-15T06:33:38.000Z",
+   "grund": [
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "standx-dusd",
+   "symbol": "dusd",
+   "name": "StandX DUSD",
+   "market_cap": 4000015,
+   "total_volume": 12788.28,
+   "current_price": 0.99522,
+   "ath": 1.039,
+   "ath_date": "2025-11-20T23:46:31.000Z",
+   "grund": [
+    "stablecoins",
+    "usd-stablecoin"
+   ]
+  },
+  {
+   "id": "aism-faith-token",
+   "symbol": "aism",
+   "name": "AISM FAITH TOKEN",
+   "market_cap": 3959334,
+   "total_volume": 0.0,
+   "current_price": 0.00395954,
+   "ath": 0.0133769,
+   "ath_date": "2026-01-14T08:42:59.000Z",
+   "grund": [
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "georgeplaysclashroyale",
+   "symbol": "clash",
+   "name": "GeorgePlaysClashRoyale",
+   "market_cap": 3941568,
+   "total_volume": 358953,
+   "current_price": 0.00394282,
+   "ath": 0.082293,
+   "ath_date": "2025-10-03T07:16:44.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "the-doge-nft",
+   "symbol": "dog",
+   "name": "Own The Doge",
+   "market_cap": 3896251,
+   "total_volume": 37831,
+   "current_price": 0.00028273,
+   "ath": 0.04176505,
+   "ath_date": "2021-09-03T13:53:06.000Z",
+   "grund": [
+    "meme-token",
+    "dog-themed-coins"
+   ]
+  },
+  {
+   "id": "doublezero-staked-sol",
+   "symbol": "dzsol",
+   "name": "DoubleZero Staked SOL",
+   "market_cap": 3710429,
+   "total_volume": 0.0,
+   "current_price": 113.15,
+   "ath": 887.68,
+   "ath_date": "2026-05-17T16:03:00.000Z",
+   "grund": [
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "pepecat-2",
+   "symbol": "pepecat",
+   "name": "PEPECAT",
+   "market_cap": 3604888,
+   "total_volume": 15033.62,
+   "current_price": 0.00364228,
+   "ath": 0.01174348,
+   "ath_date": "2025-06-16T05:45:31.000Z",
+   "grund": [
+    "meme-token",
+    "pump-fun",
+    "cat-themed-coins"
+   ]
+  },
+  {
+   "id": "oracle-xstock",
+   "symbol": "orclx",
+   "name": "Oracle xStock",
+   "market_cap": 3554657,
+   "total_volume": 603.37,
+   "current_price": 93.75,
+   "ath": 341.33,
+   "ath_date": "2025-10-19T14:28:00.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "aura-on-sol",
+   "symbol": "aura",
+   "name": "aura",
+   "market_cap": 3511938,
+   "total_volume": 306002,
+   "current_price": 0.00364598,
+   "ath": 0.239828,
+   "ath_date": "2025-07-22T14:59:58.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun",
+    "cat-themed-coins"
+   ]
+  },
+  {
+   "id": "stairway-to-gold",
+   "symbol": "gold",
+   "name": "Stairway to gold",
+   "market_cap": 3502246,
+   "total_volume": 20078,
+   "current_price": 0.00350357,
+   "ath": 0.01424572,
+   "ath_date": "2026-10-01T06:57:30.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "take-two-interactive-software-backpack-securities",
+   "symbol": "ttwo",
+   "name": "Take-Two Interactive Software (Backpack Securities)",
+   "market_cap": 3464659,
+   "total_volume": 771395,
+   "current_price": 229.83,
+   "ath": 308.16,
+   "ath_date": "2026-09-06T17:12:50.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "qustream",
+   "symbol": "qst",
+   "name": "QuStream",
+   "market_cap": 3454641,
+   "total_volume": 528756,
+   "current_price": 0.00345481,
+   "ath": 0.02841684,
+   "ath_date": "2025-09-03T13:41:36.000Z",
+   "grund": [
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "sandisk-ondo-tokenized",
+   "symbol": "sndkon",
+   "name": "SanDisk (Ondo Tokenized)",
+   "market_cap": 3440517,
+   "total_volume": 251312,
+   "current_price": 836.72,
+   "ath": 2370.84,
+   "ath_date": "2026-06-25T20:07:20.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "baton-3",
+   "symbol": "baton",
+   "name": "baton",
+   "market_cap": 3418664,
+   "total_volume": 919294,
+   "current_price": 0.00342238,
+   "ath": 0.01995945,
+   "ath_date": "2026-10-12T06:28:00.000Z",
+   "grund": [
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "palantir-technologies-ondo-tokenized-stock",
+   "symbol": "pltron",
+   "name": "Palantir Technologies (Ondo Tokenized Stock)",
+   "market_cap": 3406748,
+   "total_volume": 312051,
+   "current_price": 176.98,
+   "ath": 214.74,
+   "ath_date": "2025-11-03T13:12:32.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "bobo-coin-2",
+   "symbol": "bobo",
+   "name": "Bobo",
+   "market_cap": 3371179,
+   "total_volume": 465458,
+   "current_price": 0.0033705,
+   "ath": 0.02384075,
+   "ath_date": "2026-05-10T09:54:00.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "cartoon-money",
+   "symbol": "cbucks",
+   "name": "Cartoon Money",
+   "market_cap": 3346040,
+   "total_volume": 152529,
+   "current_price": 0.0035506,
+   "ath": 0.00828628,
+   "ath_date": "2026-11-27T09:35:20.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "wrapped-monad",
+   "symbol": "wmon",
+   "name": "Wrapped MON",
+   "market_cap": 3126681,
+   "total_volume": 45882,
+   "current_price": 0.00738294,
+   "ath": 0.04863352,
+   "ath_date": "2025-11-26T04:51:59.000Z",
+   "grund": [
+    "wrapped-tokens"
+   ]
+  },
+  {
+   "id": "compliant-naira",
+   "symbol": "cngn",
+   "name": "Compliant Naira",
+   "market_cap": 3114184,
+   "total_volume": 12112.04,
+   "current_price": 0.00069131,
+   "ath": 0.00074828,
+   "ath_date": "2026-02-20T19:04:00.000Z",
+   "grund": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "procter-gamble-ondo-tokenized-stock",
+   "symbol": "pgon",
+   "name": "Procter & Gamble (Ondo Tokenized Stock)",
+   "market_cap": 3100483,
+   "total_volume": 8026.19,
+   "current_price": 172.52,
+   "ath": 180.7,
+   "ath_date": "2026-12-05T05:13:10.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "purple-pepe",
+   "symbol": "purpe",
+   "name": "PURPLE PEPE",
+   "market_cap": 3044899,
+   "total_volume": 53832,
+   "current_price": 7.24e-06,
+   "ath": 0.00031481,
+   "ath_date": "2024-11-25T23:26:12.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "frog-themed-coins"
+   ]
+  },
+  {
+   "id": "xeriscoin",
+   "symbol": "xeris",
+   "name": "XerisCoin",
+   "market_cap": 3044692,
+   "total_volume": 47562,
+   "current_price": 0.00310749,
+   "ath": 0.00732041,
+   "ath_date": "2026-02-16T20:05:19.000Z",
+   "grund": [
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "barking-puppy",
+   "symbol": "bp",
+   "name": "Barking Puppy",
+   "market_cap": 3021664,
+   "total_volume": 55344,
+   "current_price": 0.0031025,
+   "ath": 0.01422732,
+   "ath_date": "2026-02-13T22:45:24.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun",
+    "dog-themed-coins"
+   ]
+  },
+  {
+   "id": "oracle-ondo-tokenized-stock",
+   "symbol": "orclon",
+   "name": "Oracle (Ondo Tokenized Stock)",
+   "market_cap": 3006578,
+   "total_volume": 314002,
+   "current_price": 99.6,
+   "ath": 345.1,
+   "ath_date": "2025-09-10T07:21:34.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "asml-holding-nv-ondo-tokenized-stock",
+   "symbol": "asmlon",
+   "name": "ASML Holding NV (Ondo Tokenized Stock)",
+   "market_cap": 3005171,
+   "total_volume": 183271,
+   "current_price": 1321.17,
+   "ath": 2156.07,
+   "ath_date": "2026-06-28T22:02:20.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "alphablockai",
+   "symbol": "alpha",
+   "name": "AlphaBlockAI",
+   "market_cap": 3001814,
+   "total_volume": 5708.89,
+   "current_price": 0.00300191,
+   "ath": 0.00933626,
+   "ath_date": "2026-10-05T18:03:40.000Z",
+   "grund": [
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "crypto-com-staked-sol",
+   "symbol": "cdcsol",
+   "name": "Crypto.com Staked SOL",
+   "market_cap": 2993452,
+   "total_volume": 2001.2,
+   "current_price": 65.88,
+   "ath": 268.01,
+   "ath_date": "2025-09-18T09:15:47.000Z",
+   "grund": [
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "official-fo",
+   "symbol": "fo",
+   "name": "Official FO",
+   "market_cap": 2987961,
+   "total_volume": 13334.34,
+   "current_price": 0.02560343,
+   "ath": 0.830025,
+   "ath_date": "2025-09-28T01:54:45.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins"
+   ]
+  },
+  {
+   "id": "would",
+   "symbol": "would",
+   "name": "would",
+   "market_cap": 2969060,
+   "total_volume": 14497.89,
+   "current_price": 0.0029707,
+   "ath": 0.701724,
+   "ath_date": "2025-04-02T12:23:54.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "bitmine-xstock",
+   "symbol": "bmnrx",
+   "name": "Bitmine xStock",
+   "market_cap": 2946395,
+   "total_volume": 487.09,
+   "current_price": 11.76,
+   "ath": 32.44,
+   "ath_date": "2026-09-05T17:03:40.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "pumpstop",
+   "symbol": "xcat",
+   "name": "PUMPSTOP",
+   "market_cap": 2915337,
+   "total_volume": 0.0,
+   "current_price": 2.92,
+   "ath": 32.32,
+   "ath_date": "2026-11-06T20:44:40.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "cat-themed-coins"
+   ]
+  },
+  {
+   "id": "nebius-group-ondo-tokenized",
+   "symbol": "nbison",
+   "name": "Nebius Group (Ondo Tokenized)",
+   "market_cap": 2915237,
+   "total_volume": 211276,
+   "current_price": 99.94,
+   "ath": 298.53,
+   "ath_date": "2026-06-18T13:29:50.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "wen-4",
+   "symbol": "wen",
+   "name": "Wen",
+   "market_cap": 2887901,
+   "total_volume": 142760,
+   "current_price": 3.97e-06,
+   "ath": 0.00051049,
+   "ath_date": "2024-03-27T03:00:20.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "cat-themed-coins",
+    "ai-meme-coins"
+   ]
+  },
+  {
+   "id": "ibm-ondo-tokenized-stock",
+   "symbol": "ibmon",
+   "name": "IBM (Ondo Tokenized Stock)",
+   "market_cap": 2867492,
+   "total_volume": 180900,
+   "current_price": 278.68,
+   "ath": 343.35,
+   "ath_date": "2026-06-01T11:34:30.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "dowge",
+   "symbol": "dji6930",
+   "name": "DOWGE",
+   "market_cap": 2860640,
+   "total_volume": 147000,
+   "current_price": 0.00286082,
+   "ath": 0.084787,
+   "ath_date": "2025-07-21T17:32:03.000Z",
+   "grund": [
+    "meme-token",
+    "pump-fun",
+    "dog-themed-coins"
+   ]
+  },
+  {
+   "id": "crow-with-knife",
+   "symbol": "caw",
+   "name": "crow with knife",
+   "market_cap": 2854093,
+   "total_volume": 21553,
+   "current_price": 3.723e-09,
+   "ath": 1.48774e-07,
+   "ath_date": "2024-04-29T23:01:42.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins"
+   ]
+  },
+  {
+   "id": "chevron-ondo-tokenized-stock",
+   "symbol": "cvxon",
+   "name": "Chevron (Ondo Tokenized Stock)",
+   "market_cap": 2853355,
+   "total_volume": 254547,
+   "current_price": 218.64,
+   "ath": 241.88,
+   "ath_date": "2026-11-01T00:03:40.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "sosana",
+   "symbol": "sosana",
+   "name": "SOSANA",
+   "market_cap": 2840687,
+   "total_volume": 570.39,
+   "current_price": 0.03195789,
+   "ath": 0.555556,
+   "ath_date": "2026-01-06T19:46:52.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins"
+   ]
+  },
+  {
+   "id": "robinhood-markets-ondo-tokenized-stock",
+   "symbol": "hoodon",
+   "name": "Robinhood Markets (Ondo Tokenized Stock)",
+   "market_cap": 2812397,
+   "total_volume": 289192,
+   "current_price": 68.03,
+   "ath": 153.78,
+   "ath_date": "2025-10-05T17:35:44.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "sk-hynix-backpack-securities",
+   "symbol": "skhy",
+   "name": "SK Hynix (Backpack Securities)",
+   "market_cap": 2781903,
+   "total_volume": 116361,
+   "current_price": 133.31,
+   "ath": 199.04,
+   "ath_date": "2026-09-09T19:59:30.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "palantir-xstock",
+   "symbol": "pltrx",
+   "name": "Palantir xStock",
+   "market_cap": 2767881,
+   "total_volume": 41598,
+   "current_price": 176.13,
+   "ath": 214.9,
+   "ath_date": "2026-09-07T20:11:30.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "cisco-systems-ondo-tokenized-stock",
+   "symbol": "cscoon",
+   "name": "Cisco Systems (Ondo Tokenized Stock)",
+   "market_cap": 2764950,
+   "total_volume": 169809,
+   "current_price": 110.15,
+   "ath": 134.18,
+   "ath_date": "2026-08-12T20:06:00.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "giveback",
+   "symbol": "gback",
+   "name": "GIVEBACK",
+   "market_cap": 2753532,
+   "total_volume": 2043.66,
+   "current_price": 0.00275382,
+   "ath": 0.02798668,
+   "ath_date": "2025-12-19T10:57:34.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "mcdonald-s-ondo-tokenized-stock",
+   "symbol": "mcdon",
+   "name": "McDonald's (Ondo Tokenized Stock)",
+   "market_cap": 2713698,
+   "total_volume": 150841,
+   "current_price": 290.01,
+   "ath": 345.53,
+   "ath_date": "2026-02-27T17:35:28.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "nvidia-backpack-securities",
+   "symbol": "nvda",
+   "name": "Nvidia (Backpack Securities)",
+   "market_cap": 2709285,
+   "total_volume": 1336786,
+   "current_price": 134.88,
+   "ath": 252.98,
+   "ath_date": "2026-10-06T14:27:10.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "daddy-tate",
+   "symbol": "daddy",
+   "name": "Daddy Tate",
+   "market_cap": 2678686,
+   "total_volume": 111366,
+   "current_price": 0.0044674,
+   "ath": 0.288644,
+   "ath_date": "2024-06-14T03:48:46.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "codec-flow",
+   "symbol": "codec",
+   "name": "Codec Flow",
+   "market_cap": 2669523,
+   "total_volume": 34045,
+   "current_price": 0.00266983,
+   "ath": 0.04559507,
+   "ath_date": "2025-09-14T22:35:42.000Z",
+   "grund": [
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "bilira",
+   "symbol": "tryb",
+   "name": "BiLira",
+   "market_cap": 2648469,
+   "total_volume": 0.0,
+   "current_price": 0.01950153,
+   "ath": 0.192677,
+   "ath_date": "2023-09-20T08:54:03.000Z",
+   "grund": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "jpmorgan-chase-ondo-tokenized-stock",
+   "symbol": "jpmon",
+   "name": "JPMorgan Chase (Ondo Tokenized Stock)",
+   "market_cap": 2637313,
+   "total_volume": 190605,
+   "current_price": 322.71,
+   "ath": 373.37,
+   "ath_date": "2026-08-13T13:28:00.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "apu-s-club",
+   "symbol": "apu",
+   "name": "Apu Apustaja",
+   "market_cap": 2608834,
+   "total_volume": 36816,
+   "current_price": 7.72e-06,
+   "ath": 0.00146564,
+   "ath_date": "2024-11-17T23:01:14.000Z",
+   "grund": [
+    "meme-token",
+    "frog-themed-coins"
+   ]
+  },
+  {
+   "id": "ni-hao-cat-2",
+   "symbol": "mihao",
+   "name": "ni hao cat",
+   "market_cap": 2550989,
+   "total_volume": 727910,
+   "current_price": 0.00271012,
+   "ath": 0.0257519,
+   "ath_date": "2026-11-11T14:51:00.000Z",
+   "grund": [
+    "meme-token",
+    "pump-fun",
+    "cat-themed-coins"
+   ]
+  },
+  {
+   "id": "amd-ondo-tokenized-stock",
+   "symbol": "amdon",
+   "name": "AMD (Ondo Tokenized Stock)",
+   "market_cap": 2503277,
+   "total_volume": 459227,
+   "current_price": 447.67,
+   "ath": 658.33,
+   "ath_date": "2026-10-06T15:12:20.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "8-bit-coin",
+   "symbol": "coin",
+   "name": "8-Bit Coin",
+   "market_cap": 2473378,
+   "total_volume": 42512,
+   "current_price": 2.473e-05,
+   "ath": 0.00078364,
+   "ath_date": "2024-09-11T18:05:31.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins"
+   ]
+  },
+  {
+   "id": "clawpump-tech",
+   "symbol": "claw",
+   "name": "clawpump.tech",
+   "market_cap": 2466257,
+   "total_volume": 30093,
+   "current_price": 0.00249751,
+   "ath": 0.01871968,
+   "ath_date": "2026-10-14T08:09:00.000Z",
+   "grund": [
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "fwog",
+   "symbol": "fwog",
+   "name": "Fwog",
+   "market_cap": 2437176,
+   "total_volume": 1102214,
+   "current_price": 0.00249921,
+   "ath": 0.736315,
+   "ath_date": "2024-11-13T16:40:53.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun",
+    "frog-themed-coins"
+   ]
+  },
+  {
+   "id": "visa-ondo-tokenized-stock",
+   "symbol": "von",
+   "name": "Visa (Ondo Tokenized Stock)",
+   "market_cap": 2381775,
+   "total_volume": 6.78,
+   "current_price": 438.15,
+   "ath": 455.16,
+   "ath_date": "2026-06-14T21:03:00.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "berkshire-hathaway-xstock",
+   "symbol": "brk.bx",
+   "name": "Berkshire Hathaway xStock",
+   "market_cap": 2304958,
+   "total_volume": 226471,
+   "current_price": 583.69,
+   "ath": 817.79,
+   "ath_date": "2026-12-01T23:09:50.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "cryptocurrency-coin",
+   "symbol": "crypto",
+   "name": "Cryptocurrency Coin",
+   "market_cap": 2293414,
+   "total_volume": 26424,
+   "current_price": 0.00229335,
+   "ath": 0.01946461,
+   "ath_date": "2025-06-18T09:30:43.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "agant-gbp",
+   "symbol": "gbpa",
+   "name": "Agant GBP",
+   "market_cap": 2288595,
+   "total_volume": 33552,
+   "current_price": 1.3,
+   "ath": 1.38,
+   "ath_date": "2026-10-10T04:47:50.000Z",
+   "grund": [
+    "stablecoins"
+   ]
+  },
+  {
+   "id": "daydreams",
+   "symbol": "dreams",
+   "name": "Daydreams",
+   "market_cap": 2276661,
+   "total_volume": 47391,
+   "current_price": 0.00227723,
+   "ath": 0.03903129,
+   "ath_date": "2025-11-07T22:16:26.000Z",
+   "grund": [
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "netflix-xstock",
+   "symbol": "nflxx",
+   "name": "Netflix xStock",
+   "market_cap": 2267957,
+   "total_volume": 3853.67,
+   "current_price": 57.77,
+   "ath": 1754.14,
+   "ath_date": "2025-11-17T01:45:26.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "michi",
+   "symbol": "michi",
+   "name": "michi",
+   "market_cap": 2243180,
+   "total_volume": 31217,
+   "current_price": 0.00224319,
+   "ath": 0.00493736,
+   "ath_date": "2026-08-25T18:24:50.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "pump-fun",
+    "cat-themed-coins"
+   ]
+  },
+  {
+   "id": "qualcomm-ondo-tokenized-stock",
+   "symbol": "qcomon",
+   "name": "Qualcomm (Ondo Tokenized Stock)",
+   "market_cap": 2232533,
+   "total_volume": 181164,
+   "current_price": 164.81,
+   "ath": 255.88,
+   "ath_date": "2026-05-27T00:05:00.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "pepsico-ondo-tokenized-stock",
+   "symbol": "pepon",
+   "name": "PepsiCo (Ondo Tokenized Stock)",
+   "market_cap": 2206220,
+   "total_volume": 9854.31,
+   "current_price": 140.21,
+   "ath": 173.49,
+   "ath_date": "2026-02-12T08:01:39.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "private-aviation-finance-token",
+   "symbol": "cino",
+   "name": "Private Aviation Finance Token",
+   "market_cap": 2202889,
+   "total_volume": 1750.29,
+   "current_price": 0.0022031,
+   "ath": 0.053481,
+   "ath_date": "2025-08-13T20:32:17.000Z",
+   "grund": [
+    "meme-token",
+    "pump-fun"
+   ]
+  },
+  {
+   "id": "toyota-ondo-tokenized-stock",
+   "symbol": "tmon",
+   "name": "Toyota (Ondo Tokenized Stock)",
+   "market_cap": 2193423,
+   "total_volume": 2.64,
+   "current_price": 214.21,
+   "ath": 249.37,
+   "ath_date": "2026-03-02T01:30:18.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "synatra-staked-usdc",
+   "symbol": "yusd",
+   "name": "Synatra Staked USDC",
+   "market_cap": 2168598,
+   "total_volume": 0.0,
+   "current_price": 1.79,
+   "ath": 1.79,
+   "ath_date": "2026-12-02T15:57:40.000Z",
+   "grund": [
+    "liquid-staking-tokens",
+    "liquid-staking"
+   ]
+  },
+  {
+   "id": "starbucks-ondo-tokenized-stock",
+   "symbol": "sbuxon",
+   "name": "Starbucks (Ondo Tokenized Stock)",
+   "market_cap": 2133071,
+   "total_volume": 10588.58,
+   "current_price": 107.67,
+   "ath": 114.96,
+   "ath_date": "2026-07-29T20:30:20.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "tsuki",
+   "symbol": "tsuki",
+   "name": "Tsuki",
+   "market_cap": 2129321,
+   "total_volume": 38729,
+   "current_price": 0.00224319,
+   "ath": 0.02513879,
+   "ath_date": "2024-12-03T04:20:28.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "cat-themed-coins"
+   ]
+  },
+  {
+   "id": "bluzo",
+   "symbol": "blz",
+   "name": "Bluzo",
+   "market_cap": 2041324,
+   "total_volume": 1255025,
+   "current_price": 0.00206196,
+   "ath": 0.00322209,
+   "ath_date": "2026-10-25T01:05:10.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins",
+    "dog-themed-coins"
+   ]
+  },
+  {
+   "id": "novo-nordisk-ondo-tokenized-stock",
+   "symbol": "nvoon",
+   "name": "Novo Nordisk (Ondo Tokenized Stock)",
+   "market_cap": 2036645,
+   "total_volume": 178808,
+   "current_price": 42.83,
+   "ath": 64.23,
+   "ath_date": "2026-01-26T18:36:24.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "ast-spacemobile-ondo-tokenized",
+   "symbol": "astson",
+   "name": "AST SpaceMobile (Ondo Tokenized)",
+   "market_cap": 2024341,
+   "total_volume": 148783,
+   "current_price": 27.29,
+   "ath": 131.24,
+   "ath_date": "2026-05-29T00:04:00.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  },
+  {
+   "id": "gamestop-xstock",
+   "symbol": "gmex",
+   "name": "Gamestop xStock",
+   "market_cap": 2018407,
+   "total_volume": 46913,
+   "current_price": 24.92,
+   "ath": 175.86,
+   "ath_date": "2026-01-25T10:41:35.000Z",
+   "grund": [
+    "tokenized-stock",
+    "xstocks-ecosystem"
+   ]
+  },
+  {
+   "id": "richquack",
+   "symbol": "quack",
+   "name": "Rich Quack",
+   "market_cap": 2013806,
+   "total_volume": 320.3,
+   "current_price": 4.4965e-11,
+   "ath": 1.5463e-08,
+   "ath_date": "2021-11-07T00:19:24.000Z",
+   "grund": [
+    "meme-token",
+    "solana-meme-coins"
+   ]
+  },
+  {
+   "id": "petrobras-ondo-tokenized-stock",
+   "symbol": "pbron",
+   "name": "Petrobras (Ondo Tokenized Stock)",
+   "market_cap": 2006146,
+   "total_volume": 177880,
+   "current_price": 17.28,
+   "ath": 27.55,
+   "ath_date": "2026-10-24T12:50:20.000Z",
+   "grund": [
+    "tokenized-stock"
+   ]
+  }
+ ]
+}
