@@ -1,7 +1,31 @@
 {
- "cash": 500.0,
- "positions": {},
- "trades": [],
+ "cash": 339.98,
+ "positions": {
+  "ARXwZkNAtzPfdcoqQiduJn8EPv9fKiDfGn2KyggyDrFs": {
+   "sym": "ARX",
+   "qty": 872.510639953,
+   "cost": 160.02,
+   "opened": "2026-12-06T15:10:08Z",
+   "peak": 0.1815,
+   "entry": 0.18340177491545534,
+   "cur_price": 0.1815,
+   "mark": 0.1815
+  }
+ },
+ "trades": [
+  {
+   "t": "2026-12-06T15:10:08Z",
+   "side": "buy",
+   "sym": "ARX",
+   "addr": "ARXwZkNAtzPfdcoqQiduJn8EPv9fKiDfGn2KyggyDrFs",
+   "price": 0.1815,
+   "fill": 0.183401774915,
+   "usd": 160.02,
+   "slip": 0.01,
+   "quote": "jup",
+   "reason": "rel7 +22pp, chance 32%, punkte 2.63"
+  }
+ ],
  "equity": [
   {
    "t": "2026-12-06T13:30:22Z",
@@ -82,19 +106,23 @@
   {
    "t": "2026-12-06T15:05:16Z",
    "v": 500.0
+  },
+  {
+   "t": "2026-12-06T15:10:08Z",
+   "v": 498.34
   }
  ],
  "started": "2026-12-06T13:30:02Z",
  "version": "a4",
  "strategy": "usecase_wende",
  "coverage": {
-  "t": "2026-12-06T15:05:16Z",
-  "usecase": 136,
-  "kandidaten_ok": 0,
-  "gekauft": 0,
+  "t": "2026-12-06T15:10:08Z",
+  "usecase": 134,
+  "kandidaten_ok": 3,
+  "gekauft": 1,
   "sol_7d": -13.961,
-  "bereit": false,
-  "ausschluss_kategorien": "19/20",
+  "bereit": true,
+  "ausschluss_kategorien": "20/20",
   "adressen": 6985
  }
 }

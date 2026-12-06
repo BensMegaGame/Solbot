@@ -1,10 +1,10 @@
 {
- "t": "2026-12-06T15:05:16Z",
- "bereit": false,
+ "t": "2026-12-06T15:10:08Z",
+ "bereit": true,
  "sol_7d": -13.961,
  "markt_von": 1796567701.849661,
- "anzahl_usecase": 136,
- "anzahl_ok": 0,
+ "anzahl_usecase": 134,
+ "anzahl_ok": 3,
  "top": [
   {
    "id": "rhea-2",
@@ -53,25 +53,6 @@
    "punkte": 2.63,
    "ok": true,
    "gruende": []
-  },
-  {
-   "id": "fight-2",
-   "sym": "FIGHT",
-   "addr": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
-   "mcap": 40536179,
-   "vol": 30672543,
-   "c24": -10.9,
-   "c7": 449.9,
-   "c30": 432.8,
-   "rel7": 463.8,
-   "chance": -0.812,
-   "rr": -5.42,
-   "punkte": 0,
-   "ok": false,
-   "gruende": [
-    "24h schwach",
-    "wenig luft"
-   ]
   },
   {
    "id": "starknet",
@@ -466,6 +447,26 @@
    "ok": false,
    "gruende": [
     "nicht stark"
+   ]
+  },
+  {
+   "id": "olympus",
+   "sym": "OHM",
+   "addr": "2Xva1NeLRuBFdK41gEuXqgeWtnKKDve9PKeCnMEpNG6K",
+   "mcap": 207874424,
+   "vol": 604743,
+   "c24": 2.2,
+   "c7": -2.2,
+   "c30": -19.5,
+   "rel7": 11.7,
+   "chance": 0.242,
+   "rr": 1.61,
+   "punkte": 0,
+   "ok": false,
+   "gruende": [
+    "volumen",
+    "nicht stark",
+    "wenig luft"
    ]
   }
  ]
