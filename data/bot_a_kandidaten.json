@@ -1,9 +1,9 @@
 {
- "t": "2026-12-06T13:40:19Z",
+ "t": "2026-12-06T13:45:21Z",
  "bereit": false,
  "sol_7d": -12.655,
  "markt_von": 1796563802.6128888,
- "anzahl_usecase": 198,
+ "anzahl_usecase": 184,
  "anzahl_ok": 0,
  "top": [
   {
@@ -39,22 +39,6 @@
    "gruende": []
   },
   {
-   "id": "ai-rig-complex",
-   "sym": "ARC",
-   "addr": "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
-   "mcap": 25961032,
-   "vol": 2178382,
-   "c24": 14.4,
-   "c7": 0.2,
-   "c30": -30.7,
-   "rel7": 12.8,
-   "chance": 0.443,
-   "rr": 2.95,
-   "punkte": 3.33,
-   "ok": true,
-   "gruende": []
-  },
-  {
    "id": "fight-2",
    "sym": "FIGHT",
    "addr": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
@@ -70,25 +54,6 @@
    "ok": false,
    "gruende": [
     "24h schwach",
-    "wenig luft"
-   ]
-  },
-  {
-   "id": "qustream",
-   "sym": "QST",
-   "addr": "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump",
-   "mcap": 3086046,
-   "vol": 516351,
-   "c24": 118.7,
-   "c7": 189.9,
-   "c30": 117.0,
-   "rel7": 202.6,
-   "chance": -0.539,
-   "rr": -3.59,
-   "punkte": 0,
-   "ok": false,
-   "gruende": [
-    "mcap",
     "wenig luft"
    ]
   },
@@ -235,44 +200,6 @@
    "rel7": 25.5,
    "chance": -0.03,
    "rr": -0.2,
-   "punkte": 0,
-   "ok": false,
-   "gruende": [
-    "mcap",
-    "volumen",
-    "wenig luft"
-   ]
-  },
-  {
-   "id": "jelly-my-jelly",
-   "sym": "JELLYJELLY",
-   "addr": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
-   "mcap": 40982135,
-   "vol": 8746524,
-   "c24": 36.2,
-   "c7": 12.4,
-   "c30": 0.7,
-   "rel7": 25.1,
-   "chance": -0.007,
-   "rr": -0.05,
-   "punkte": 0,
-   "ok": false,
-   "gruende": [
-    "wenig luft"
-   ]
-  },
-  {
-   "id": "alphablockai",
-   "sym": "ALPHA",
-   "addr": "3wtGGWZ8wLWW6BqtC5rxmkHdqvM62atUcGTH4cw3pump",
-   "mcap": 3442610,
-   "vol": 9244.98,
-   "c24": 27.5,
-   "c7": 12.3,
-   "c30": 5.8,
-   "rel7": 25.0,
-   "chance": -0.055,
-   "rr": -0.36,
    "punkte": 0,
    "ok": false,
    "gruende": [
@@ -467,6 +394,83 @@
    "punkte": 0,
    "ok": false,
    "gruende": [
+    "volumen",
+    "wenig luft"
+   ]
+  },
+  {
+   "id": "bless-2",
+   "sym": "BLESS",
+   "addr": "A1t2UviBYwyfYZDJyKY2W6Td8ritgsCriUDuNaAQN49S",
+   "mcap": 27687304,
+   "vol": 5216437,
+   "c24": 17.6,
+   "c7": 5.1,
+   "c30": 81.8,
+   "rel7": 17.7,
+   "chance": -0.45,
+   "rr": -3.0,
+   "punkte": 0,
+   "ok": false,
+   "gruende": [
+    "wenig luft"
+   ]
+  },
+  {
+   "id": "marvell-xstock",
+   "sym": "MRVLX",
+   "addr": "XsuxRGDzbLjnJ72v74b7p9VY6N66uYgTCyfwwRjVCJA",
+   "mcap": 5945573,
+   "vol": 12.09,
+   "c24": 2.1,
+   "c7": 4.0,
+   "c30": 4.0,
+   "rel7": 16.7,
+   "chance": -0.038,
+   "rr": -0.26,
+   "punkte": 0,
+   "ok": false,
+   "gruende": [
+    "mcap",
+    "volumen",
+    "wenig luft"
+   ]
+  },
+  {
+   "id": "roam-token",
+   "sym": "ROAM",
+   "addr": "RoamA1USA8xjvpTJZ6RvvxyDRzNh6GCA1zVGKSiMVkn",
+   "mcap": 3953167,
+   "vol": 1243101,
+   "c24": 6.1,
+   "c7": 4.0,
+   "c30": -1.0,
+   "rel7": 16.7,
+   "chance": 0.01,
+   "rr": 0.07,
+   "punkte": 0,
+   "ok": false,
+   "gruende": [
+    "mcap",
+    "wenig luft"
+   ]
+  },
+  {
+   "id": "natix-network",
+   "sym": "NATIX",
+   "addr": "FRySi8LPkuByB7VPSCCggxpewFUeeJiwEGRKKuhwpKcX",
+   "mcap": 7672126,
+   "vol": 150880,
+   "c24": 5.8,
+   "c7": 3.7,
+   "c30": -13.2,
+   "rel7": 16.4,
+   "chance": 0.152,
+   "rr": 1.01,
+   "punkte": 0,
+   "ok": false,
+   "gruende": [
+    "mcap",
     "volumen",
     "wenig luft"
    ]
