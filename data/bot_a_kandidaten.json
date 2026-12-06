@@ -1,27 +1,11 @@
 {
- "t": "2026-12-06T14:40:11Z",
+ "t": "2026-12-06T14:45:14Z",
  "bereit": false,
  "sol_7d": -13.961,
  "markt_von": 1796567701.849661,
- "anzahl_usecase": 170,
+ "anzahl_usecase": 167,
  "anzahl_ok": 0,
  "top": [
-  {
-   "id": "omnibridge-bridged-zcash-solana",
-   "sym": "ZEC",
-   "addr": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
-   "mcap": 87087143,
-   "vol": 51075896,
-   "c24": 4.9,
-   "c7": 12.9,
-   "c30": -38.0,
-   "rel7": 26.8,
-   "chance": 0.614,
-   "rr": 4.09,
-   "punkte": 5.07,
-   "ok": true,
-   "gruende": []
-  },
   {
    "id": "rhea-2",
    "sym": "RHEA",
@@ -337,25 +321,6 @@
    ]
   },
   {
-   "id": "solana-bridged-trx-solana",
-   "sym": "TRX",
-   "addr": "GbbesPbaYh5uiAZSYNXTc7w9jty1rpg3P9L4JeN4LkKc",
-   "mcap": 15873776,
-   "vol": 47159,
-   "c24": 0.1,
-   "c7": 6.9,
-   "c30": -0.1,
-   "rel7": 20.8,
-   "chance": 0.001,
-   "rr": 0.01,
-   "punkte": 0,
-   "ok": false,
-   "gruende": [
-    "volumen",
-    "wenig luft"
-   ]
-  },
-  {
    "id": "zeus-network",
    "sym": "ZEUS",
    "addr": "ZEUS1aR7aX8DFFJf5QjWj2ftDDdNTroMNGo8YoQm3Gq",
@@ -465,6 +430,46 @@
    "ok": false,
    "gruende": [
     "mcap",
+    "wenig luft"
+   ]
+  },
+  {
+   "id": "natix-network",
+   "sym": "NATIX",
+   "addr": "FRySi8LPkuByB7VPSCCggxpewFUeeJiwEGRKKuhwpKcX",
+   "mcap": 7609864,
+   "vol": 148839,
+   "c24": 3.4,
+   "c7": 3.8,
+   "c30": -13.5,
+   "rel7": 17.8,
+   "chance": 0.155,
+   "rr": 1.04,
+   "punkte": 0,
+   "ok": false,
+   "gruende": [
+    "mcap",
+    "volumen",
+    "wenig luft"
+   ]
+  },
+  {
+   "id": "palantir-xstock",
+   "sym": "PLTRX",
+   "addr": "XsoBhf2ufR8fTyNSjqfU71DYGaE6Z3SUGAidpzriAA4",
+   "mcap": 2787016,
+   "vol": 30282,
+   "c24": 1.6,
+   "c7": 3.1,
+   "c30": 11.3,
+   "rel7": 17.1,
+   "chance": -0.101,
+   "rr": -0.67,
+   "punkte": 0,
+   "ok": false,
+   "gruende": [
+    "mcap",
+    "volumen",
     "wenig luft"
    ]
   }
