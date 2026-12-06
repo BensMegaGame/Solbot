@@ -6,11 +6,11 @@
    "qty": 326991.249595,
    "cost": 30.02,
    "opened": "2026-12-06T22:00:24Z",
-   "peak": 8.106e-05,
+   "peak": 0.0001045,
    "entry": 9.18067380615895e-05,
    "pair": "7zgFCRquMiYRm4dNQdTMhPTUc7PZQZT4juRciHRpYG4E",
-   "cur_price": 8.106e-05,
-   "mark": 8.106e-05
+   "cur_price": 0.0001045,
+   "mark": 0.0001045
   }
  },
  "trades": [
@@ -7286,18 +7286,22 @@
   {
    "t": "2026-12-06T22:00:24Z",
    "v": 400.32
+  },
+  {
+   "t": "2026-12-06T22:05:04Z",
+   "v": 407.98
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-06T22:00:24Z",
+  "t": "2026-12-06T22:05:04Z",
   "wartend": 495,
   "beobachtet": 31,
-  "neu": 1,
+  "neu": 0,
   "beobachtung_gestartet": 0,
-  "signale": 1,
+  "signale": 0,
   "moonbags": 0
  },
  "verkauft_am": {
