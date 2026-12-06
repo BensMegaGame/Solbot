@@ -1,6 +1,17 @@
 {
- "cash": 58.85365094111205,
- "positions": {},
+ "cash": 8.833650941112047,
+ "positions": {
+  "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump": {
+   "sym": "FOLD",
+   "qty": 228170.635914,
+   "cost": 50.02,
+   "opened": "2026-12-06T13:25:06Z",
+   "peak": 0.0002144,
+   "entry": 0.00021922189855689005,
+   "cur_price": 0.0002144,
+   "mark": 0.0002144
+  }
+ },
  "trades": [
   {
    "t": "2026-09-10T18:51:47Z",
@@ -5135,13 +5146,21 @@
    "slip": 0.0179,
    "quote": "jup",
    "reason": "time"
+  },
+  {
+   "t": "2026-12-06T13:25:06Z",
+   "side": "buy",
+   "sym": "FOLD",
+   "addr": "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
+   "price": 0.0002144,
+   "fill": 0.000219221899,
+   "usd": 50.02,
+   "slip": 0.0207,
+   "quote": "jup",
+   "reason": "screener"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-19T04:36:01Z",
-   "v": 244.57
-  },
   {
    "t": "2026-11-19T04:40:59Z",
    "v": 244.74
@@ -25137,6 +25156,10 @@
   {
    "t": "2026-12-06T13:20:44Z",
    "v": 58.85
+  },
+  {
+   "t": "2026-12-06T13:25:45Z",
+   "v": 57.75
   }
  ],
  "started": "2026-09-10T17:17:16Z",
