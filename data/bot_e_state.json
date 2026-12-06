@@ -1,5 +1,5 @@
 {
- "cash": 262.44094805485634,
+ "cash": 46.083868109559944,
  "positions": {
   "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": {
    "sym": "POPCAT",
@@ -10,6 +10,16 @@
    "entry": 0.0216526168299465,
    "mark": 0.02356,
    "cur_price": 0.02356
+  },
+  "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn": {
+   "sym": "ZEREBRO",
+   "qty": 9348.796002,
+   "cost": 216.3570799452964,
+   "opened": "2026-12-06T10:41:16Z",
+   "peak": 0.02314,
+   "entry": 0.023142774737946025,
+   "no_quote_since": "2026-12-06T10:41:16Z",
+   "mark": 0.0
   }
  },
  "trades": [
@@ -2271,13 +2281,21 @@
    "slip": 0.0004,
    "quote": "jup",
    "reason": "trail"
+  },
+  {
+   "t": "2026-12-06T10:41:16Z",
+   "side": "buy",
+   "sym": "ZEREBRO",
+   "addr": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+   "price": 0.02314,
+   "fill": 0.023142774738,
+   "usd": 216.36,
+   "slip": 0.0,
+   "quote": "jup",
+   "reason": "dip 24h -11% (SOL +5%) 1h +0.8%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-19T02:01:30Z",
-   "v": 577.99
-  },
   {
    "t": "2026-11-19T02:06:27Z",
    "v": 576.72
@@ -22273,13 +22291,17 @@
   {
    "t": "2026-12-06T10:36:15Z",
    "v": 480.75
+  },
+  {
+   "t": "2026-12-06T10:41:16Z",
+   "v": 264.39
   }
  ],
  "started": "2026-09-16T16:55:59Z",
  "strategy": "largecap_dip",
  "universe_n": 55,
  "coverage": {
-  "t": "2026-12-06T10:36:15Z",
+  "t": "2026-12-06T10:41:16Z",
   "kurse": 55,
   "von": 55,
   "sol": true
