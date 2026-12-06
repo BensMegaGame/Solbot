@@ -6,11 +6,11 @@
    "qty": 81747.81239874999,
    "cost": 7.504999999999999,
    "opened": "2026-12-06T22:00:24Z",
-   "peak": 0.0002319,
+   "peak": 0.0002634,
    "entry": 9.18067380615895e-05,
    "pair": "7zgFCRquMiYRm4dNQdTMhPTUc7PZQZT4juRciHRpYG4E",
-   "cur_price": 0.0002319,
-   "mark": 0.0002319,
+   "cur_price": 0.0002634,
+   "mark": 0.0002634,
    "tp": true,
    "tp_t": 1796595303.0072033,
    "tp_px": 0.0001314,
@@ -7389,16 +7389,20 @@
   {
    "t": "2026-12-06T23:45:03Z",
    "v": 429.19
+  },
+  {
+   "t": "2026-12-06T23:50:04Z",
+   "v": 431.76
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-06T23:45:03Z",
-  "wartend": 477,
+  "t": "2026-12-06T23:50:04Z",
+  "wartend": 479,
   "beobachtet": 31,
-  "neu": 0,
+  "neu": 2,
   "beobachtung_gestartet": 0,
   "signale": 0,
   "moonbags": 1
