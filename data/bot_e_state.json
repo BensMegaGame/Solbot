@@ -1,15 +1,16 @@
 {
- "cash": 44.54093605485633,
+ "cash": 153.71865705485635,
  "positions": {
   "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": {
    "sym": "Fartcoin ",
-   "qty": 3790.955,
-   "cost": 200.6342122468536,
+   "qty": 1895.4775,
+   "cost": 100.3171061234268,
    "opened": "2026-12-05T17:41:17Z",
-   "peak": 0.05748,
+   "peak": 0.0649,
    "entry": 0.05292445102800049,
-   "mark": 0.05738,
-   "cur_price": 0.05738
+   "mark": 0.0649,
+   "cur_price": 0.0649,
+   "tp1": true
   },
   "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": {
    "sym": "POPCAT",
@@ -18,8 +19,8 @@
    "opened": "2026-12-05T17:41:17Z",
    "peak": 0.02313,
    "entry": 0.0216526168299465,
-   "mark": 0.02278,
-   "cur_price": 0.02278
+   "mark": 0.02263,
+   "cur_price": 0.02263
   }
  },
  "trades": [
@@ -2251,13 +2252,24 @@
    "slip": 0.005,
    "quote": "jup",
    "reason": "dip 24h -22% (SOL -11%) 1h +4.5%"
+  },
+  {
+   "t": "2026-12-06T07:16:11Z",
+   "side": "sell",
+   "sym": "Fartcoin ",
+   "addr": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+   "price": 0.0649,
+   "usd": 109.18,
+   "pnl": 8.86,
+   "peak_x": 1.226,
+   "held_h": 13.6,
+   "frac": 0.5,
+   "slip": 0.0,
+   "quote": "jup",
+   "reason": "tp1"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-18T22:36:30Z",
-   "v": 574.08
-  },
   {
    "t": "2026-11-18T22:41:29Z",
    "v": 574.08
@@ -22253,13 +22265,17 @@
   {
    "t": "2026-12-06T07:11:10Z",
    "v": 473.15
+  },
+  {
+   "t": "2026-12-06T07:16:11Z",
+   "v": 486.43
   }
  ],
  "started": "2026-09-16T16:55:59Z",
  "strategy": "largecap_dip",
  "universe_n": 55,
  "coverage": {
-  "t": "2026-12-06T07:11:10Z",
+  "t": "2026-12-06T07:16:11Z",
   "kurse": 55,
   "von": 55,
   "sol": true
