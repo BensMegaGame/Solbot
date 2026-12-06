@@ -6404,10 +6404,6 @@
  ],
  "equity": [
   {
-   "t": "2026-11-19T05:46:20Z",
-   "v": 415.4
-  },
-  {
    "t": "2026-11-19T05:51:23Z",
    "v": 415.4
   },
@@ -26402,6 +26398,10 @@
   {
    "t": "2026-12-06T14:20:33Z",
    "v": 2.45
+  },
+  {
+   "t": "2026-12-06T14:25:29Z",
+   "v": 2.45
   }
  ],
  "started": "2026-11-03T09:11:31Z",
@@ -26430,11 +26430,11 @@
   }
  },
  "coverage": {
-  "t": "2026-12-06T14:20:33Z",
+  "t": "2026-12-06T14:25:29Z",
   "kandidaten": 12,
   "pfade": 158,
-  "kurse": 60,
-  "von": 82,
+  "kurse": 50,
+  "von": 73,
   "fruehkaeufer_neu": 0,
   "fruehkaeufer_fehler": 0,
   "weg": {},
@@ -26454,10 +26454,10 @@
   "laufzeit_s": {
    "copy": 0,
    "kandidaten": 0,
-   "kurse": 5,
-   "fruehkaeufer": 5,
-   "spaete_kaeufer": 5,
-   "jupiter": 5,
+   "kurse": 4,
+   "fruehkaeufer": 4,
+   "spaete_kaeufer": 4,
+   "jupiter": 4,
    "stufe2": 5,
    "gesamt": 6
   },
