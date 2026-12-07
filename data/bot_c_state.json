@@ -1,5 +1,5 @@
 {
- "cash": 155.36577497837328,
+ "cash": 85.2682855130315,
  "positions": {
   "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": {
    "sym": "GRIFFAIN",
@@ -8,8 +8,18 @@
    "opened": "2026-12-05T17:26:10Z",
    "peak": 0.008175,
    "entry": 0.007323517418930587,
-   "cur_price": 0.007894,
-   "mark": 0.007894
+   "cur_price": 0.007935,
+   "mark": 0.007935
+  },
+  "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": {
+   "sym": "AVA",
+   "qty": 9686.143854,
+   "cost": 70.09748946534178,
+   "opened": "2026-12-07T13:15:17Z",
+   "peak": 0.007263,
+   "entry": 0.007236882966217175,
+   "cur_price": 0.007263,
+   "mark": 0.007263
   }
  },
  "trades": [
@@ -3171,13 +3181,21 @@
    "slip": 0.0054,
    "quote": "jup",
    "reason": "stop"
+  },
+  {
+   "t": "2026-12-07T13:15:17Z",
+   "side": "buy",
+   "sym": "AVA",
+   "addr": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+   "price": 0.007263,
+   "fill": 0.007236882966,
+   "usd": 70.1,
+   "slip": 0.0,
+   "quote": "jup",
+   "reason": "dip 24h -19% (SOL -0%) 1h -1.4%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-20T04:36:12Z",
-   "v": 296.7
-  },
   {
    "t": "2026-11-20T04:41:14Z",
    "v": 296.7
@@ -23173,6 +23191,10 @@
   {
    "t": "2026-12-07T13:10:14Z",
    "v": 233.59
+  },
+  {
+   "t": "2026-12-07T13:15:17Z",
+   "v": 234.25
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23180,12 +23202,12 @@
  "strategy": "dip_weites_netz",
  "universe_n": 145,
  "coverage": {
-  "t": "2026-12-07T13:10:14Z",
+  "t": "2026-12-07T13:15:17Z",
   "kurse": 112,
   "von": 145,
   "ohne_pool": 76,
   "sol": true,
-  "kandidaten": 0
+  "kandidaten": 1
  },
  "verkauft_am": {
   "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1796283357.2614334,
