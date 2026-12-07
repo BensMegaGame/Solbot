@@ -1,5 +1,5 @@
 {
- "cash": 91.77182497837327,
+ "cash": 155.36577497837328,
  "positions": {
   "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": {
    "sym": "GRIFFAIN",
@@ -8,18 +8,8 @@
    "opened": "2026-12-05T17:26:10Z",
    "peak": 0.008157,
    "entry": 0.007323517418930587,
-   "cur_price": 0.008157,
-   "mark": 0.008157
-  },
-  "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": {
-   "sym": "QTC",
-   "qty": 1.701461153,
-   "cost": 71.26238848423196,
-   "opened": "2026-12-06T13:50:35Z",
-   "peak": 41.96,
-   "entry": 41.88305349116129,
-   "cur_price": 38.38,
-   "mark": 38.38
+   "cur_price": 0.00815,
+   "mark": 0.00815
   }
  },
  "trades": [
@@ -3166,13 +3156,24 @@
    "slip": 0.0001,
    "quote": "jup",
    "reason": "dip 24h -28% (SOL +11%) 1h +0.9%"
+  },
+  {
+   "t": "2026-12-07T07:20:26Z",
+   "side": "sell",
+   "sym": "QTC",
+   "addr": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
+   "price": 37.67,
+   "usd": 63.59,
+   "pnl": -7.67,
+   "peak_x": 1.002,
+   "held_h": 17.5,
+   "frac": 1.0,
+   "slip": 0.0054,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-19T22:41:18Z",
-   "v": 292.7
-  },
   {
    "t": "2026-11-19T22:46:18Z",
    "v": 291.79
@@ -23168,6 +23169,10 @@
   {
    "t": "2026-12-07T07:15:13Z",
    "v": 237.91
+  },
+  {
+   "t": "2026-12-07T07:20:26Z",
+   "v": 236.13
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23175,7 +23180,7 @@
  "strategy": "dip_weites_netz",
  "universe_n": 148,
  "coverage": {
-  "t": "2026-12-07T07:15:13Z",
+  "t": "2026-12-07T07:20:26Z",
   "kurse": 120,
   "von": 148,
   "ohne_pool": 75,
@@ -23184,7 +23189,6 @@
  },
  "verkauft_am": {
   "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1796283357.2614334,
-  "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1795996264.3280926,
   "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796162477.7498186,
   "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1796175979.0081272,
   "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr": 1796032559.6881182,
@@ -23193,7 +23197,7 @@
   "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": 1796307365.845306,
   "Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump": 1796324767.8846035,
   "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796376665.9844801,
-  "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": 1796426181.7665672,
+  "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": 1796628026.4432461,
   "DuEy8wWrzCUun5ZbbG9hkVqXqqicpTQw8gB7nEAzpCHQ": 1796518565.916695,
   "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump": 1796526967.4084046
  }
