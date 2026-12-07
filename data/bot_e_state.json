@@ -1,6 +1,17 @@
 {
- "cash": 486.9600461095599,
- "positions": {},
+ "cash": 267.80802536025794,
+ "positions": {
+  "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": {
+   "sym": "jellyjelly",
+   "qty": 5416.208306,
+   "cost": 219.15202074930198,
+   "opened": "2026-12-07T16:10:24Z",
+   "peak": 0.04027,
+   "entry": 0.040462258533618144,
+   "no_quote_since": "2026-12-07T16:10:24Z",
+   "mark": 0.0
+  }
+ },
  "trades": [
   {
    "t": "2026-09-16T17:20:59Z",
@@ -2317,13 +2328,21 @@
    "slip": 0.0069,
    "quote": "jup",
    "reason": "trail"
+  },
+  {
+   "t": "2026-12-07T16:10:24Z",
+   "side": "buy",
+   "sym": "jellyjelly",
+   "addr": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
+   "price": 0.04027,
+   "fill": 0.040462258534,
+   "usd": 219.15,
+   "slip": 0.0039,
+   "quote": "jup",
+   "reason": "dip 24h -11% (SOL -1%) 1h -1.1%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-20T07:31:18Z",
-   "v": 537.23
-  },
   {
    "t": "2026-11-20T07:36:17Z",
    "v": 537.23
@@ -22319,13 +22338,17 @@
   {
    "t": "2026-12-07T16:05:21Z",
    "v": 486.96
+  },
+  {
+   "t": "2026-12-07T16:10:24Z",
+   "v": 267.81
   }
  ],
  "started": "2026-09-16T16:55:59Z",
  "strategy": "largecap_dip",
  "universe_n": 50,
  "coverage": {
-  "t": "2026-12-07T16:05:21Z",
+  "t": "2026-12-07T16:10:24Z",
   "kurse": 50,
   "von": 50,
   "sol": true
