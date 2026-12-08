@@ -55,6 +55,7 @@ class Chain:
         self.kp = kp; self.pub = str(kp.pubkey())
         self.url = f"https://mainnet.helius-rpc.com/?api-key={helius_key}"
         self.jup_h = {"x-api-key": jup_key, "Content-Type": "application/json", **UA}
+        self.slots = {}   # Signatur -> Slot der Bestaetigung (fuer frische Kontostaende danach)
 
     # ---------- RPC ----------
     def rpc(self, method, params):
@@ -71,15 +72,27 @@ class Chain:
                 time.sleep(2)
         raise RuntimeError(f"{method}: RPC antwortet nicht (3x zu viele Anfragen)")   # 29.11.: nie stumm None liefern
 
-    def sol_lamports(self):
-        return int(self.rpc("getBalance", [self.pub, {"commitment": "confirmed"}])["value"])
+    def rpc_frisch(self, method, params, min_slot):
+        """08.12.: Lese-Abfrage, die nur ein RPC-Knoten beantworten darf, der mindestens bis min_slot aktuell ist
+        (die letzte eigene Transaktion). Sonst lieferte Helius manchmal einen Kontostand von VOR dem Kauf -> arc doppelt
+        gekauft, pippin faelschlich entfernt. Ist kein Knoten so weit: wenige Sekunden warten, sonst Fehler (Lauf
+        bricht ab und versucht es 2 Minuten spaeter - nie mit veralteten Zahlen weiterarbeiten)."""
+        if min_slot: params[-1]["minContextSlot"] = int(min_slot)
+        for versuch in range(4):
+            try: return self.rpc(method, params)
+            except RuntimeError as ex:
+                if "context slot" not in str(ex).lower() or versuch == 3: raise
+                time.sleep(3)
 
-    def token_konten(self):
+    def sol_lamports(self, min_slot=None):
+        return int(self.rpc_frisch("getBalance", [self.pub, {"commitment": "confirmed"}], min_slot)["value"])
+
+    def token_konten(self, min_slot=None):
         """{mint: {"raw": int, "dec": int, "konten": [(adresse, programm, raw)]}} fuer beide Token-Programme."""
         out = {}
         for prog in TOKEN_PROGRAMS:
-            res = self.rpc("getTokenAccountsByOwner", [self.pub, {"programId": prog},
-                                                       {"encoding": "jsonParsed", "commitment": "confirmed"}])
+            res = self.rpc_frisch("getTokenAccountsByOwner", [self.pub, {"programId": prog},
+                                                              {"encoding": "jsonParsed", "commitment": "confirmed"}], min_slot)
             for acc in (res or {}).get("value") or []:
                 info = acc["account"]["data"]["parsed"]["info"]
                 m = info["mint"]; ta = info["tokenAmount"]; raw = int(ta["amount"])
@@ -95,6 +108,7 @@ class Chain:
         v = (self.rpc("getSignatureStatuses", [[sig], {"searchTransactionHistory": True}]) or {}).get("value") or [None]
         s = v[0]
         if not s: return None
+        if s.get("slot"): self.slots[sig] = int(s["slot"])
         if s.get("err") is not None: return f"fehler:{json.dumps(s['err'])[:120]}"
         if s.get("confirmationStatus") in ("confirmed", "finalized"): return "ok"
         return None
@@ -146,6 +160,22 @@ class Chain:
             if s: return s
             time.sleep(2.5)
         return self.endgueltig(sig, last_valid)
+
+    def tx_aenderungen(self, sig):
+        """08.12.: Was hat die Transaktion an UNSEREN Token-Bestaenden geaendert? {mint: delta_raw} aus den Vorher/Nachher-
+        Bestaenden der Transaktion selbst - unabhaengig davon, wie aktuell der RPC-Kontostand ist. None = noch nicht abrufbar."""
+        try:
+            t = self.rpc("getTransaction", [sig, {"encoding": "jsonParsed", "commitment": "confirmed",
+                                                  "maxSupportedTransactionVersion": 0}])
+        except RuntimeError:
+            return None
+        if not t or not t.get("meta"): return None
+        d = {}
+        for feld, vz in (("preTokenBalances", -1), ("postTokenBalances", 1)):
+            for b in t["meta"].get(feld) or []:
+                if b.get("owner") != self.pub: continue
+                d[b["mint"]] = d.get(b["mint"], 0) + vz * int((b.get("uiTokenAmount") or {}).get("amount") or 0)
+        return d
 
     def endgueltig(self, sig, last_valid):
         s = self.status(sig)
