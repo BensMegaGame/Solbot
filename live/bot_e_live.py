@@ -42,6 +42,7 @@ KEY_FILE = os.environ.get("LIVE_KEY_FILE") or "/root/.solbot_live_key"
 MAX_KAUF_USD = float(os.environ.get("LIVE_MAX_KAUF_USD") or 20)
 TROCKEN_KAPITAL = 200.0                        # Trockenlauf mit leerer Wallet: so tun, als waeren 200 $ da
 MIN_KAUF_USD = 10.0
+USDC_RESERVE = 6.0                             # 08.12.: so viel USDC bleibt immer frei (SOL-Reserve nachfuellen)
 BUY_BPS, SELL_BPS = 100, 300                   # erlaubte Slippage: Kauf 1 %, Verkauf 3 % (raus kommen ist wichtiger)
 MAX_IMPACT = 0.10                              # wie Paper
 BUY_DEVIATION = 1.25                           # wie Paper: Jupiter-Fill vs. DexScreener-Kurs
@@ -86,7 +87,8 @@ class Bot:
             g[key] = self.now; tg.senden(text)
 
     def salden(self):
-        self.lam = self.ch.sol_lamports(); self.toks = self.ch.token_konten()
+        ms = self.meta.get("min_slot")      # nie einen Kontostand von VOR der letzten eigenen Transaktion verwenden
+        self.lam = self.ch.sol_lamports(ms); self.toks = self.ch.token_konten(ms)
 
     def wiederherstellen(self):
         """29.11.: Token, die der Bot selbst gekauft hat, die noch in der Wallet liegen, aber in keiner Position stehen,
@@ -135,8 +137,10 @@ class Bot:
         """Bestimmt fuer jede offene Transaktion, ob sie endgueltig ist, und verbucht sie anhand der KONTOSTAENDE."""
         fertig = []
         for key, pd in self.st["pending"].items():
-            res = self.ch.endgueltig(pd["sig"], pd["last_valid"]) if pd.get("sig") else \
-                ("abgelaufen" if self.ch.blockhoehe() > pd["last_valid"] + 5 else None)
+            if pd.get("res_ok"): res = "ok"     # 08.12.: Transaktion war ok, Kontostand aber noch nicht aktuell -> nur neu nachsehen
+            else:
+                res = self.ch.endgueltig(pd["sig"], pd["last_valid"]) if pd.get("sig") else \
+                    ("abgelaufen" if self.ch.blockhoehe() > pd["last_valid"] + 5 else None)
             if res is None:
                 if self.now - pd["t"] > 900:
                     self.einmal("pending_" + key, f"⚠️ Transaktion fuer {pd.get('sym')} seit {int((self.now - pd['t']) / 60)} Min "
@@ -145,34 +149,68 @@ class Bot:
                 continue
             fertig.append((key, pd, res))
         if not fertig: return
+        for _, pd, _ in fertig:
+            sl = self.ch.slots.get(pd.get("sig"))
+            if sl: self.meta["min_slot"] = max(self.meta.get("min_slot", 0), sl)
         self.salden()
         for key, pd, res in fertig:
             del self.st["pending"][key]
-            getattr(self, "_fertig_" + pd["art"])(pd, res)
+            if not getattr(self, "_fertig_" + pd["art"])(pd, res):
+                # 08.12.: Blockchain sagt "ok", aber der Kontostand zeigt (noch) keine Aenderung -> veraltete RPC-Antwort.
+                # NICHT als fehlgeschlagen verbuchen (sonst kauft der Bot doppelt), sondern bis zu 5 Laeufe neu nachsehen.
+                pd["res_ok"] = True; pd["nachsehen"] = pd.get("nachsehen", 0) + 1
+                self.st["pending"][key] = pd; self.aktion_gesperrt = True
         self.speichern()
 
+    def _usdc_nachziehen(self, pd, d):
+        """Zeigt der Kontostand noch das USDC von vor der Transaktion, mit der Transaktion rechnen."""
+        if USDC in d and abs(self.raw(USDC) - pd["usdc_vorher"] * 1e6) < 2:
+            self.toks.setdefault(USDC, {"raw": 0, "dec": 6, "konten": []})["raw"] = int(pd["usdc_vorher"] * 1e6 + d[USDC])
+
     def _fertig_kauf(self, pd, res):
-        m = pd["mint"]; neu = self.raw(m) - pd["raw_vorher"]
+        """True = verbucht (gekauft oder sicher fehlgeschlagen), False = Kontostand noch nicht aktuell, spaeter nochmal."""
+        m = pd["mint"]; neu = self.raw(m) - pd["raw_vorher"]; bezahlt = pd["usdc_vorher"] - self.usdc()
+        d = self.ch.tx_aenderungen(pd["sig"]) if res == "ok" and pd.get("sig") else None
+        if d is not None:                       # massgeblich: was die Transaktion selbst sagt
+            neu = d.get(m, 0); bezahlt = -d.get(USDC, 0) / 1e6
+            self._usdc_nachziehen(pd, d)
+        elif res == "ok" and neu <= 0 and pd.get("nachsehen", 0) < 5:
+            return False                        # Transaktion noch nicht abrufbar und Kontostand ohne Aenderung -> spaeter
         if neu <= 0:
-            tg.senden(f"❌ Kauf {pd['sym']} fehlgeschlagen ({res}). Nichts gekauft.\n{self.konto_text()}"); return
-        dec = self.toks[m]["dec"]
-        bezahlt = pd["usdc_vorher"] - self.usdc()
+            tg.senden(f"❌ Kauf {pd['sym']} fehlgeschlagen ({res}). Nichts gekauft.\n{self.konto_text()}"); return True
+        dec = (self.toks.get(m) or {}).get("dec") or common.token_decimals(m)
+        if dec is None: return False
         if not (0 < bezahlt <= pd["usd"] * 1.05): bezahlt = pd["usd"]
+        if self.raw(m) < pd["raw_vorher"] + neu:   # Kontostand hinkt hinterher -> mit den Transaktionszahlen rechnen
+            self.toks.setdefault(m, {"raw": 0, "dec": dec, "konten": []})["raw"] = pd["raw_vorher"] + neu
         entry = bezahlt / (neu / 10 ** dec)
-        self.st["positions"][m] = {"sym": pd["sym"], "raw": self.raw(m), "dec": dec, "entry": entry, "cost": bezahlt,
+        kosten = bezahlt
+        if pd["raw_vorher"] > 0 and m not in self.st["positions"]:
+            # Token lag schon (unverbucht) in der Wallet, z.B. nach einem falsch als fehlgeschlagen gemeldeten Kauf:
+            # mitzaehlen, zum gleichen Preis bewertet, damit Einstand und Gewinn stimmen.
+            kosten += pd["raw_vorher"] / 10 ** dec * entry
+        self.st["positions"][m] = {"sym": pd["sym"], "raw": self.raw(m), "dec": dec, "entry": entry, "cost": kosten,
                                    "opened": common.now_iso(), "peak": entry, "tp1": False}
         common.append_jsonl("live_trades.jsonl", {"t": common.now_iso(), "side": "buy", "sym": pd["sym"], "mint": m,
                                                   "usd": round(bezahlt, 2), "preis": entry, "sig": pd.get("sig"), "grund": pd["grund"]})
         self.werte[m] = bezahlt
         tg.senden(f"🟢 GEKAUFT {pd['sym']} fuer {usd_fmt(bezahlt)}\nPreis {entry:.6g} $ | {pd['grund']}\n{self.konto_text()}")
+        return True
 
     def _fertig_verkauf(self, pd, res):
         m = pd["mint"]; pos = self.st["positions"].get(m)
-        verkauft = pd["raw_vorher"] - self.raw(m)
+        verkauft = pd["raw_vorher"] - self.raw(m); erhalten = max(0.0, self.usdc() - pd["usdc_vorher"])
+        d = self.ch.tx_aenderungen(pd["sig"]) if res == "ok" and pd.get("sig") else None
+        if d is not None:
+            verkauft = -d.get(m, 0); erhalten = max(0.0, d.get(USDC, 0) / 1e6)
+            self._usdc_nachziehen(pd, d)
+            if pos and verkauft > 0 and self.raw(m) > pd["raw_vorher"] - verkauft:   # Kontostand hinkt hinterher
+                self.toks[m]["raw"] = pd["raw_vorher"] - verkauft
+        elif pos and res == "ok" and verkauft <= 0 and pd.get("nachsehen", 0) < 5:
+            return False
         if not pos or verkauft <= 0:
             tg.senden(f"❌ Verkauf {pd['sym']} ({pd['grund']}) fehlgeschlagen ({res}). Position bleibt, neuer Versuch "
-                      f"beim naechsten Lauf, falls die Bedingung noch gilt."); return
-        erhalten = max(0.0, self.usdc() - pd["usdc_vorher"])
+                      f"beim naechsten Lauf, falls die Bedingung noch gilt."); return True
         anteil = min(1.0, verkauft / pd["raw_vorher"])
         kosten = pos["cost"] * anteil; pnl = erhalten - kosten
         pos["cost"] -= kosten; pos["raw"] = self.raw(m)
@@ -197,6 +235,7 @@ class Bot:
         emoji = "🟢" if pnl >= 0 else "🔴"
         tg.senden(f"{emoji} VERKAUFT {pd['sym']} ({pd['grund']}, {anteil:.0%} der Position) fuer {usd_fmt(erhalten)}\n"
                   f"Gewinn/Verlust: {pnl:+.2f} $\n{self.konto_text()}")
+        return True
 
     def _fertig_sol(self, pd, res):
         tg.senden(f"⛽ SOL-Reserve aufgefuellt: jetzt {self.lam / 1e9:.4f} SOL ({res})." if self.lam > pd["lam_vorher"]
@@ -298,6 +337,17 @@ class Bot:
             if r != pos["raw"]:
                 if r < pos["raw"]: pos["cost"] *= r / pos["raw"]
                 pos["raw"] = r
+            # 08.12.: Einstand muss zur Tokenmenge passen (Menge x Einstiegspreis). Weicht er >30 % ab (z.B. arc: ein
+            # unverbuchter erster Kauf + ein zweiter Kauf), wird er korrigiert - sonst stimmen Gewinn und Kapital nicht.
+            soll = pos["raw"] / 10 ** pos["dec"] * pos["entry"]
+            if soll > 1 and not (0.7 <= pos["cost"] / soll <= 1.43):
+                pos["einstand_abw"] = pos.get("einstand_abw", 0) + 1
+                if pos["einstand_abw"] < 2: continue          # erst wenn es auch im naechsten Lauf so aussieht
+                alt = pos["cost"]; pos["cost"] = soll; pos.pop("einstand_abw", None)
+                tg.senden(f"🔧 {pos['sym']}: Einstand korrigiert von {usd_fmt(alt)} auf {usd_fmt(soll)} "
+                          f"(passt jetzt zur Tokenmenge in der Wallet).")
+            else:
+                pos.pop("einstand_abw", None)
 
     def historie(self, pairs, universe):
         """Eigene Kurs-Historie fuer das 6h-Tief. Nur alle ~5 Min ein Punkt (wie Paper), damit 90 Punkte = 7,5 h."""
@@ -403,7 +453,7 @@ class Bot:
             if self.aktion_gesperrt or st["pending"]: break
             kapital = self.kapital(); frei = self.usdc()
             if MODUS != "live" and kapital < 20: kapital = frei = TROCKEN_KAPITAL
-            usd = min(frei - 1, kapital * E.POS_FRAC)
+            usd = min(frei - USDC_RESERVE, kapital * E.POS_FRAC)
             if MAX_KAUF_USD > 0: usd = min(usd, MAX_KAUF_USD)
             if usd < MIN_KAUF_USD: break
             grund = f"dip 24h {c24:+.0f}% (SOL {sol24:+.0f}%) 1h {c1:+.1f}%"
