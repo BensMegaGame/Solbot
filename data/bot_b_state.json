@@ -1,5 +1,5 @@
 {
- "cash": 380.2083650000004,
+ "cash": 350.18836500000043,
  "positions": {
   "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5": {
    "sym": "TENDIES",
@@ -9,8 +9,8 @@
    "peak": 0.0002634,
    "entry": 9.18067380615895e-05,
    "pair": "7zgFCRquMiYRm4dNQdTMhPTUc7PZQZT4juRciHRpYG4E",
-   "cur_price": 0.0001538,
-   "mark": 0.0001538,
+   "cur_price": 0.0001565,
+   "mark": 0.0001565,
    "tp": true,
    "tp_t": 1796595303.0072033,
    "tp_px": 0.0001314,
@@ -29,6 +29,17 @@
    "pair": "JCdUsEnmiR6EdBcoULLXqutLgSbfxS3cL7ptHZtE9UUf",
    "cur_price": 1.285e-06,
    "mark": 1.285e-06
+  },
+  "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": {
+   "sym": "LAURA",
+   "qty": 12729324.968173,
+   "cost": 30.02,
+   "opened": "2026-12-08T01:10:27Z",
+   "peak": 2.381e-06,
+   "entry": 2.3583340102526016e-06,
+   "pair": "bFFhKc4dHsiBBzgC4NkGWoWvmTQBJkq2NXTFS73PAHN",
+   "cur_price": 2.381e-06,
+   "mark": 2.381e-06
   }
  },
  "trades": [
@@ -757,6 +768,18 @@
    "slip": 0.0374,
    "quote": "jup",
    "reason": "absturz -99% vom hoch (2.6x)"
+  },
+  {
+   "t": "2026-12-08T01:10:27Z",
+   "side": "buy",
+   "sym": "LAURA",
+   "addr": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
+   "price": 2.381e-06,
+   "fill": 2.358334e-06,
+   "usd": 30.02,
+   "slip": 0.0397,
+   "quote": "jup",
+   "reason": "absturz -99% vom hoch (5.5x)"
   }
  ],
  "equity": [
@@ -8631,18 +8654,22 @@
   {
    "t": "2026-12-08T01:05:06Z",
    "v": 420.57
+  },
+  {
+   "t": "2026-12-08T01:10:27Z",
+   "v": 421.08
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-08T01:05:06Z",
-  "wartend": 539,
+  "t": "2026-12-08T01:10:27Z",
+  "wartend": 542,
   "beobachtet": 53,
-  "neu": 1,
+  "neu": 3,
   "beobachtung_gestartet": 0,
-  "signale": 0,
+  "signale": 1,
   "moonbags": 1
  },
  "verkauft_am": {
