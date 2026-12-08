@@ -1,15 +1,16 @@
 {
- "cash": 167.15872478706154,
+ "cash": 208.69527878706154,
  "positions": {
   "Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump": {
    "sym": "BUTTCOIN",
-   "qty": 18222.912628,
-   "cost": 71.78590072596995,
+   "qty": 9111.456314,
+   "cost": 35.892950362984976,
    "opened": "2026-12-08T11:55:20Z",
-   "peak": 0.004401,
+   "peak": 0.004565,
    "entry": 0.003939320908320055,
-   "cur_price": 0.00438,
-   "mark": 0.00438
+   "cur_price": 0.004565,
+   "mark": 0.004565,
+   "tp1": true
   }
  },
  "trades": [
@@ -3240,13 +3241,24 @@
    "slip": 0.0012,
    "quote": "jup",
    "reason": "trail"
+  },
+  {
+   "t": "2026-12-08T18:20:24Z",
+   "side": "sell",
+   "sym": "BUTTCOIN",
+   "addr": "Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump",
+   "price": 0.004565,
+   "usd": 41.54,
+   "pnl": 5.64,
+   "peak_x": 1.159,
+   "held_h": 6.4,
+   "frac": 0.5,
+   "slip": 0.001,
+   "quote": "jup",
+   "reason": "tp1"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-21T09:41:10Z",
-   "v": 288.09
-  },
   {
    "t": "2026-11-21T09:46:07Z",
    "v": 288.09
@@ -23242,6 +23254,10 @@
   {
    "t": "2026-12-08T18:15:28Z",
    "v": 246.98
+  },
+  {
+   "t": "2026-12-08T18:20:24Z",
+   "v": 250.29
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23249,7 +23265,7 @@
  "strategy": "dip_weites_netz",
  "universe_n": 153,
  "coverage": {
-  "t": "2026-12-08T18:15:28Z",
+  "t": "2026-12-08T18:20:24Z",
   "kurse": 128,
   "von": 153,
   "ohne_pool": 73,
