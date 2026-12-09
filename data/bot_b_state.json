@@ -1,5 +1,5 @@
 {
- "cash": 348.3702320000005,
+ "cash": 377.9301320000005,
  "positions": {
   "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5": {
    "sym": "TENDIES",
@@ -45,8 +45,8 @@
    "peak": 2.273e-05,
    "entry": 1.7445134029745778e-05,
    "pair": "B9XJNJJ4YnwziZ91UpA89Lusx55VbUiEaKRktYyjbEZg",
-   "cur_price": 1.896e-05,
-   "mark": 1.896e-05,
+   "cur_price": 1.889e-05,
+   "mark": 1.889e-05,
    "tp": true,
    "tp_t": 1796786102.7646244,
    "tp_px": 2.273e-05,
@@ -60,8 +60,8 @@
    "peak": 6.832e-06,
    "entry": 6.853895461637997e-06,
    "pair": "DCgP74AFBeKecVb4sMeXjoth3nsj6e6NDED7zkkqpLqS",
-   "cur_price": 5.864e-06,
-   "mark": 5.864e-06
+   "cur_price": 5.812e-06,
+   "mark": 5.812e-06
   },
   "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": {
    "sym": "TEST",
@@ -71,8 +71,8 @@
    "peak": 6.15e-05,
    "entry": 1.9834590307644227e-05,
    "pair": "5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz",
-   "cur_price": 2.868e-05,
-   "mark": 2.868e-05,
+   "cur_price": 2.739e-05,
+   "mark": 2.739e-05,
    "tp": true,
    "tp_t": 1796776203.533585,
    "tp_px": 3.175e-05,
@@ -80,14 +80,18 @@
   },
   "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump": {
    "sym": "ballhog",
-   "qty": 1892351.735157,
-   "cost": 30.02,
+   "qty": 473087.93378925,
+   "cost": 7.504999999999999,
    "opened": "2026-12-09T03:55:05Z",
-   "peak": 1.537e-05,
+   "peak": 2.136e-05,
    "entry": 1.5863858416104326e-05,
    "pair": "9DZawbWrDrYrNRgp3J4wSp3tZ5ihzqQsw5qJQMJxJFqf",
-   "cur_price": 1.537e-05,
-   "mark": 1.537e-05
+   "cur_price": 2.136e-05,
+   "mark": 2.136e-05,
+   "tp": true,
+   "tp_t": 1796788803.596931,
+   "tp_px": 2.136e-05,
+   "moon_log": []
   }
  },
  "trades": [
@@ -963,6 +967,21 @@
    "slip": 0.0292,
    "quote": "jup",
    "reason": "absturz -80% vom hoch (2.3x)"
+  },
+  {
+   "t": "2026-12-09T04:00:06Z",
+   "side": "sell",
+   "sym": "ballhog",
+   "addr": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump",
+   "price": 2.136e-05,
+   "usd": 29.56,
+   "pnl": 7.04,
+   "peak_x": 1.346,
+   "held_h": 0.1,
+   "frac": 0.75,
+   "slip": 0.0099,
+   "quote": "jup",
+   "reason": "tp30"
   }
  ],
  "equity": [
@@ -9217,19 +9236,23 @@
   {
    "t": "2026-12-09T03:55:05Z",
    "v": 442.27
+  },
+  {
+   "t": "2026-12-09T04:00:06Z",
+   "v": 452.1
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-09T03:55:05Z",
+  "t": "2026-12-09T04:00:06Z",
   "wartend": 544,
   "beobachtet": 47,
-  "neu": 3,
+  "neu": 0,
   "beobachtung_gestartet": 0,
-  "signale": 1,
-  "moonbags": 4
+  "signale": 0,
+  "moonbags": 5
  },
  "verkauft_am": {
   "4mE8dPH1RTqQBT5EPim5Ubt2v2wXZ9zgEDDWmL1o1EYu": 1796499358.89989,
