@@ -1,5 +1,5 @@
 {
- "cash": 99.20614717032652,
+ "cash": 177.2346101703265,
  "positions": {
   "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": {
    "sym": "AVA",
@@ -8,18 +8,8 @@
    "opened": "2026-12-09T01:35:15Z",
    "peak": 0.008294,
    "entry": 0.008056040701205393,
-   "cur_price": 0.00759,
-   "mark": 0.00759
-  },
-  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": {
-   "sym": "CBUCKS",
-   "qty": 23590.969978,
-   "cost": 73.78739622533362,
-   "opened": "2026-12-09T03:30:19Z",
-   "peak": 0.003526,
-   "entry": 0.00312778136270551,
-   "cur_price": 0.003371,
-   "mark": 0.003371
+   "cur_price": 0.007531,
+   "mark": 0.007531
   }
  },
  "trades": [
@@ -3331,13 +3321,24 @@
    "slip": 0.0084,
    "quote": "jup",
    "reason": "dip 24h -12% (SOL -1%) 1h -0.9%"
+  },
+  {
+   "t": "2026-12-09T17:10:13Z",
+   "side": "sell",
+   "sym": "CBUCKS",
+   "addr": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+   "price": 0.003311,
+   "usd": 78.03,
+   "pnl": 4.24,
+   "peak_x": 1.127,
+   "held_h": 13.7,
+   "frac": 1.0,
+   "slip": 0.001,
+   "quote": "jup",
+   "reason": "trail"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-22T08:26:01Z",
-   "v": 286.41
-  },
   {
    "t": "2026-11-22T08:30:59Z",
    "v": 287.08
@@ -23333,6 +23334,10 @@
   {
    "t": "2026-12-09T17:05:23Z",
    "v": 248.61
+  },
+  {
+   "t": "2026-12-09T17:10:13Z",
+   "v": 246.57
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23340,7 +23345,7 @@
  "strategy": "dip_weites_netz",
  "universe_n": 153,
  "coverage": {
-  "t": "2026-12-09T17:05:23Z",
+  "t": "2026-12-09T17:10:13Z",
   "kurse": 123,
   "von": 153,
   "ohne_pool": 75,
@@ -23350,7 +23355,7 @@
  "verkauft_am": {
   "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1796283357.2614334,
   "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796650833.4572816,
-  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1796175979.0081272,
+  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1796836213.0193994,
   "74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": 1796424979.3307295,
   "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796290859.3890655,
   "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": 1796307365.845306,
