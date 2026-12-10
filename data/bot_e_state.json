@@ -1,5 +1,5 @@
 {
- "cash": 266.67993717425884,
+ "cash": 48.69151385779833,
  "positions": {
   "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump": {
    "sym": "arc",
@@ -8,8 +8,18 @@
    "opened": "2026-12-08T18:25:31Z",
    "peak": 0.03018,
    "entry": 0.02998233651043418,
-   "mark": 0.02872,
-   "cur_price": 0.02872
+   "mark": 0.02881,
+   "cur_price": 0.02881
+  },
+  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": {
+   "sym": "CLAUDIA",
+   "qty": 16682.823553,
+   "cost": 217.9884233164605,
+   "opened": "2026-12-10T03:40:20Z",
+   "peak": 0.01303,
+   "entry": 0.013066638427477741,
+   "no_quote_since": "2026-12-10T03:40:20Z",
+   "mark": 0.0
   }
  },
  "trades": [
@@ -2367,13 +2377,21 @@
    "slip": 0.0,
    "quote": "jup",
    "reason": "trail"
+  },
+  {
+   "t": "2026-12-10T03:40:20Z",
+   "side": "buy",
+   "sym": "CLAUDIA",
+   "addr": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "price": 0.01303,
+   "fill": 0.013066638427,
+   "usd": 217.99,
+   "slip": 0.0012,
+   "quote": "jup",
+   "reason": "dip 24h -10% (SOL +3%) 1h -1.4%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-22T18:11:10Z",
-   "v": 455.36
-  },
   {
    "t": "2026-11-22T18:16:09Z",
    "v": 455.09
@@ -22369,13 +22387,17 @@
   {
    "t": "2026-12-10T03:35:19Z",
    "v": 484.37
+  },
+  {
+   "t": "2026-12-10T03:40:20Z",
+   "v": 267.07
   }
  ],
  "started": "2026-09-16T16:55:59Z",
  "strategy": "largecap_dip",
  "universe_n": 44,
  "coverage": {
-  "t": "2026-12-10T03:35:19Z",
+  "t": "2026-12-10T03:40:20Z",
   "kurse": 44,
   "von": 44,
   "sol": true
