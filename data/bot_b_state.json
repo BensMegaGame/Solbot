@@ -1,5 +1,5 @@
 {
- "cash": 371.08655700000054,
+ "cash": 391.61381200000056,
  "positions": {
   "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5": {
    "sym": "TENDIES",
@@ -46,8 +46,8 @@
    "peak": 2.642e-05,
    "entry": 1.7445134029745778e-05,
    "pair": "B9XJNJJ4YnwziZ91UpA89Lusx55VbUiEaKRktYyjbEZg",
-   "cur_price": 1.17e-05,
-   "mark": 1.17e-05,
+   "cur_price": 1.111e-05,
+   "mark": 1.111e-05,
    "tp": true,
    "tp_t": 1796786102.7646244,
    "tp_px": 2.273e-05,
@@ -63,8 +63,8 @@
    "peak": 6.15e-05,
    "entry": 1.9834590307644227e-05,
    "pair": "5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz",
-   "cur_price": 2.357e-05,
-   "mark": 2.357e-05,
+   "cur_price": 2.313e-05,
+   "mark": 2.313e-05,
    "tp": true,
    "tp_t": 1796776203.533585,
    "tp_px": 3.175e-05,
@@ -88,17 +88,6 @@
    "moon_log": [
     6
    ]
-  },
-  "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump": {
-   "sym": "RUMORS",
-   "qty": 968497.88862,
-   "cost": 30.02,
-   "opened": "2026-12-09T23:10:05Z",
-   "peak": 3.593e-05,
-   "entry": 3.099645373804078e-05,
-   "pair": "FktzPPXejbQLNhbBQdqJyJbhmwMmcykzzMuLBpk5X7Gb",
-   "cur_price": 2.528e-05,
-   "mark": 2.528e-05
   }
  },
  "trades": [
@@ -1016,6 +1005,21 @@
    "slip": 0.0061,
    "quote": "jup",
    "reason": "absturz -80% vom hoch (2.8x)"
+  },
+  {
+   "t": "2026-12-10T00:00:05Z",
+   "side": "sell",
+   "sym": "RUMORS",
+   "addr": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
+   "price": 2.295e-05,
+   "usd": 20.53,
+   "pnl": -9.49,
+   "peak_x": 1.159,
+   "held_h": 0.8,
+   "frac": 1.0,
+   "slip": 0.0104,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
@@ -10226,16 +10230,20 @@
   {
    "t": "2026-12-09T23:55:04Z",
    "v": 433.79
+  },
+  {
+   "t": "2026-12-10T00:00:05Z",
+   "v": 429.42
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-09T23:55:04Z",
-  "wartend": 677,
+  "t": "2026-12-10T00:00:05Z",
+  "wartend": 679,
   "beobachtet": 57,
-  "neu": 1,
+  "neu": 2,
   "beobachtung_gestartet": 0,
   "signale": 0,
   "moonbags": 5
@@ -10250,6 +10258,7 @@
   "6GJQL9SciHTqVoRV9Rj3aAQePL4D8ngX64m2hMDnpump": 1796507156.7055156,
   "467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump": 1796777705.0997899,
   "DxTdzVQuedcXZYZEDsfnaZq28xNb5oHRd8b3veyDpump": 1796779205.4505265,
-  "HUWZbuhu3sa5ff8ss27k8EFxuhYTDzUvT3CSZEzxpump": 1796806204.3546906
+  "HUWZbuhu3sa5ff8ss27k8EFxuhYTDzUvT3CSZEzxpump": 1796806204.3546906,
+  "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump": 1796860805.4948208
  }
 }
