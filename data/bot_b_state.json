@@ -9,8 +9,8 @@
    "peak": 0.0002634,
    "entry": 9.18067380615895e-05,
    "pair": "7zgFCRquMiYRm4dNQdTMhPTUc7PZQZT4juRciHRpYG4E",
-   "cur_price": 0.0001209,
-   "mark": 0.0001209,
+   "cur_price": 0.0001221,
+   "mark": 0.0001221,
    "tp": true,
    "tp_t": 1796595303.0072033,
    "tp_px": 0.0001314,
@@ -46,8 +46,8 @@
    "peak": 2.642e-05,
    "entry": 1.7445134029745778e-05,
    "pair": "B9XJNJJ4YnwziZ91UpA89Lusx55VbUiEaKRktYyjbEZg",
-   "cur_price": 8.107e-06,
-   "mark": 8.107e-06,
+   "cur_price": 1.001e-05,
+   "mark": 1.001e-05,
    "tp": true,
    "tp_t": 1796786102.7646244,
    "tp_px": 2.273e-05,
@@ -64,8 +64,8 @@
    "peak": 6.15e-05,
    "entry": 1.9834590307644227e-05,
    "pair": "5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz",
-   "cur_price": 1.806e-05,
-   "mark": 1.806e-05,
+   "cur_price": 1.753e-05,
+   "mark": 1.753e-05,
    "tp": true,
    "tp_t": 1796776203.533585,
    "tp_px": 3.175e-05,
@@ -82,8 +82,8 @@
    "peak": 2.426e-05,
    "entry": 1.5863858416104326e-05,
    "pair": "9DZawbWrDrYrNRgp3J4wSp3tZ5ihzqQsw5qJQMJxJFqf",
-   "cur_price": 1.007e-05,
-   "mark": 1.007e-05,
+   "cur_price": 1.023e-05,
+   "mark": 1.023e-05,
    "tp": true,
    "tp_t": 1796788803.596931,
    "tp_px": 2.136e-05,
@@ -100,12 +100,14 @@
    "peak": 9.346e-05,
    "entry": 6.984697063349707e-05,
    "pair": "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
-   "cur_price": 6.386e-05,
-   "mark": 6.386e-05,
+   "cur_price": 6.285e-05,
+   "mark": 6.285e-05,
    "tp": true,
    "tp_t": 1796886302.4693666,
    "tp_px": 9.274e-05,
-   "moon_log": []
+   "moon_log": [
+    6
+   ]
   },
   "CTbVU8Ehsp9mehsp1vMZNr5nEC3XYQxiiuFUtQdfpump": {
    "sym": "LITBARB",
@@ -10953,16 +10955,20 @@
   {
    "t": "2026-12-10T13:00:05Z",
    "v": 411.67
+  },
+  {
+   "t": "2026-12-10T13:05:04Z",
+   "v": 412.35
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-10T13:00:05Z",
+  "t": "2026-12-10T13:05:04Z",
   "wartend": 776,
   "beobachtet": 49,
-  "neu": 1,
+  "neu": 0,
   "beobachtung_gestartet": 0,
   "signale": 0,
   "moonbags": 6
