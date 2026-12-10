@@ -1,16 +1,6 @@
 {
- "cash": 48.69151385779833,
+ "cash": 253.3373138577983,
  "positions": {
-  "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump": {
-   "sym": "arc",
-   "qty": 7579.886381,
-   "cost": 227.2627041859991,
-   "opened": "2026-12-08T18:25:31Z",
-   "peak": 0.03018,
-   "entry": 0.02998233651043418,
-   "mark": 0.02702,
-   "cur_price": 0.02702
-  },
   "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": {
    "sym": "CLAUDIA",
    "qty": 16682.823553,
@@ -18,8 +8,8 @@
    "opened": "2026-12-10T03:40:20Z",
    "peak": 0.014,
    "entry": 0.013066638427477741,
-   "mark": 0.01247,
-   "cur_price": 0.01247
+   "mark": 0.01252,
+   "cur_price": 0.01252
   }
  },
  "trades": [
@@ -2389,13 +2379,24 @@
    "slip": 0.0012,
    "quote": "jup",
    "reason": "dip 24h -10% (SOL +3%) 1h -1.4%"
+  },
+  {
+   "t": "2026-12-10T23:20:31Z",
+   "side": "sell",
+   "sym": "arc",
+   "addr": "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
+   "price": 0.02696,
+   "usd": 204.65,
+   "pnl": -22.62,
+   "peak_x": 1.007,
+   "held_h": 52.9,
+   "frac": 1.0,
+   "slip": 0.0019,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-23T13:51:07Z",
-   "v": 466.43
-  },
   {
    "t": "2026-11-23T13:56:09Z",
    "v": 465.67
@@ -22391,27 +22392,29 @@
   {
    "t": "2026-12-10T23:15:18Z",
    "v": 461.53
+  },
+  {
+   "t": "2026-12-10T23:20:31Z",
+   "v": 462.21
   }
  ],
  "started": "2026-09-16T16:55:59Z",
  "strategy": "largecap_dip",
  "universe_n": 46,
  "coverage": {
-  "t": "2026-12-10T23:15:18Z",
+  "t": "2026-12-10T23:20:31Z",
   "kurse": 46,
   "von": 46,
   "sol": true
  },
  "verkauft_am": {
-  "FjPKUGnF5zBpdEv18gT8FJCtxh3MKrFkoeYekgYr1win": 1796304378.6391397,
-  "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m": 1796277368.8967717,
-  "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796329880.7803383,
   "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": 1796425010.4329712,
   "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump": 1796385980.8788798,
   "CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu": 1796431197.8835356,
   "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": 1796541671.0658958,
   "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": 1796559674.415112,
   "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn": 1796634619.2582285,
-  "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": 1796805034.935431
+  "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": 1796805034.935431,
+  "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump": 1796944831.1830559
  }
 }
