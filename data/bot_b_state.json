@@ -1,5 +1,5 @@
 {
- "cash": 358.8805090000007,
+ "cash": 328.8605090000007,
  "positions": {
   "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5": {
    "sym": "TENDIES",
@@ -9,8 +9,8 @@
    "peak": 0.0002634,
    "entry": 9.18067380615895e-05,
    "pair": "7zgFCRquMiYRm4dNQdTMhPTUc7PZQZT4juRciHRpYG4E",
-   "cur_price": 0.0001008,
-   "mark": 0.0001008,
+   "cur_price": 0.0001009,
+   "mark": 0.0001009,
    "tp": true,
    "tp_t": 1796595303.0072033,
    "tp_px": 0.0001314,
@@ -101,8 +101,8 @@
    "peak": 0.0001369,
    "entry": 6.984697063349707e-05,
    "pair": "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
-   "cur_price": 9.97e-05,
-   "mark": 9.97e-05,
+   "cur_price": 7.914e-05,
+   "mark": 7.914e-05,
    "tp": true,
    "tp_t": 1796886302.4693666,
    "tp_px": 9.274e-05,
@@ -110,6 +110,17 @@
     6,
     24
    ]
+  },
+  "Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH": {
+   "sym": "ABTC",
+   "qty": 1159181.352245,
+   "cost": 30.02,
+   "opened": "2026-12-11T19:40:05Z",
+   "peak": 2.512e-05,
+   "entry": 2.589758707027155e-05,
+   "pair": "45gnA2PpNqomwppgSxomsoFrYE4E68E2gcKsQ85j8Qq4",
+   "cur_price": 2.512e-05,
+   "mark": 2.512e-05
   }
  },
  "trades": [
@@ -1177,6 +1188,18 @@
    "slip": 0.0367,
    "quote": "jup",
    "reason": "stop"
+  },
+  {
+   "t": "2026-12-11T19:40:05Z",
+   "side": "buy",
+   "sym": "ABTC",
+   "addr": "Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH",
+   "price": 2.512e-05,
+   "fill": 2.5897587e-05,
+   "usd": 30.02,
+   "slip": 0.0278,
+   "quote": "jup",
+   "reason": "absturz -81% vom hoch (2.9x)"
   }
  ],
  "equity": [
@@ -12483,18 +12506,22 @@
   {
    "t": "2026-12-11T19:35:05Z",
    "v": 395.79
+  },
+  {
+   "t": "2026-12-11T19:40:05Z",
+   "v": 392.69
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-11T19:35:05Z",
-  "wartend": 1037,
+  "t": "2026-12-11T19:40:05Z",
+  "wartend": 1038,
   "beobachtet": 72,
   "neu": 1,
   "beobachtung_gestartet": 0,
-  "signale": 0,
+  "signale": 1,
   "moonbags": 6
  },
  "verkauft_am": {
