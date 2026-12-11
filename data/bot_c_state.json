@@ -1,5 +1,5 @@
 {
- "cash": 89.09747196366905,
+ "cash": 19.46697051464109,
  "positions": {
   "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": {
    "sym": "VINE",
@@ -8,8 +8,8 @@
    "opened": "2026-12-10T10:05:16Z",
    "peak": 0.007112,
    "entry": 0.007047704302607699,
-   "cur_price": 0.006818,
-   "mark": 0.006818
+   "cur_price": 0.006809,
+   "mark": 0.006809
   },
   "31k88G5Mq7ptbRDf3AM13HAq6wRQHXHikR8hik7wPygk": {
    "sym": "GP",
@@ -20,6 +20,16 @@
    "entry": 0.17157862254008097,
    "cur_price": 0.1703,
    "mark": 0.1703
+  },
+  "3dQTr7ror2QPKQ3GbBCokJUmjErGg8kTJzdnYjNfvi3Z": {
+   "sym": "BORG",
+   "qty": 605.730394729,
+   "cost": 69.63050144902796,
+   "opened": "2026-12-11T21:45:16Z",
+   "peak": 0.114,
+   "entry": 0.11495295936103754,
+   "cur_price": 0.114,
+   "mark": 0.114
   }
  },
  "trades": [
@@ -3412,13 +3422,21 @@
    "slip": 0.0192,
    "quote": "jup",
    "reason": "stop"
+  },
+  {
+   "t": "2026-12-11T21:45:16Z",
+   "side": "buy",
+   "sym": "BORG",
+   "addr": "3dQTr7ror2QPKQ3GbBCokJUmjErGg8kTJzdnYjNfvi3Z",
+   "price": 0.114,
+   "fill": 0.114952959361,
+   "usd": 69.63,
+   "slip": 0.005,
+   "quote": "jup",
+   "reason": "dip 24h -12% (SOL -3%) 1h +1.6%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-24T12:45:58Z",
-   "v": 266.29
-  },
   {
    "t": "2026-11-24T12:50:59Z",
    "v": 266.29
@@ -23414,6 +23432,10 @@
   {
    "t": "2026-12-11T21:40:14Z",
    "v": 232.04
+  },
+  {
+   "t": "2026-12-11T21:45:16Z",
+   "v": 231.36
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23421,12 +23443,12 @@
  "strategy": "dip_weites_netz",
  "universe_n": 151,
  "coverage": {
-  "t": "2026-12-11T21:40:14Z",
+  "t": "2026-12-11T21:45:16Z",
   "kurse": 123,
   "von": 151,
   "ohne_pool": 66,
   "sol": true,
-  "kandidaten": 0
+  "kandidaten": 1
  },
  "verkauft_am": {
   "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1797000924.5959496,
