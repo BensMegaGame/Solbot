@@ -1,5 +1,5 @@
 {
- "cash": 23.25632796366905,
+ "cash": 89.09747196366905,
  "positions": {
   "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": {
    "sym": "VINE",
@@ -8,18 +8,8 @@
    "opened": "2026-12-10T10:05:16Z",
    "peak": 0.007112,
    "entry": 0.007047704302607699,
-   "cur_price": 0.006789,
-   "mark": 0.006789
-  },
-  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": {
-   "sym": "CBUCKS",
-   "qty": 27154.78667,
-   "cost": 74.24448667361442,
-   "opened": "2026-12-10T21:45:16Z",
-   "peak": 0.002924,
-   "entry": 0.0027341215225099914,
-   "cur_price": 0.002572,
-   "mark": 0.002572
+   "cur_price": 0.006778,
+   "mark": 0.006778
   },
   "31k88G5Mq7ptbRDf3AM13HAq6wRQHXHikR8hik7wPygk": {
    "sym": "GP",
@@ -28,8 +18,8 @@
    "opened": "2026-12-11T14:55:27Z",
    "peak": 0.1723,
    "entry": 0.17157862254008097,
-   "cur_price": 0.1693,
-   "mark": 0.1693
+   "cur_price": 0.1692,
+   "mark": 0.1692
   }
  },
  "trades": [
@@ -3407,13 +3397,24 @@
    "slip": 0.0035,
    "quote": "jup",
    "reason": "dip 24h -18% (SOL -6%) 1h +1.3%"
+  },
+  {
+   "t": "2026-12-11T20:10:26Z",
+   "side": "sell",
+   "sym": "CBUCKS",
+   "addr": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+   "price": 0.002443,
+   "usd": 65.84,
+   "pnl": -8.4,
+   "peak_x": 1.069,
+   "held_h": 22.4,
+   "frac": 1.0,
+   "slip": 0.0192,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-24T11:10:57Z",
-   "v": 269.26
-  },
   {
    "t": "2026-11-24T11:15:57Z",
    "v": 268.4
@@ -23409,6 +23410,10 @@
   {
    "t": "2026-12-11T20:05:13Z",
    "v": 235.31
+  },
+  {
+   "t": "2026-12-11T20:10:26Z",
+   "v": 231.15
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23416,7 +23421,7 @@
  "strategy": "dip_weites_netz",
  "universe_n": 151,
  "coverage": {
-  "t": "2026-12-11T20:05:13Z",
+  "t": "2026-12-11T20:10:26Z",
   "kurse": 123,
   "von": 152,
   "ohne_pool": 66,
@@ -23425,7 +23430,7 @@
  },
  "verkauft_am": {
   "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1797000924.5959496,
-  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1796836213.0193994,
+  "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797019826.572282,
   "74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": 1796424979.3307295,
   "Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump": 1796759734.4402697,
   "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": 1796628026.4432461,
