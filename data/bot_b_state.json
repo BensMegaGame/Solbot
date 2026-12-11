@@ -9,8 +9,8 @@
    "peak": 0.0002634,
    "entry": 9.18067380615895e-05,
    "pair": "7zgFCRquMiYRm4dNQdTMhPTUc7PZQZT4juRciHRpYG4E",
-   "cur_price": 0.0001276,
-   "mark": 0.0001276,
+   "cur_price": 0.0001063,
+   "mark": 0.0001063,
    "tp": true,
    "tp_t": 1796595303.0072033,
    "tp_px": 0.0001314,
@@ -101,8 +101,8 @@
    "peak": 0.0001369,
    "entry": 6.984697063349707e-05,
    "pair": "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
-   "cur_price": 6.921e-05,
-   "mark": 6.921e-05,
+   "cur_price": 7.296e-05,
+   "mark": 7.296e-05,
    "tp": true,
    "tp_t": 1796886302.4693666,
    "tp_px": 9.274e-05,
@@ -119,8 +119,8 @@
    "peak": 1.735e-05,
    "entry": 1.741301425778685e-05,
    "pair": "HCtsvU46BnoksJX4Cawz6TfXocomUhEcBmnrxJqjfFoV",
-   "cur_price": 1.735e-05,
-   "mark": 1.735e-05
+   "cur_price": 1.678e-05,
+   "mark": 1.678e-05
   }
  },
  "trades": [
@@ -12339,18 +12339,22 @@
   {
    "t": "2026-12-11T16:40:05Z",
    "v": 402.09
+  },
+  {
+   "t": "2026-12-11T16:45:06Z",
+   "v": 399.77
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-11T16:40:05Z",
+  "t": "2026-12-11T16:45:06Z",
   "wartend": 1013,
-  "beobachtet": 68,
+  "beobachtet": 69,
   "neu": 1,
-  "beobachtung_gestartet": 0,
-  "signale": 1,
+  "beobachtung_gestartet": 1,
+  "signale": 0,
   "moonbags": 6
  },
  "verkauft_am": {
