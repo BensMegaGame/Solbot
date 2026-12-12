@@ -1,5 +1,5 @@
 {
- "cash": 321.8431090000007,
+ "cash": 344.7374140000007,
  "positions": {
   "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5": {
    "sym": "TENDIES",
@@ -9,8 +9,8 @@
    "peak": 0.0002634,
    "entry": 9.18067380615895e-05,
    "pair": "7zgFCRquMiYRm4dNQdTMhPTUc7PZQZT4juRciHRpYG4E",
-   "cur_price": 0.0001104,
-   "mark": 0.0001104,
+   "cur_price": 0.0001102,
+   "mark": 0.0001102,
    "tp": true,
    "tp_t": 1796595303.0072033,
    "tp_px": 0.0001314,
@@ -104,8 +104,8 @@
    "peak": 0.0002239,
    "entry": 6.984697063349707e-05,
    "pair": "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
-   "cur_price": 0.0001497,
-   "mark": 0.0001497,
+   "cur_price": 0.0001505,
+   "mark": 0.0001505,
    "tp": true,
    "tp_t": 1796886302.4693666,
    "tp_px": 9.274e-05,
@@ -113,17 +113,6 @@
     6,
     24
    ]
-  },
-  "DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG": {
-   "sym": "TITCOIN",
-   "qty": 2033674.899437,
-   "cost": 30.02,
-   "opened": "2026-12-12T02:50:06Z",
-   "peak": 1.524e-05,
-   "entry": 1.476145474791015e-05,
-   "pair": "BeDFg65MUTH7x94GWXsizqP1pzguPocEBPzjMr4wriaD",
-   "cur_price": 1.19e-05,
-   "mark": 1.19e-05
   }
  },
  "trades": [
@@ -1230,6 +1219,21 @@
    "slip": 0.003,
    "quote": "jup",
    "reason": "absturz -81% vom hoch (2.2x)"
+  },
+  {
+   "t": "2026-12-12T07:15:05Z",
+   "side": "sell",
+   "sym": "TITCOIN",
+   "addr": "DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG",
+   "price": 1.154e-05,
+   "usd": 22.89,
+   "pnl": -7.13,
+   "peak_x": 1.032,
+   "held_h": 4.4,
+   "frac": 1.0,
+   "slip": 0.0243,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
@@ -13092,17 +13096,21 @@
   {
    "t": "2026-12-12T07:10:05Z",
    "v": 390.99
+  },
+  {
+   "t": "2026-12-12T07:15:05Z",
+   "v": 389.75
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-12T07:10:05Z",
+  "t": "2026-12-12T07:15:05Z",
   "wartend": 1142,
   "beobachtet": 65,
   "neu": 0,
-  "beobachtung_gestartet": 1,
+  "beobachtung_gestartet": 0,
   "signale": 0,
   "moonbags": 6
  },
@@ -13122,6 +13130,7 @@
   "CTbVU8Ehsp9mehsp1vMZNr5nEC3XYQxiiuFUtQdfpump": 1796908505.6613235,
   "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF": 1796970305.977787,
   "EqFSGHMqYmgzMzNMJbWsjH3qzXMW2KzhT4HuviAZpump": 1797015606.6454585,
-  "Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH": 1797019206.0371673
+  "Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH": 1797019206.0371673,
+  "DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG": 1797059705.798553
  }
 }
