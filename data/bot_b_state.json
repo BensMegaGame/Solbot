@@ -9,8 +9,8 @@
    "peak": 0.0002634,
    "entry": 9.18067380615895e-05,
    "pair": "7zgFCRquMiYRm4dNQdTMhPTUc7PZQZT4juRciHRpYG4E",
-   "cur_price": 0.0001189,
-   "mark": 0.0001189,
+   "cur_price": 0.0001188,
+   "mark": 0.0001188,
    "tp": true,
    "tp_t": 1796595303.0072033,
    "tp_px": 0.0001314,
@@ -122,8 +122,8 @@
    "peak": 1.524e-05,
    "entry": 1.476145474791015e-05,
    "pair": "BeDFg65MUTH7x94GWXsizqP1pzguPocEBPzjMr4wriaD",
-   "cur_price": 1.524e-05,
-   "mark": 1.524e-05
+   "cur_price": 1.504e-05,
+   "mark": 1.504e-05
   }
  },
  "trades": [
@@ -12984,16 +12984,20 @@
   {
    "t": "2026-12-12T04:55:04Z",
    "v": 399.19
+  },
+  {
+   "t": "2026-12-12T05:00:05Z",
+   "v": 398.77
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-12T04:55:04Z",
-  "wartend": 1129,
+  "t": "2026-12-12T05:00:05Z",
+  "wartend": 1130,
   "beobachtet": 63,
-  "neu": 0,
+  "neu": 1,
   "beobachtung_gestartet": 0,
   "signale": 0,
   "moonbags": 6
