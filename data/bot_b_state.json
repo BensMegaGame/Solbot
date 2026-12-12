@@ -1,5 +1,5 @@
 {
- "cash": 314.7174140000007,
+ "cash": 338.0498670000007,
  "positions": {
   "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5": {
    "sym": "TENDIES",
@@ -104,8 +104,8 @@
    "peak": 0.0002239,
    "entry": 6.984697063349707e-05,
    "pair": "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
-   "cur_price": 0.0001459,
-   "mark": 0.0001459,
+   "cur_price": 0.0001477,
+   "mark": 0.0001477,
    "tp": true,
    "tp_t": 1796886302.4693666,
    "tp_px": 9.274e-05,
@@ -113,17 +113,6 @@
     6,
     24
    ]
-  },
-  "F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump": {
-   "sym": "ASAMI",
-   "qty": 1997665.54856,
-   "cost": 30.02,
-   "opened": "2026-12-12T09:25:05Z",
-   "peak": 1.474e-05,
-   "entry": 1.5027540531817079e-05,
-   "pair": "5N9gxUqg5PZFXcH7XZAMUeRh3phNGVPm7KWY5ix1XYkQ",
-   "cur_price": 1.287e-05,
-   "mark": 1.287e-05
   }
  },
  "trades": [
@@ -1257,6 +1246,21 @@
    "slip": 0.0115,
    "quote": "jup",
    "reason": "absturz -80% vom hoch (1.6x)"
+  },
+  {
+   "t": "2026-12-12T09:50:05Z",
+   "side": "sell",
+   "sym": "ASAMI",
+   "addr": "F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump",
+   "price": 1.176e-05,
+   "usd": 23.33,
+   "pnl": -6.69,
+   "peak_x": 0.981,
+   "held_h": 0.4,
+   "frac": 1.0,
+   "slip": 0.0239,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
@@ -13243,14 +13247,18 @@
   {
    "t": "2026-12-12T09:45:07Z",
    "v": 384.99
+  },
+  {
+   "t": "2026-12-12T09:50:05Z",
+   "v": 382.81
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-12T09:45:07Z",
-  "wartend": 1162,
+  "t": "2026-12-12T09:50:05Z",
+  "wartend": 1163,
   "beobachtet": 64,
   "neu": 1,
   "beobachtung_gestartet": 0,
@@ -13274,6 +13282,7 @@
   "H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF": 1796970305.977787,
   "EqFSGHMqYmgzMzNMJbWsjH3qzXMW2KzhT4HuviAZpump": 1797015606.6454585,
   "Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH": 1797019206.0371673,
-  "DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG": 1797059705.798553
+  "DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG": 1797059705.798553,
+  "F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump": 1797069005.3548267
  }
 }
