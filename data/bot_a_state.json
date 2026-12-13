@@ -1,16 +1,6 @@
 {
- "cash": 13.63885399999998,
+ "cash": 11.255082999999956,
  "positions": {
-  "ARXwZkNAtzPfdcoqQiduJn8EPv9fKiDfGn2KyggyDrFs": {
-   "sym": "ARX",
-   "qty": 872.510639953,
-   "cost": 160.02,
-   "opened": "2026-12-06T15:10:08Z",
-   "peak": 0.1915,
-   "entry": 0.18340177491545534,
-   "cur_price": 0.1563,
-   "mark": 0.1563
-  },
   "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": {
    "sym": "RAY",
    "qty": 129.751075,
@@ -30,6 +20,16 @@
    "entry": 0.164959957348238,
    "cur_price": 0.1555,
    "mark": 0.1555
+  },
+  "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta": {
+   "sym": "META",
+   "qty": 66.801466,
+   "cost": 135.02,
+   "opened": "2026-12-13T17:00:04Z",
+   "peak": 2.012,
+   "entry": 2.0212131272687937,
+   "cur_price": 2.012,
+   "mark": 2.012
   }
  },
  "trades": [
@@ -95,6 +95,33 @@
    "slip": 0.0,
    "quote": "jup",
    "reason": "rel7 +20pp, chance 82%, punkte 4.79"
+  },
+  {
+   "t": "2026-12-13T17:00:03Z",
+   "side": "sell",
+   "sym": "ARX",
+   "addr": "ARXwZkNAtzPfdcoqQiduJn8EPv9fKiDfGn2KyggyDrFs",
+   "price": 0.1548,
+   "usd": 132.64,
+   "pnl": -27.38,
+   "peak_x": 1.044,
+   "held_h": 169.8,
+   "frac": 1.0,
+   "slip": 0.012,
+   "quote": "jup",
+   "reason": "stop"
+  },
+  {
+   "t": "2026-12-13T17:00:04Z",
+   "side": "buy",
+   "sym": "META",
+   "addr": "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta",
+   "price": 2.012,
+   "fill": 2.021213127269,
+   "usd": 135.02,
+   "slip": 0.0012,
+   "quote": "jup",
+   "reason": "rel7 +18pp, chance 73%, punkte 4.71"
   }
  ],
  "equity": [
@@ -8329,22 +8356,27 @@
   {
    "t": "2026-12-13T16:55:02Z",
    "v": 425.62
+  },
+  {
+   "t": "2026-12-13T17:00:04Z",
+   "v": 421.27
   }
  ],
  "started": "2026-12-06T13:30:02Z",
  "version": "a4",
  "strategy": "usecase_wende",
  "coverage": {
-  "t": "2026-12-13T16:55:02Z",
+  "t": "2026-12-13T17:00:04Z",
   "usecase": 136,
   "kandidaten_ok": 16,
-  "gekauft": 0,
+  "gekauft": 1,
   "sol_7d": -5.5058,
   "bereit": true,
   "ausschluss_kategorien": "20/20",
   "adressen": 6896
  },
  "verkauft_am": {
-  "PEAQjk7SRS6rXHVFFmpRr7zrC4g5ZuEebpwTxvaLr3b": 1796980202.3079548
+  "PEAQjk7SRS6rXHVFFmpRr7zrC4g5ZuEebpwTxvaLr3b": 1796980202.3079548,
+  "ARXwZkNAtzPfdcoqQiduJn8EPv9fKiDfGn2KyggyDrFs": 1797181203.7498262
  }
 }
