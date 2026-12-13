@@ -1,5 +1,5 @@
 {
- "cash": 256.3928000000008,
+ "cash": 226.3728000000008,
  "positions": {
   "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5": {
    "sym": "TENDIES",
@@ -9,8 +9,8 @@
    "peak": 0.0002634,
    "entry": 9.18067380615895e-05,
    "pair": "7zgFCRquMiYRm4dNQdTMhPTUc7PZQZT4juRciHRpYG4E",
-   "cur_price": 8.474e-05,
-   "mark": 8.474e-05,
+   "cur_price": 8.06e-05,
+   "mark": 8.06e-05,
    "tp": true,
    "tp_t": 1796595303.0072033,
    "tp_px": 0.0001314,
@@ -104,8 +104,8 @@
    "peak": 0.0002239,
    "entry": 6.984697063349707e-05,
    "pair": "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
-   "cur_price": 0.0001124,
-   "mark": 0.0001124,
+   "cur_price": 0.000112,
+   "mark": 0.000112,
    "tp": true,
    "tp_t": 1796886302.4693666,
    "tp_px": 9.274e-05,
@@ -123,8 +123,8 @@
    "peak": 7.492e-05,
    "entry": 3.646962493788905e-05,
    "pair": "HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M",
-   "cur_price": 5.166e-05,
-   "mark": 5.166e-05,
+   "cur_price": 5.098e-05,
+   "mark": 5.098e-05,
    "tp": true,
    "tp_t": 1797123903.3677723,
    "tp_px": 5.192e-05,
@@ -140,8 +140,8 @@
    "peak": 1.179e-05,
    "entry": 1.052960703597043e-05,
    "pair": "F3FaKz4zxmQzcohtEx6JUVYkJrEV3Emv68pLtK4iNq52",
-   "cur_price": 9.372e-06,
-   "mark": 9.372e-06
+   "cur_price": 9.79e-06,
+   "mark": 9.79e-06
   },
   "GFpXf5zsmttPZMZV7rAwdGSFZy8RaJ8C5qSaVcipump": {
    "sym": "billy",
@@ -151,8 +151,19 @@
    "peak": 2.126e-05,
    "entry": 1.755279632703611e-05,
    "pair": "9WKngXZ7JgBh7iWwf7YrTjRAhg4enThrFGAEnesHK75o",
-   "cur_price": 1.693e-05,
-   "mark": 1.693e-05
+   "cur_price": 1.687e-05,
+   "mark": 1.687e-05
+  },
+  "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump": {
+   "sym": "CONCENTRIC",
+   "qty": 561706.379337,
+   "cost": 30.02,
+   "opened": "2026-12-13T18:10:10Z",
+   "peak": 5.282e-05,
+   "entry": 5.344429243519286e-05,
+   "pair": "5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4",
+   "cur_price": 5.282e-05,
+   "mark": 5.282e-05
   }
  },
  "trades": [
@@ -1433,6 +1444,18 @@
    "slip": 0.0195,
    "quote": "jup",
    "reason": "absturz -81% vom hoch (1.7x)"
+  },
+  {
+   "t": "2026-12-13T18:10:10Z",
+   "side": "buy",
+   "sym": "CONCENTRIC",
+   "addr": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
+   "price": 5.282e-05,
+   "fill": 5.3444292e-05,
+   "usd": 30.02,
+   "slip": 0.0,
+   "quote": "jup",
+   "reason": "absturz -80% vom hoch (1.9x)"
   }
  ],
  "equity": [
@@ -14563,18 +14586,22 @@
   {
    "t": "2026-12-13T18:05:08Z",
    "v": 360.38
+  },
+  {
+   "t": "2026-12-13T18:10:10Z",
+   "v": 360.6
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-13T18:05:08Z",
+  "t": "2026-12-13T18:10:10Z",
   "wartend": 1209,
   "beobachtet": 47,
   "neu": 0,
   "beobachtung_gestartet": 0,
-  "signale": 0,
+  "signale": 1,
   "moonbags": 7
  },
  "verkauft_am": {
