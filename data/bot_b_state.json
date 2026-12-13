@@ -1,5 +1,5 @@
 {
- "cash": 269.76980000000077,
+ "cash": 292.9772000000008,
  "positions": {
   "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5": {
    "sym": "TENDIES",
@@ -9,8 +9,8 @@
    "peak": 0.0002634,
    "entry": 9.18067380615895e-05,
    "pair": "7zgFCRquMiYRm4dNQdTMhPTUc7PZQZT4juRciHRpYG4E",
-   "cur_price": 7.82e-05,
-   "mark": 7.82e-05,
+   "cur_price": 7.826e-05,
+   "mark": 7.826e-05,
    "tp": true,
    "tp_t": 1796595303.0072033,
    "tp_px": 0.0001314,
@@ -47,8 +47,8 @@
    "peak": 2.642e-05,
    "entry": 1.7445134029745778e-05,
    "pair": "B9XJNJJ4YnwziZ91UpA89Lusx55VbUiEaKRktYyjbEZg",
-   "cur_price": 7.925e-06,
-   "mark": 7.925e-06,
+   "cur_price": 7.883e-06,
+   "mark": 7.883e-06,
    "tp": true,
    "tp_t": 1796786102.7646244,
    "tp_px": 2.273e-05,
@@ -104,8 +104,8 @@
    "peak": 0.0002239,
    "entry": 6.984697063349707e-05,
    "pair": "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
-   "cur_price": 0.0001416,
-   "mark": 0.0001416,
+   "cur_price": 0.0001409,
+   "mark": 0.0001409,
    "tp": true,
    "tp_t": 1796886302.4693666,
    "tp_px": 9.274e-05,
@@ -122,8 +122,8 @@
    "peak": 7.248e-05,
    "entry": 3.646962493788905e-05,
    "pair": "HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M",
-   "cur_price": 5.121e-05,
-   "mark": 5.121e-05,
+   "cur_price": 5.215e-05,
+   "mark": 5.215e-05,
    "tp": true,
    "tp_t": 1797123903.3677723,
    "tp_px": 5.192e-05,
@@ -137,19 +137,8 @@
    "peak": 3.989e-05,
    "entry": 3.749136198155096e-05,
    "pair": "7tR8G8Uh54kLZZbuY65nSJeVKzYrTcEfc6ra5No748jq",
-   "cur_price": 3.627e-05,
-   "mark": 3.627e-05
-  },
-  "13hVZ5g2fT47f83e8xo5VYqcvBbGd1m75scSfCBwQUi": {
-   "sym": "Kumar",
-   "qty": 3142081.433774,
-   "cost": 30.02,
-   "opened": "2026-12-13T05:05:05Z",
-   "peak": 9.725e-06,
-   "entry": 9.554176310428256e-06,
-   "pair": "2hEZuFvfjmeK6ek16f6HmwwFNoFYqzubu7LBanJtXw8N",
-   "cur_price": 7.765e-06,
-   "mark": 7.765e-06
+   "cur_price": 3.637e-05,
+   "mark": 3.637e-05
   }
  },
  "trades": [
@@ -1376,6 +1365,21 @@
    "slip": 0.0317,
    "quote": "jup",
    "reason": "absturz -81% vom hoch (1.6x)"
+  },
+  {
+   "t": "2026-12-13T05:35:06Z",
+   "side": "sell",
+   "sym": "Kumar",
+   "addr": "13hVZ5g2fT47f83e8xo5VYqcvBbGd1m75scSfCBwQUi",
+   "price": 7.537e-06,
+   "usd": 23.21,
+   "pnl": -6.81,
+   "peak_x": 1.018,
+   "held_h": 0.5,
+   "frac": 1.0,
+   "slip": 0.0199,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
@@ -13902,13 +13906,17 @@
   {
    "t": "2026-12-13T05:30:04Z",
    "v": 372.76
+  },
+  {
+   "t": "2026-12-13T05:35:06Z",
+   "v": 371.76
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-13T05:30:04Z",
+  "t": "2026-12-13T05:35:06Z",
   "wartend": 1157,
   "beobachtet": 52,
   "neu": 0,
@@ -13928,6 +13936,7 @@
   "Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH": 1797019206.0371673,
   "DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG": 1797059705.798553,
   "F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump": 1797069005.3548267,
-  "7mqBGJqLjyBCfkFdkrnRYm3pN3d9aDN7Zu5DBLTS1EiP": 1797137704.4293828
+  "7mqBGJqLjyBCfkFdkrnRYm3pN3d9aDN7Zu5DBLTS1EiP": 1797137704.4293828,
+  "13hVZ5g2fT47f83e8xo5VYqcvBbGd1m75scSfCBwQUi": 1797140106.215936
  }
 }
