@@ -1,5 +1,5 @@
 {
- "cash": 299.78980000000075,
+ "cash": 269.76980000000077,
  "positions": {
   "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5": {
    "sym": "TENDIES",
@@ -9,8 +9,8 @@
    "peak": 0.0002634,
    "entry": 9.18067380615895e-05,
    "pair": "7zgFCRquMiYRm4dNQdTMhPTUc7PZQZT4juRciHRpYG4E",
-   "cur_price": 7.755e-05,
-   "mark": 7.755e-05,
+   "cur_price": 7.827e-05,
+   "mark": 7.827e-05,
    "tp": true,
    "tp_t": 1796595303.0072033,
    "tp_px": 0.0001314,
@@ -122,8 +122,8 @@
    "peak": 7.248e-05,
    "entry": 3.646962493788905e-05,
    "pair": "HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M",
-   "cur_price": 4.857e-05,
-   "mark": 4.857e-05,
+   "cur_price": 4.891e-05,
+   "mark": 4.891e-05,
    "tp": true,
    "tp_t": 1797123903.3677723,
    "tp_px": 5.192e-05,
@@ -137,8 +137,19 @@
    "peak": 3.989e-05,
    "entry": 3.749136198155096e-05,
    "pair": "7tR8G8Uh54kLZZbuY65nSJeVKzYrTcEfc6ra5No748jq",
-   "cur_price": 3.989e-05,
-   "mark": 3.989e-05
+   "cur_price": 3.962e-05,
+   "mark": 3.962e-05
+  },
+  "13hVZ5g2fT47f83e8xo5VYqcvBbGd1m75scSfCBwQUi": {
+   "sym": "Kumar",
+   "qty": 3142081.433774,
+   "cost": 30.02,
+   "opened": "2026-12-13T05:05:05Z",
+   "peak": 9.211e-06,
+   "entry": 9.554176310428256e-06,
+   "pair": "2hEZuFvfjmeK6ek16f6HmwwFNoFYqzubu7LBanJtXw8N",
+   "cur_price": 9.211e-06,
+   "mark": 9.211e-06
   }
  },
  "trades": [
@@ -1353,6 +1364,18 @@
    "slip": 0.0099,
    "quote": "jup",
    "reason": "stop"
+  },
+  {
+   "t": "2026-12-13T05:05:05Z",
+   "side": "buy",
+   "sym": "Kumar",
+   "addr": "13hVZ5g2fT47f83e8xo5VYqcvBbGd1m75scSfCBwQUi",
+   "price": 9.211e-06,
+   "fill": 9.554176e-06,
+   "usd": 30.02,
+   "slip": 0.0317,
+   "quote": "jup",
+   "reason": "absturz -81% vom hoch (1.6x)"
   }
  ],
  "equity": [
@@ -13855,18 +13878,22 @@
   {
    "t": "2026-12-13T05:00:07Z",
    "v": 379.29
+  },
+  {
+   "t": "2026-12-13T05:05:05Z",
+   "v": 378.12
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-13T05:00:07Z",
+  "t": "2026-12-13T05:05:05Z",
   "wartend": 1157,
   "beobachtet": 52,
   "neu": 0,
   "beobachtung_gestartet": 0,
-  "signale": 0,
+  "signale": 1,
   "moonbags": 7
  },
  "verkauft_am": {
