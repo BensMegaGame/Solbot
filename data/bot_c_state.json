@@ -1,5 +1,5 @@
 {
- "cash": 24.000086999339644,
+ "cash": 86.94861199933965,
  "positions": {
   "31k88G5Mq7ptbRDf3AM13HAq6wRQHXHikR8hik7wPygk": {
    "sym": "GP",
@@ -18,18 +18,8 @@
    "opened": "2026-12-11T21:45:16Z",
    "peak": 0.1185,
    "entry": 0.11495295936103754,
-   "cur_price": 0.1142,
-   "mark": 0.1142
-  },
-  "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
-   "sym": "MIHAO",
-   "qty": 22229.867024,
-   "cost": 70.90048351530145,
-   "opened": "2026-12-13T22:15:15Z",
-   "peak": 0.003169,
-   "entry": 0.003189424544859187,
-   "cur_price": 0.00291,
-   "mark": 0.00291
+   "cur_price": 0.114,
+   "mark": 0.114
   }
  },
  "trades": [
@@ -3461,13 +3451,24 @@
    "slip": 0.004,
    "quote": "jup",
    "reason": "dip 24h -11% (SOL -0%) 1h +1.1%"
+  },
+  {
+   "t": "2026-12-14T11:20:18Z",
+   "side": "sell",
+   "sym": "MIHAO",
+   "addr": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+   "price": 0.002835,
+   "usd": 62.95,
+   "pnl": -7.95,
+   "peak_x": 0.994,
+   "held_h": 13.1,
+   "frac": 1.0,
+   "slip": 0.006,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-27T02:21:14Z",
-   "v": 254.69
-  },
   {
    "t": "2026-11-27T02:26:14Z",
    "v": 254.69
@@ -23463,6 +23464,10 @@
   {
    "t": "2026-12-14T11:15:18Z",
    "v": 225.62
+  },
+  {
+   "t": "2026-12-14T11:20:18Z",
+   "v": 223.75
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23470,7 +23475,7 @@
  "strategy": "dip_weites_netz",
  "universe_n": 154,
  "coverage": {
-  "t": "2026-12-14T11:15:18Z",
+  "t": "2026-12-14T11:20:18Z",
   "kurse": 119,
   "von": 155,
   "ohne_pool": 70,
@@ -23481,9 +23486,8 @@
   "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1797000924.5959496,
   "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797019826.572282,
   "Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump": 1796759734.4402697,
-  "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": 1796628026.4432461,
   "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1796731520.6695557,
-  "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796774438.742349,
+  "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797247218.1171503,
   "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1797199212.28883
  }
 }
