@@ -1,5 +1,5 @@
 {
- "cash": 19.01649708944508,
+ "cash": 21.603962344610196,
  "positions": {
   "31k88G5Mq7ptbRDf3AM13HAq6wRQHXHikR8hik7wPygk": {
    "sym": "GP",
@@ -18,18 +18,18 @@
    "opened": "2026-12-11T21:45:16Z",
    "peak": 0.1185,
    "entry": 0.11495295936103754,
-   "cur_price": 0.1095,
-   "mark": 0.1095
+   "cur_price": 0.1089,
+   "mark": 0.1089
   },
-  "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": {
-   "sym": "HODL",
-   "qty": 16941.530216,
-   "cost": 67.93211490989457,
-   "opened": "2026-12-16T05:40:16Z",
-   "peak": 0.004555,
-   "entry": 0.004009798055062216,
-   "cur_price": 0.004335,
-   "mark": 0.004335
+  "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump": {
+   "sym": "CHILLGUY",
+   "qty": 10647.71782,
+   "cost": 68.8618167448349,
+   "opened": "2026-12-16T14:05:22Z",
+   "peak": 0.006451,
+   "entry": 0.006467284155059896,
+   "cur_price": 0.006451,
+   "mark": 0.006451
   }
  },
  "trades": [
@@ -3488,13 +3488,36 @@
    "slip": 0.0083,
    "quote": "jup",
    "reason": "dip 24h -22% (SOL +2%) 1h +0.9%"
+  },
+  {
+   "t": "2026-12-16T14:05:20Z",
+   "side": "sell",
+   "sym": "HODL",
+   "addr": "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump",
+   "price": 0.004253,
+   "usd": 71.45,
+   "pnl": 3.52,
+   "peak_x": 1.136,
+   "held_h": 8.4,
+   "frac": 1.0,
+   "slip": 0.0098,
+   "quote": "jup",
+   "reason": "trail"
+  },
+  {
+   "t": "2026-12-16T14:05:22Z",
+   "side": "buy",
+   "sym": "CHILLGUY",
+   "addr": "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump",
+   "price": 0.006451,
+   "fill": 0.006467284155,
+   "usd": 68.86,
+   "slip": 0.0,
+   "quote": "jup",
+   "reason": "dip 24h -14% (SOL -2%) 1h -1.3%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-29T05:06:20Z",
-   "v": 271.83
-  },
   {
    "t": "2026-11-29T05:11:17Z",
    "v": 271.77
@@ -23490,6 +23513,10 @@
   {
    "t": "2026-12-16T14:00:19Z",
    "v": 231.46
+  },
+  {
+   "t": "2026-12-16T14:05:22Z",
+   "v": 228.94
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23497,19 +23524,18 @@
  "strategy": "dip_weites_netz",
  "universe_n": 148,
  "coverage": {
-  "t": "2026-12-16T14:00:19Z",
+  "t": "2026-12-16T14:05:22Z",
   "kurse": 120,
   "von": 149,
   "ohne_pool": 68,
   "sol": true,
-  "kandidaten": 0
+  "kandidaten": 1
  },
  "verkauft_am": {
   "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1797000924.5959496,
   "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797019826.572282,
-  "Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump": 1796759734.4402697,
-  "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1796731520.6695557,
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797247218.1171503,
-  "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1797199212.28883
+  "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1797199212.28883,
+  "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": 1797429920.195433
  }
 }

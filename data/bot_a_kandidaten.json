@@ -1,9 +1,9 @@
 {
- "t": "2026-12-16T14:00:03Z",
+ "t": "2026-12-16T14:05:05Z",
  "bereit": true,
  "sol_7d": -9.0231,
  "markt_von": 1797427202.390703,
- "anzahl_usecase": 132,
+ "anzahl_usecase": 133,
  "anzahl_ok": 3,
  "top": [
   {
@@ -185,6 +185,25 @@
    "ok": false,
    "gruende": [
     "mcap",
+    "wenig luft"
+   ]
+  },
+  {
+   "id": "canton-network",
+   "sym": "CC",
+   "addr": "9fQdbtgJDvBXAX9QefbsSXBiEzMsv79ve4Lj7cbJeh2M",
+   "mcap": 3064273154,
+   "vol": 12945678,
+   "c24": 4.9,
+   "c7": 11.2,
+   "c30": -8.7,
+   "rel7": 20.2,
+   "chance": 0.095,
+   "rr": 0.63,
+   "punkte": 0,
+   "ok": false,
+   "gruende": [
+    "volumen",
     "wenig luft"
    ]
   },
@@ -453,25 +472,6 @@
    "punkte": 0,
    "ok": false,
    "gruende": [
-    "wenig luft"
-   ]
-  },
-  {
-   "id": "bc-token",
-   "sym": "BC",
-   "addr": "BCNT4t3rv5Hva8RnUtJUJLnxzeFAabcYp8CghC1SmWin",
-   "mcap": 96427340,
-   "vol": 65181,
-   "c24": 0.5,
-   "c7": 0.7,
-   "c30": -19.4,
-   "rel7": 9.7,
-   "chance": 0.241,
-   "rr": 1.61,
-   "punkte": 0,
-   "ok": false,
-   "gruende": [
-    "volumen",
     "wenig luft"
    ]
   }
