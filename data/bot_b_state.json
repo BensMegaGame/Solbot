@@ -1,5 +1,5 @@
 {
- "cash": 234.11467400000078,
+ "cash": 256.7787520000008,
  "positions": {
   "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5": {
    "sym": "TENDIES",
@@ -9,8 +9,8 @@
    "peak": 0.0002634,
    "entry": 9.18067380615895e-05,
    "pair": "7zgFCRquMiYRm4dNQdTMhPTUc7PZQZT4juRciHRpYG4E",
-   "cur_price": 3.81e-05,
-   "mark": 3.81e-05,
+   "cur_price": 3.792e-05,
+   "mark": 3.792e-05,
    "tp": true,
    "tp_t": 1796595303.0072033,
    "tp_px": 0.0001314,
@@ -49,8 +49,8 @@
    "peak": 3.281e-05,
    "entry": 1.7445134029745778e-05,
    "pair": "B9XJNJJ4YnwziZ91UpA89Lusx55VbUiEaKRktYyjbEZg",
-   "cur_price": 2.156e-05,
-   "mark": 2.156e-05,
+   "cur_price": 2.19e-05,
+   "mark": 2.19e-05,
    "tp": true,
    "tp_t": 1796786102.7646244,
    "tp_px": 2.273e-05,
@@ -89,8 +89,8 @@
    "peak": 0.0002239,
    "entry": 6.984697063349707e-05,
    "pair": "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
-   "cur_price": 6.772e-05,
-   "mark": 6.772e-05,
+   "cur_price": 6.848e-05,
+   "mark": 6.848e-05,
    "tp": true,
    "tp_t": 1796886302.4693666,
    "tp_px": 9.274e-05,
@@ -108,8 +108,8 @@
    "peak": 7.492e-05,
    "entry": 3.646962493788905e-05,
    "pair": "HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M",
-   "cur_price": 1.034e-05,
-   "mark": 1.034e-05,
+   "cur_price": 1.032e-05,
+   "mark": 1.032e-05,
    "tp": true,
    "tp_t": 1797123903.3677723,
    "tp_px": 5.192e-05,
@@ -163,8 +163,8 @@
    "peak": 0.0004407,
    "entry": 0.00020496667323859327,
    "pair": "FnMRwJWA9N4j4GjdXhvt2DHuS6XC4aCpfubrWbmSHmVT",
-   "cur_price": 0.0002549,
-   "mark": 0.0002549,
+   "cur_price": 0.0002556,
+   "mark": 0.0002556,
    "tp": true,
    "tp_t": 1797299102.963038,
    "tp_px": 0.0002744,
@@ -181,25 +181,14 @@
    "peak": 0.0001595,
    "entry": 9.053791232559593e-05,
    "pair": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
-   "cur_price": 7.534e-05,
-   "mark": 7.534e-05,
+   "cur_price": 7.749e-05,
+   "mark": 7.749e-05,
    "tp": true,
    "tp_t": 1797345907.6403043,
    "tp_px": 0.0001177,
    "moon_log": [
     6
    ]
-  },
-  "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump": {
-   "sym": "LILBOO",
-   "qty": 339177.085538,
-   "cost": 30.02,
-   "opened": "2026-12-16T04:35:05Z",
-   "peak": 9.622e-05,
-   "entry": 8.850833762069308e-05,
-   "pair": "2JiY4HDxVDZd844bd7nqyDMRZoua1hzKBfuboEHHVGZ6",
-   "cur_price": 7.47e-05,
-   "mark": 7.47e-05
   }
  },
  "trades": [
@@ -1778,6 +1767,21 @@
    "held_h": 8.5,
    "frac": 1.0,
    "slip": 0.0025,
+   "quote": "jup",
+   "reason": "stop"
+  },
+  {
+   "t": "2026-12-16T09:25:06Z",
+   "side": "sell",
+   "sym": "LILBOO",
+   "addr": "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump",
+   "price": 6.692e-05,
+   "usd": 22.66,
+   "pnl": -7.36,
+   "peak_x": 1.087,
+   "held_h": 4.8,
+   "frac": 1.0,
+   "slip": 0.0,
    "quote": "jup",
    "reason": "stop"
   }
@@ -16806,22 +16810,25 @@
   {
    "t": "2026-12-16T09:20:05Z",
    "v": 319.88
+  },
+  {
+   "t": "2026-12-16T09:25:06Z",
+   "v": 317.62
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-16T09:20:05Z",
+  "t": "2026-12-16T09:25:06Z",
   "wartend": 1266,
-  "beobachtet": 51,
+  "beobachtet": 52,
   "neu": 1,
-  "beobachtung_gestartet": 0,
+  "beobachtung_gestartet": 1,
   "signale": 0,
   "moonbags": 10
  },
  "verkauft_am": {
-  "HUWZbuhu3sa5ff8ss27k8EFxuhYTDzUvT3CSZEzxpump": 1796806204.3546906,
   "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump": 1796860805.4948208,
   "GWjiAeknu98qHECNjEej5tZHPxSdp1UBUBuff6Axpump": 1796865004.790307,
   "CTbVU8Ehsp9mehsp1vMZNr5nEC3XYQxiiuFUtQdfpump": 1796908505.6613235,
@@ -16840,6 +16847,7 @@
   "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump": 1797321605.627701,
   "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump": 1797357608.0515249,
   "BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump": 1797360905.3068008,
-  "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH": 1797397205.9444795
+  "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH": 1797397205.9444795,
+  "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump": 1797413106.6155994
  }
 }
