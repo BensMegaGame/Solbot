@@ -1,16 +1,6 @@
 {
- "cash": 10.075330999999963,
+ "cash": 129.62475099999995,
  "positions": {
-  "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL": {
-   "sym": "MET",
-   "qty": 854.571026,
-   "cost": 140.97,
-   "opened": "2026-12-11T09:10:02Z",
-   "peak": 0.1689,
-   "entry": 0.164959957348238,
-   "cur_price": 0.1407,
-   "mark": 0.1407
-  },
   "FQgtfugBdpFN7PZ6NdPrZpVLDBrPGxXesi4gVu3vErhY": {
    "sym": "BMT",
    "qty": 10066.135343089,
@@ -28,8 +18,8 @@
    "opened": "2026-12-16T15:50:08Z",
    "peak": 0.03948,
    "entry": 0.039569501503835446,
-   "cur_price": 0.03946,
-   "mark": 0.03946
+   "cur_price": 0.03932,
+   "mark": 0.03932
   }
  },
  "trades": [
@@ -176,6 +166,21 @@
    "slip": 0.0012,
    "quote": "jup",
    "reason": "rel7 +13pp, chance 58%, punkte 4.37"
+  },
+  {
+   "t": "2026-12-16T16:40:02Z",
+   "side": "sell",
+   "sym": "MET",
+   "addr": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+   "price": 0.1399,
+   "usd": 119.55,
+   "pnl": -21.42,
+   "peak_x": 1.024,
+   "held_h": 127.5,
+   "frac": 1.0,
+   "slip": 0.0,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
@@ -11850,13 +11855,17 @@
   {
    "t": "2026-12-16T16:35:02Z",
    "v": 379.95
+  },
+  {
+   "t": "2026-12-16T16:40:02Z",
+   "v": 378.83
   }
  ],
  "started": "2026-12-06T13:30:02Z",
  "version": "a4",
  "strategy": "usecase_wende",
  "coverage": {
-  "t": "2026-12-16T16:35:02Z",
+  "t": "2026-12-16T16:40:02Z",
   "usecase": 134,
   "kandidaten_ok": 1,
   "gekauft": 0,
@@ -11869,6 +11878,7 @@
   "PEAQjk7SRS6rXHVFFmpRr7zrC4g5ZuEebpwTxvaLr3b": 1796980202.3079548,
   "ARXwZkNAtzPfdcoqQiduJn8EPv9fKiDfGn2KyggyDrFs": 1797181203.7498262,
   "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": 1797289203.193593,
-  "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta": 1797436208.673388
+  "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta": 1797436208.673388,
+  "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL": 1797439202.774776
  }
 }
