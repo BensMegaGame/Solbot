@@ -6,10 +6,10 @@
    "qty": 421.086124974,
    "cost": 72.2493772937793,
    "opened": "2026-12-11T14:55:27Z",
-   "peak": 0.186,
+   "peak": 0.1861,
    "entry": 0.17157862254008097,
-   "cur_price": 0.186,
-   "mark": 0.186
+   "cur_price": 0.1861,
+   "mark": 0.1861
   },
   "3dQTr7ror2QPKQ3GbBCokJUmjErGg8kTJzdnYjNfvi3Z": {
    "sym": "BORG",
@@ -18,8 +18,8 @@
    "opened": "2026-12-11T21:45:16Z",
    "peak": 0.1185,
    "entry": 0.11495295936103754,
-   "cur_price": 0.1113,
-   "mark": 0.1113
+   "cur_price": 0.1106,
+   "mark": 0.1106
   },
   "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump": {
    "sym": "CHILLGUY",
@@ -28,8 +28,8 @@
    "opened": "2026-12-16T14:05:22Z",
    "peak": 0.007219,
    "entry": 0.006467284155059896,
-   "cur_price": 0.006978,
-   "mark": 0.006978
+   "cur_price": 0.00692,
+   "mark": 0.00692
   }
  },
  "trades": [
@@ -3518,10 +3518,6 @@
   }
  ],
  "equity": [
-  {
-   "t": "2026-12-01T09:46:01Z",
-   "v": 265.84
-  },
   {
    "t": "2026-12-01T09:51:02Z",
    "v": 265.93
@@ -23517,6 +23513,10 @@
   {
    "t": "2026-12-18T18:40:20Z",
    "v": 241.64
+  },
+  {
+   "t": "2026-12-18T18:45:20Z",
+   "v": 240.64
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23524,10 +23524,10 @@
  "strategy": "dip_weites_netz",
  "universe_n": 150,
  "coverage": {
-  "t": "2026-12-18T18:40:20Z",
-  "kurse": 118,
+  "t": "2026-12-18T18:45:20Z",
+  "kurse": 117,
   "von": 151,
-  "ohne_pool": 67,
+  "ohne_pool": 68,
   "sol": true,
   "kandidaten": 1
  },
