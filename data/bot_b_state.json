@@ -1,5 +1,5 @@
 {
- "cash": 215.00388000000072,
+ "cash": 237.0632080000007,
  "positions": {
   "GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT": {
    "sym": "Cockroach",
@@ -29,8 +29,8 @@
    "peak": 6.15e-05,
    "entry": 1.9834590307644227e-05,
    "pair": "5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz",
-   "cur_price": 1.13e-05,
-   "mark": 1.13e-05,
+   "cur_price": 1.113e-05,
+   "mark": 1.113e-05,
    "tp": true,
    "tp_t": 1796776203.533585,
    "tp_px": 3.175e-05,
@@ -49,8 +49,8 @@
    "peak": 0.0002239,
    "entry": 6.984697063349707e-05,
    "pair": "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
-   "cur_price": 5.076e-05,
-   "mark": 5.076e-05,
+   "cur_price": 5.141e-05,
+   "mark": 5.141e-05,
    "tp": true,
    "tp_t": 1796886302.4693666,
    "tp_px": 9.274e-05,
@@ -126,8 +126,8 @@
    "peak": 0.0004407,
    "entry": 0.00020496667323859327,
    "pair": "FnMRwJWA9N4j4GjdXhvt2DHuS6XC4aCpfubrWbmSHmVT",
-   "cur_price": 0.000247,
-   "mark": 0.000247,
+   "cur_price": 0.0002459,
+   "mark": 0.0002459,
    "tp": true,
    "tp_t": 1797299102.963038,
    "tp_px": 0.0002744,
@@ -144,8 +144,8 @@
    "peak": 0.0003319,
    "entry": 9.053791232559593e-05,
    "pair": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
-   "cur_price": 0.000177,
-   "mark": 0.000177,
+   "cur_price": 0.0001738,
+   "mark": 0.0001738,
    "tp": true,
    "tp_t": 1797345907.6403043,
    "tp_px": 0.0001177,
@@ -162,8 +162,8 @@
    "peak": 9.137e-05,
    "entry": 4.989730654222404e-05,
    "pair": "4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV",
-   "cur_price": 7.026e-05,
-   "mark": 7.026e-05,
+   "cur_price": 6.86e-05,
+   "mark": 6.86e-05,
    "tp": true,
    "tp_t": 1797464103.1983297,
    "tp_px": 6.944e-05,
@@ -171,17 +171,6 @@
     6,
     24
    ]
-  },
-  "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump": {
-   "sym": "DRKT",
-   "qty": 750726.581961,
-   "cost": 30.02,
-   "opened": "2026-12-17T22:40:12Z",
-   "peak": 4.183e-05,
-   "entry": 3.998792732446435e-05,
-   "pair": "4YSRkyPsDQzvxxaqGy4z2pVcZ2WMSTyhh2bqkoysRFYj",
-   "cur_price": 3.218e-05,
-   "mark": 3.218e-05
   }
  },
  "trades": [
@@ -1896,6 +1885,21 @@
    "slip": 0.0139,
    "quote": "jup",
    "reason": "absturz -80% vom hoch (3.6x)"
+  },
+  {
+   "t": "2026-12-18T01:35:05Z",
+   "side": "sell",
+   "sym": "DRKT",
+   "addr": "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump",
+   "price": 3.072e-05,
+   "usd": 22.06,
+   "pnl": -7.96,
+   "peak_x": 1.046,
+   "held_h": 2.9,
+   "frac": 1.0,
+   "slip": 0.0087,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
@@ -17810,16 +17814,20 @@
   {
    "t": "2026-12-18T01:30:07Z",
    "v": 295.6
+  },
+  {
+   "t": "2026-12-18T01:35:05Z",
+   "v": 292.95
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-18T01:30:07Z",
-  "wartend": 1138,
+  "t": "2026-12-18T01:35:05Z",
+  "wartend": 1137,
   "beobachtet": 55,
-  "neu": 2,
+  "neu": 1,
   "beobachtung_gestartet": 0,
   "signale": 0,
   "moonbags": 9
@@ -17844,6 +17852,7 @@
   "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump": 1797413106.6155994,
   "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5": 1797464111.2915354,
   "CeWJDS4WV4HVHAE3nSZGvnN56NFm4rGSeEodzg7ppump": 1797490510.949097,
-  "4TXCFmW6aKoRmjzmKEeyd1iarqymngoxd1sxaPENFKNL": 1797547212.357888
+  "4TXCFmW6aKoRmjzmKEeyd1iarqymngoxd1sxaPENFKNL": 1797547212.357888,
+  "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump": 1797557705.8640566
  }
 }
