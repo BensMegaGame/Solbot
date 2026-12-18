@@ -1,15 +1,15 @@
 {
- "cash": 88.1724753446102,
+ "cash": 16.09307614266595,
  "positions": {
   "31k88G5Mq7ptbRDf3AM13HAq6wRQHXHikR8hik7wPygk": {
    "sym": "GP",
    "qty": 421.086124974,
    "cost": 72.2493772937793,
    "opened": "2026-12-11T14:55:27Z",
-   "peak": 0.1867,
+   "peak": 0.187,
    "entry": 0.17157862254008097,
-   "cur_price": 0.186,
-   "mark": 0.186
+   "cur_price": 0.187,
+   "mark": 0.187
   },
   "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump": {
    "sym": "CHILLGUY",
@@ -18,8 +18,18 @@
    "opened": "2026-12-16T14:05:22Z",
    "peak": 0.007219,
    "entry": 0.006467284155059896,
-   "cur_price": 0.006922,
-   "mark": 0.006922
+   "cur_price": 0.006915,
+   "mark": 0.006915
+  },
+  "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": {
+   "sym": "HODL",
+   "qty": 20805.592125,
+   "cost": 72.07939920194426,
+   "opened": "2026-12-18T22:00:17Z",
+   "peak": 0.003387,
+   "entry": 0.0034644243128910354,
+   "cur_price": 0.003387,
+   "mark": 0.003387
   }
  },
  "trades": [
@@ -3520,13 +3530,21 @@
    "slip": 0.0076,
    "quote": "jup",
    "reason": "time"
+  },
+  {
+   "t": "2026-12-18T22:00:17Z",
+   "side": "buy",
+   "sym": "HODL",
+   "addr": "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump",
+   "price": 0.003387,
+   "fill": 0.003464424313,
+   "usd": 72.08,
+   "slip": 0.0098,
+   "quote": "jup",
+   "reason": "dip 24h -21% (SOL +1%) 1h +2.1%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-12-01T13:01:07Z",
-   "v": 264.09
-  },
   {
    "t": "2026-12-01T13:06:07Z",
    "v": 264.96
@@ -23522,6 +23540,10 @@
   {
    "t": "2026-12-18T21:55:13Z",
    "v": 240.2
+  },
+  {
+   "t": "2026-12-18T22:00:17Z",
+   "v": 238.93
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23529,12 +23551,12 @@
  "strategy": "dip_weites_netz",
  "universe_n": 150,
  "coverage": {
-  "t": "2026-12-18T21:55:13Z",
+  "t": "2026-12-18T22:00:17Z",
   "kurse": 118,
   "von": 151,
   "ohne_pool": 68,
   "sol": true,
-  "kandidaten": 0
+  "kandidaten": 1
  },
  "verkauft_am": {
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797247218.1171503,
