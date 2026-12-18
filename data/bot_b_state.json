@@ -29,8 +29,8 @@
    "peak": 6.15e-05,
    "entry": 1.9834590307644227e-05,
    "pair": "5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz",
-   "cur_price": 1.112e-05,
-   "mark": 1.112e-05,
+   "cur_price": 1.231e-05,
+   "mark": 1.231e-05,
    "tp": true,
    "tp_t": 1796776203.533585,
    "tp_px": 3.175e-05,
@@ -49,8 +49,8 @@
    "peak": 0.0002239,
    "entry": 6.984697063349707e-05,
    "pair": "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
-   "cur_price": 5.141e-05,
-   "mark": 5.141e-05,
+   "cur_price": 5.007e-05,
+   "mark": 5.007e-05,
    "tp": true,
    "tp_t": 1796886302.4693666,
    "tp_px": 9.274e-05,
@@ -69,8 +69,8 @@
    "peak": 7.492e-05,
    "entry": 3.646962493788905e-05,
    "pair": "HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M",
-   "cur_price": 5.564e-06,
-   "mark": 5.564e-06,
+   "cur_price": 5.364e-06,
+   "mark": 5.364e-06,
    "tp": true,
    "tp_t": 1797123903.3677723,
    "tp_px": 5.192e-05,
@@ -126,14 +126,15 @@
    "peak": 0.0004407,
    "entry": 0.00020496667323859327,
    "pair": "FnMRwJWA9N4j4GjdXhvt2DHuS6XC4aCpfubrWbmSHmVT",
-   "cur_price": 0.0002407,
-   "mark": 0.0002407,
+   "cur_price": 0.0002282,
+   "mark": 0.0002282,
    "tp": true,
    "tp_t": 1797299102.963038,
    "tp_px": 0.0002744,
    "moon_log": [
     6,
-    24
+    24,
+    72
    ]
   },
   "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU": {
@@ -144,8 +145,8 @@
    "peak": 0.0003319,
    "entry": 9.053791232559593e-05,
    "pair": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
-   "cur_price": 0.0001774,
-   "mark": 0.0001774,
+   "cur_price": 0.0001659,
+   "mark": 0.0001659,
    "tp": true,
    "tp_t": 1797345907.6403043,
    "tp_px": 0.0001177,
@@ -162,8 +163,8 @@
    "peak": 9.137e-05,
    "entry": 4.989730654222404e-05,
    "pair": "4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV",
-   "cur_price": 7.02e-05,
-   "mark": 7.02e-05,
+   "cur_price": 6.451e-05,
+   "mark": 6.451e-05,
    "tp": true,
    "tp_t": 1797464103.1983297,
    "tp_px": 6.944e-05,
@@ -17822,16 +17823,20 @@
   {
    "t": "2026-12-18T01:40:06Z",
    "v": 293.18
+  },
+  {
+   "t": "2026-12-18T01:45:06Z",
+   "v": 291.18
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-18T01:40:06Z",
-  "wartend": 1135,
+  "t": "2026-12-18T01:45:06Z",
+  "wartend": 1137,
   "beobachtet": 55,
-  "neu": 0,
+  "neu": 2,
   "beobachtung_gestartet": 0,
   "signale": 0,
   "moonbags": 9
