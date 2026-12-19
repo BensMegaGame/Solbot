@@ -1,5 +1,5 @@
 {
- "cash": 189.91717200000068,
+ "cash": 194.59724200000068,
  "positions": {
   "GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT": {
    "sym": "Cockroach",
@@ -14,26 +14,6 @@
    "tp": true,
    "tp_t": 1796786102.7646244,
    "tp_px": 2.273e-05,
-   "moon_log": [
-    6,
-    24,
-    72,
-    168
-   ]
-  },
-  "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": {
-   "sym": "TEST",
-   "qty": 378379.38084900007,
-   "cost": 7.504999999999999,
-   "opened": "2026-12-08T23:45:04Z",
-   "peak": 6.15e-05,
-   "entry": 1.9834590307644227e-05,
-   "pair": "5GgUA8FEEL8gpwCWjTDNaBs3CabmsBoqdKgZMQL95vfz",
-   "cur_price": 1.212e-05,
-   "mark": 1.212e-05,
-   "tp": true,
-   "tp_t": 1796776203.533585,
-   "tp_px": 3.175e-05,
    "moon_log": [
     6,
     24,
@@ -126,8 +106,8 @@
    "peak": 0.0004407,
    "entry": 0.00020496667323859327,
    "pair": "FnMRwJWA9N4j4GjdXhvt2DHuS6XC4aCpfubrWbmSHmVT",
-   "cur_price": 0.0001927,
-   "mark": 0.0001927,
+   "cur_price": 0.0001928,
+   "mark": 0.0001928,
    "tp": true,
    "tp_t": 1797299102.963038,
    "tp_px": 0.0002744,
@@ -145,8 +125,8 @@
    "peak": 0.0003319,
    "entry": 9.053791232559593e-05,
    "pair": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
-   "cur_price": 0.0002098,
-   "mark": 0.0002098,
+   "cur_price": 0.0002048,
+   "mark": 0.0002048,
    "tp": true,
    "tp_t": 1797345907.6403043,
    "tp_px": 0.0001177,
@@ -1979,6 +1959,21 @@
    "slip": 0.0076,
    "quote": "jup",
    "reason": "stop"
+  },
+  {
+   "t": "2026-12-19T00:35:05Z",
+   "side": "sell",
+   "sym": "TEST",
+   "addr": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump",
+   "price": 1.212e-05,
+   "usd": 4.68,
+   "pnl": -2.82,
+   "peak_x": 3.101,
+   "held_h": 240.8,
+   "frac": 1.0,
+   "slip": 0.0,
+   "quote": "jup",
+   "reason": "moonbag 10 tage"
   }
  ],
  "equity": [
@@ -18889,23 +18884,25 @@
   {
    "t": "2026-12-19T00:30:05Z",
    "v": 273.61
+  },
+  {
+   "t": "2026-12-19T00:35:05Z",
+   "v": 273.29
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-19T00:30:05Z",
-  "wartend": 1147,
+  "t": "2026-12-19T00:35:05Z",
+  "wartend": 1148,
   "beobachtet": 56,
   "neu": 1,
   "beobachtung_gestartet": 0,
   "signale": 0,
-  "moonbags": 9
+  "moonbags": 8
  },
  "verkauft_am": {
-  "EqFSGHMqYmgzMzNMJbWsjH3qzXMW2KzhT4HuviAZpump": 1797015606.6454585,
-  "Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH": 1797019206.0371673,
   "DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG": 1797059705.798553,
   "F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump": 1797069005.3548267,
   "7mqBGJqLjyBCfkFdkrnRYm3pN3d9aDN7Zu5DBLTS1EiP": 1797137704.4293828,
@@ -18925,6 +18922,7 @@
   "4TXCFmW6aKoRmjzmKEeyd1iarqymngoxd1sxaPENFKNL": 1797547212.357888,
   "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump": 1797557705.8640566,
   "9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump": 1797602106.1735995,
-  "7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx": 1797605711.4808974
+  "7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx": 1797605711.4808974,
+  "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": 1797640505.349281
  }
 }
