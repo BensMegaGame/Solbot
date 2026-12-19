@@ -1,5 +1,5 @@
 {
- "cash": 39.61251777929067,
+ "cash": 221.86230877929066,
  "positions": {
   "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": {
    "sym": "CLAUDIA",
@@ -8,18 +8,8 @@
    "opened": "2026-12-18T19:35:21Z",
    "peak": 0.01259,
    "entry": 0.011727229236923202,
-   "mark": 0.01191,
-   "cur_price": 0.01191
-  },
-  "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": {
-   "sym": "jellyjelly",
-   "qty": 2910.917014,
-   "cost": 206.6439915851933,
-   "opened": "2026-12-19T16:05:28Z",
-   "peak": 0.07112,
-   "entry": 0.07098931044455851,
-   "mark": 0.06444,
-   "cur_price": 0.06444
+   "mark": 0.01174,
+   "cur_price": 0.01174
   }
  },
  "trades": [
@@ -2470,13 +2460,24 @@
    "slip": 0.0044,
    "quote": "jup",
    "reason": "dip 24h -24% (SOL +7%) 1h +2.5%"
+  },
+  {
+   "t": "2026-12-19T18:40:21Z",
+   "side": "sell",
+   "sym": "jellyjelly",
+   "addr": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
+   "price": 0.06284,
+   "usd": 182.25,
+   "pnl": -24.39,
+   "peak_x": 1.002,
+   "held_h": 2.6,
+   "frac": 1.0,
+   "slip": 0.0005,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
-  {
-   "t": "2026-12-02T09:11:43Z",
-   "v": 443.12
-  },
   {
    "t": "2026-12-02T09:17:03Z",
    "v": 443.01
@@ -22472,22 +22473,23 @@
   {
    "t": "2026-12-19T18:35:21Z",
    "v": 431.85
+  },
+  {
+   "t": "2026-12-19T18:40:21Z",
+   "v": 423.6
   }
  ],
  "started": "2026-09-16T16:55:59Z",
  "strategy": "largecap_dip",
  "universe_n": 41,
  "coverage": {
-  "t": "2026-12-19T18:35:21Z",
+  "t": "2026-12-19T18:40:21Z",
   "kurse": 41,
   "von": 41,
   "sol": true
  },
  "verkauft_am": {
-  "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn": 1796634619.2582285,
-  "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": 1796805034.935431,
-  "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump": 1796944831.1830559,
-  "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796958620.4286354,
+  "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": 1797705621.541579,
   "63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9": 1797222321.5037284
  }
 }
