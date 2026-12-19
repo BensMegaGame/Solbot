@@ -1,5 +1,5 @@
 {
- "cash": 91.49345614266595,
+ "cash": 154.84785814266596,
  "positions": {
   "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump": {
    "sym": "CHILLGUY",
@@ -10,16 +10,6 @@
    "entry": 0.006467284155059896,
    "cur_price": 0.006907,
    "mark": 0.006907
-  },
-  "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": {
-   "sym": "HODL",
-   "qty": 20805.592125,
-   "cost": 72.07939920194426,
-   "opened": "2026-12-18T22:00:17Z",
-   "peak": 0.003597,
-   "entry": 0.0034644243128910354,
-   "cur_price": 0.003126,
-   "mark": 0.003126
   }
  },
  "trades": [
@@ -3547,13 +3537,24 @@
    "slip": 0.0006,
    "quote": "jup",
    "reason": "trail"
+  },
+  {
+   "t": "2026-12-19T20:40:18Z",
+   "side": "sell",
+   "sym": "HODL",
+   "addr": "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump",
+   "price": 0.003082,
+   "usd": 63.35,
+   "pnl": -8.72,
+   "peak_x": 1.038,
+   "held_h": 22.7,
+   "frac": 1.0,
+   "slip": 0.0013,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
-  {
-   "t": "2026-12-02T11:41:07Z",
-   "v": 249.62
-  },
   {
    "t": "2026-12-02T11:46:07Z",
    "v": 249.73
@@ -23549,6 +23550,10 @@
   {
    "t": "2026-12-19T20:35:17Z",
    "v": 230.08
+  },
+  {
+   "t": "2026-12-19T20:40:18Z",
+   "v": 228.39
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23556,8 +23561,8 @@
  "strategy": "dip_weites_netz",
  "universe_n": 150,
  "coverage": {
-  "t": "2026-12-19T20:35:17Z",
-  "kurse": 123,
+  "t": "2026-12-19T20:40:18Z",
+  "kurse": 122,
   "von": 150,
   "ohne_pool": 66,
   "sol": true,
@@ -23566,7 +23571,7 @@
  "verkauft_am": {
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797247218.1171503,
   "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1797199212.28883,
-  "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": 1797429920.195433,
+  "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": 1797712818.570962,
   "3dQTr7ror2QPKQ3GbBCokJUmjErGg8kTJzdnYjNfvi3Z": 1797630614.4220018,
   "31k88G5Mq7ptbRDf3AM13HAq6wRQHXHikR8hik7wPygk": 1797657313.4551435
  }
