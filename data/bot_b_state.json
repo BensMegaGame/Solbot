@@ -86,8 +86,8 @@
    "peak": 0.0004407,
    "entry": 0.00020496667323859327,
    "pair": "FnMRwJWA9N4j4GjdXhvt2DHuS6XC4aCpfubrWbmSHmVT",
-   "cur_price": 0.0001836,
-   "mark": 0.0001836,
+   "cur_price": 0.0001882,
+   "mark": 0.0001882,
    "tp": true,
    "tp_t": 1797299102.963038,
    "tp_px": 0.0002744,
@@ -105,8 +105,8 @@
    "peak": 0.0003319,
    "entry": 9.053791232559593e-05,
    "pair": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
-   "cur_price": 0.0002079,
-   "mark": 0.0002079,
+   "cur_price": 0.0002127,
+   "mark": 0.0002127,
    "tp": true,
    "tp_t": 1797345907.6403043,
    "tp_px": 0.0001177,
@@ -150,11 +150,11 @@
    "qty": 2128583.121638,
    "cost": 30.02,
    "opened": "2026-12-19T04:20:05Z",
-   "peak": 1.351e-05,
+   "peak": 1.535e-05,
    "entry": 1.4103278229932985e-05,
    "pair": "7P6GHf6QqtkiJPyGmJdv5wMtA8ecHepdg9ug9MhmxfBY",
-   "cur_price": 1.316e-05,
-   "mark": 1.316e-05
+   "cur_price": 1.535e-05,
+   "mark": 1.535e-05
   }
  },
  "trades": [
@@ -19094,16 +19094,20 @@
   {
    "t": "2026-12-19T04:30:06Z",
    "v": 271.5
+  },
+  {
+   "t": "2026-12-19T04:35:05Z",
+   "v": 276.73
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-19T04:30:06Z",
-  "wartend": 1149,
+  "t": "2026-12-19T04:35:05Z",
+  "wartend": 1148,
   "beobachtet": 57,
-  "neu": 0,
+  "neu": 1,
   "beobachtung_gestartet": 0,
   "signale": 0,
   "moonbags": 7
