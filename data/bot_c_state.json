@@ -1,17 +1,6 @@
 {
- "cash": 158.43689594656493,
- "positions": {
-  "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
-   "sym": "MIHAO",
-   "qty": 16602.786555,
-   "cost": 69.06700219809925,
-   "opened": "2026-12-20T21:20:15Z",
-   "peak": 0.004193,
-   "entry": 0.004159964471584406,
-   "cur_price": 0.004059,
-   "mark": 0.004059
-  }
- },
+ "cash": 220.35619594656492,
+ "positions": {},
  "trades": [
   {
    "t": "2026-09-25T10:30:42Z",
@@ -3606,13 +3595,24 @@
    "slip": 0.0039,
    "quote": "jup",
    "reason": "trail"
+  },
+  {
+   "t": "2026-12-21T11:45:13Z",
+   "side": "sell",
+   "sym": "MIHAO",
+   "addr": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+   "price": 0.003669,
+   "usd": 61.92,
+   "pnl": -7.15,
+   "peak_x": 1.008,
+   "held_h": 14.4,
+   "frac": 1.0,
+   "slip": 0.0,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
-  {
-   "t": "2026-12-04T02:46:11Z",
-   "v": 248.29
-  },
   {
    "t": "2026-12-04T02:51:10Z",
    "v": 248.29
@@ -23608,6 +23608,10 @@
   {
    "t": "2026-12-21T11:40:13Z",
    "v": 225.83
+  },
+  {
+   "t": "2026-12-21T11:45:13Z",
+   "v": 220.36
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23615,7 +23619,7 @@
  "strategy": "dip_weites_netz",
  "universe_n": 152,
  "coverage": {
-  "t": "2026-12-21T11:40:13Z",
+  "t": "2026-12-21T11:45:13Z",
   "kurse": 126,
   "von": 152,
   "ohne_pool": 63,
@@ -23623,7 +23627,7 @@
   "kandidaten": 0
  },
  "verkauft_am": {
-  "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797247218.1171503,
+  "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797853513.8187869,
   "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": 1797712818.570962,
   "3dQTr7ror2QPKQ3GbBCokJUmjErGg8kTJzdnYjNfvi3Z": 1797630614.4220018,
   "31k88G5Mq7ptbRDf3AM13HAq6wRQHXHikR8hik7wPygk": 1797657313.4551435,
