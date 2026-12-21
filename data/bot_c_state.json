@@ -1,6 +1,17 @@
 {
- "cash": 220.35619594656492,
- "positions": {},
+ "cash": 154.22933716259547,
+ "positions": {
+  "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": {
+   "sym": "AGENC",
+   "qty": 23352.996589,
+   "cost": 66.12685878396947,
+   "opened": "2026-12-21T15:40:21Z",
+   "peak": 0.002834,
+   "entry": 0.002831621994717257,
+   "cur_price": 0.002834,
+   "mark": 0.002834
+  }
+ },
  "trades": [
   {
    "t": "2026-09-25T10:30:42Z",
@@ -3610,13 +3621,21 @@
    "slip": 0.0,
    "quote": "jup",
    "reason": "stop"
+  },
+  {
+   "t": "2026-12-21T15:40:21Z",
+   "side": "buy",
+   "sym": "AGENC",
+   "addr": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+   "price": 0.002834,
+   "fill": 0.002831621995,
+   "usd": 66.13,
+   "slip": 0.0097,
+   "quote": "jup",
+   "reason": "dip 24h -20% (SOL -4%) 1h -0.5%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-12-04T06:41:11Z",
-   "v": 248.29
-  },
   {
    "t": "2026-12-04T06:46:12Z",
    "v": 248.29
@@ -23612,6 +23631,10 @@
   {
    "t": "2026-12-21T15:35:27Z",
    "v": 220.36
+  },
+  {
+   "t": "2026-12-21T15:40:21Z",
+   "v": 220.41
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23619,12 +23642,12 @@
  "strategy": "dip_weites_netz",
  "universe_n": 151,
  "coverage": {
-  "t": "2026-12-21T15:35:27Z",
+  "t": "2026-12-21T15:40:21Z",
   "kurse": 128,
   "von": 151,
   "ohne_pool": 63,
   "sol": true,
-  "kandidaten": 0
+  "kandidaten": 1
  },
  "verkauft_am": {
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797853513.8187869,
