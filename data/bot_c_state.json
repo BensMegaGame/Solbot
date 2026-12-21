@@ -1,16 +1,6 @@
 {
- "cash": 87.08803294656492,
+ "cash": 158.43689594656493,
  "positions": {
-  "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump": {
-   "sym": "CHILLGUY",
-   "qty": 10647.71782,
-   "cost": 68.8618167448349,
-   "opened": "2026-12-16T14:05:22Z",
-   "peak": 0.007219,
-   "entry": 0.006467284155059896,
-   "cur_price": 0.006788,
-   "mark": 0.006788
-  },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "sym": "MIHAO",
    "qty": 16602.786555,
@@ -18,8 +8,8 @@
    "opened": "2026-12-20T21:20:15Z",
    "peak": 0.004193,
    "entry": 0.004159964471584406,
-   "cur_price": 0.004064,
-   "mark": 0.004064
+   "cur_price": 0.0041,
+   "mark": 0.0041
   }
  },
  "trades": [
@@ -3601,13 +3591,24 @@
    "slip": 0.0,
    "quote": "jup",
    "reason": "dip 24h -11% (SOL -0%) 1h -0.9%"
+  },
+  {
+   "t": "2026-12-21T00:25:12Z",
+   "side": "sell",
+   "sym": "CHILLGUY",
+   "addr": "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump",
+   "price": 0.006664,
+   "usd": 71.35,
+   "pnl": 2.49,
+   "peak_x": 1.116,
+   "held_h": 106.3,
+   "frac": 1.0,
+   "slip": 0.0039,
+   "quote": "jup",
+   "reason": "trail"
   }
  ],
  "equity": [
-  {
-   "t": "2026-12-03T15:26:03Z",
-   "v": 251.93
-  },
   {
    "t": "2026-12-03T15:31:07Z",
    "v": 251.9
@@ -23603,6 +23604,10 @@
   {
    "t": "2026-12-21T00:20:12Z",
    "v": 226.84
+  },
+  {
+   "t": "2026-12-21T00:25:12Z",
+   "v": 226.51
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23610,7 +23615,7 @@
  "strategy": "dip_weites_netz",
  "universe_n": 152,
  "coverage": {
-  "t": "2026-12-21T00:20:12Z",
+  "t": "2026-12-21T00:25:12Z",
   "kurse": 123,
   "von": 152,
   "ohne_pool": 62,
@@ -23619,10 +23624,10 @@
  },
  "verkauft_am": {
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797247218.1171503,
-  "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1797199212.28883,
   "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": 1797712818.570962,
   "3dQTr7ror2QPKQ3GbBCokJUmjErGg8kTJzdnYjNfvi3Z": 1797630614.4220018,
   "31k88G5Mq7ptbRDf3AM13HAq6wRQHXHikR8hik7wPygk": 1797657313.4551435,
-  "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797780321.7432613
+  "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797780321.7432613,
+  "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump": 1797812712.7827096
  }
 }
