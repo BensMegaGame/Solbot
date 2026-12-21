@@ -88,8 +88,8 @@
    "peak": 0.0003319,
    "entry": 9.053791232559593e-05,
    "pair": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
-   "cur_price": 0.0003104,
-   "mark": 0.0003104,
+   "cur_price": 0.0002997,
+   "mark": 0.0002997,
    "tp": true,
    "tp_t": 1797345907.6403043,
    "tp_px": 0.0001177,
@@ -107,8 +107,8 @@
    "peak": 9.137e-05,
    "entry": 4.989730654222404e-05,
    "pair": "4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV",
-   "cur_price": 1.838e-05,
-   "mark": 1.838e-05,
+   "cur_price": 1.801e-05,
+   "mark": 1.801e-05,
    "tp": true,
    "tp_t": 1797464103.1983297,
    "tp_px": 6.944e-05,
@@ -20756,16 +20756,20 @@
   {
    "t": "2026-12-21T16:40:04Z",
    "v": 224.36
+  },
+  {
+   "t": "2026-12-21T16:45:06Z",
+   "v": 223.41
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-21T16:40:04Z",
-  "wartend": 1116,
+  "t": "2026-12-21T16:45:06Z",
+  "wartend": 1119,
   "beobachtet": 51,
-  "neu": 0,
+  "neu": 3,
   "beobachtung_gestartet": 0,
   "signale": 0,
   "moonbags": 7
