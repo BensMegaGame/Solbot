@@ -1,5 +1,5 @@
 {
- "cash": 195.5175480000006,
+ "cash": 165.4975480000006,
  "positions": {
   "HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB": {
    "sym": "MERKLE",
@@ -68,8 +68,8 @@
    "peak": 0.0004407,
    "entry": 0.00020496667323859327,
    "pair": "FnMRwJWA9N4j4GjdXhvt2DHuS6XC4aCpfubrWbmSHmVT",
-   "cur_price": 6.433e-05,
-   "mark": 6.433e-05,
+   "cur_price": 6.383e-05,
+   "mark": 6.383e-05,
    "tp": true,
    "tp_t": 1797299102.963038,
    "tp_px": 0.0002744,
@@ -87,8 +87,8 @@
    "peak": 0.0003319,
    "entry": 9.053791232559593e-05,
    "pair": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
-   "cur_price": 0.0001501,
-   "mark": 0.0001501,
+   "cur_price": 0.0001534,
+   "mark": 0.0001534,
    "tp": true,
    "tp_t": 1797345907.6403043,
    "tp_px": 0.0001177,
@@ -134,6 +134,17 @@
     6,
     24
    ]
+  },
+  "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump": {
+   "sym": "PEPEMAS",
+   "qty": 490476.900678,
+   "cost": 30.02,
+   "opened": "2026-12-21T03:05:16Z",
+   "peak": 7.399e-05,
+   "entry": 6.120573661777448e-05,
+   "pair": "ADCCBcyxPCS8CqJcY4m91fVmiXHJvk3FQiTZ37VSvae4",
+   "cur_price": 7.399e-05,
+   "mark": 7.399e-05
   }
  },
  "trades": [
@@ -2178,6 +2189,18 @@
    "slip": 0.0075,
    "quote": "jup",
    "reason": "stop"
+  },
+  {
+   "t": "2026-12-21T03:05:16Z",
+   "side": "buy",
+   "sym": "PEPEMAS",
+   "addr": "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump",
+   "price": 7.399e-05,
+   "fill": 6.1205737e-05,
+   "usd": 30.02,
+   "slip": 0.0149,
+   "quote": "jup",
+   "reason": "absturz -88% vom hoch (16.3x)"
   }
  ],
  "equity": [
@@ -20072,18 +20095,22 @@
   {
    "t": "2026-12-21T03:00:08Z",
    "v": 221.03
+  },
+  {
+   "t": "2026-12-21T03:05:16Z",
+   "v": 227.56
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-21T03:00:08Z",
+  "t": "2026-12-21T03:05:16Z",
   "wartend": 1088,
   "beobachtet": 48,
   "neu": 0,
   "beobachtung_gestartet": 0,
-  "signale": 0,
+  "signale": 1,
   "moonbags": 7
  },
  "verkauft_am": {
