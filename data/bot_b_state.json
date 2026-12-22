@@ -69,8 +69,8 @@
    "peak": 0.0004407,
    "entry": 0.00020496667323859327,
    "pair": "FnMRwJWA9N4j4GjdXhvt2DHuS6XC4aCpfubrWbmSHmVT",
-   "cur_price": 3.138e-05,
-   "mark": 3.138e-05,
+   "cur_price": 3.067e-05,
+   "mark": 3.067e-05,
    "tp": true,
    "tp_t": 1797299102.963038,
    "tp_px": 0.0002744,
@@ -89,8 +89,8 @@
    "peak": 0.0004479,
    "entry": 9.053791232559593e-05,
    "pair": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
-   "cur_price": 0.0001642,
-   "mark": 0.0001642,
+   "cur_price": 0.0001613,
+   "mark": 0.0001613,
    "tp": true,
    "tp_t": 1797345907.6403043,
    "tp_px": 0.0001177,
@@ -147,8 +147,8 @@
    "peak": 0.0001211,
    "entry": 5.548852027900283e-05,
    "pair": "4jfZBMbnbRq9ybHwC3CT2Zor6Usg683V6TUz95UNTt5Z",
-   "cur_price": 6.321e-05,
-   "mark": 6.321e-05,
+   "cur_price": 5.923e-05,
+   "mark": 5.923e-05,
    "tp": true,
    "tp_t": 1797901803.4852502,
    "tp_px": 7.709e-05,
@@ -164,8 +164,8 @@
    "peak": 5.851e-05,
    "entry": 4.056252367141215e-05,
    "pair": "APi3UcvbgTGpnTABDDZnXbUi6tLiHNpf62D5zDL8Sr4n",
-   "cur_price": 2.386e-05,
-   "mark": 2.386e-05,
+   "cur_price": 2.388e-05,
+   "mark": 2.388e-05,
    "tp": true,
    "tp_t": 1797910802.9435368,
    "tp_px": 5.381e-05,
@@ -200,11 +200,11 @@
    "qty": 856261.628005,
    "cost": 30.02,
    "opened": "2026-12-22T20:05:05Z",
-   "peak": 3.539e-05,
+   "peak": 3.603e-05,
    "entry": 3.5059377902923734e-05,
    "pair": "8u9kLava4XHrZKxVpDgtf3ASKpmzatdf6wgHc4t8Bnt9",
-   "cur_price": 3.539e-05,
-   "mark": 3.539e-05
+   "cur_price": 3.603e-05,
+   "mark": 3.603e-05
   },
   "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": {
    "sym": "SLOP",
@@ -214,8 +214,8 @@
    "peak": 4.034e-05,
    "entry": 4.141521721537955e-05,
    "pair": "CMTGTyBMsny6sxCXsSFmXsL2v4E591xPZRND9uvmXcAu",
-   "cur_price": 4.034e-05,
-   "mark": 4.034e-05
+   "cur_price": 3.965e-05,
+   "mark": 3.965e-05
   }
  },
  "trades": [
@@ -22317,18 +22317,22 @@
   {
    "t": "2026-12-22T20:15:05Z",
    "v": 204.51
+  },
+  {
+   "t": "2026-12-22T20:20:05Z",
+   "v": 203.75
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-22T20:15:05Z",
-  "wartend": 1134,
+  "t": "2026-12-22T20:20:05Z",
+  "wartend": 1135,
   "beobachtet": 49,
-  "neu": 4,
+  "neu": 1,
   "beobachtung_gestartet": 0,
-  "signale": 1,
+  "signale": 0,
   "moonbags": 9
  },
  "verkauft_am": {
