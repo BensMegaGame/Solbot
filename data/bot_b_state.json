@@ -1,5 +1,5 @@
 {
- "cash": 93.05469900000061,
+ "cash": 63.034699000000614,
  "positions": {
   "HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB": {
    "sym": "MERKLE",
@@ -69,8 +69,8 @@
    "peak": 0.0004407,
    "entry": 0.00020496667323859327,
    "pair": "FnMRwJWA9N4j4GjdXhvt2DHuS6XC4aCpfubrWbmSHmVT",
-   "cur_price": 3.553e-05,
-   "mark": 3.553e-05,
+   "cur_price": 3.761e-05,
+   "mark": 3.761e-05,
    "tp": true,
    "tp_t": 1797299102.963038,
    "tp_px": 0.0002744,
@@ -89,8 +89,8 @@
    "peak": 0.0004479,
    "entry": 9.053791232559593e-05,
    "pair": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
-   "cur_price": 0.0001636,
-   "mark": 0.0001636,
+   "cur_price": 0.0001654,
+   "mark": 0.0001654,
    "tp": true,
    "tp_t": 1797345907.6403043,
    "tp_px": 0.0001177,
@@ -147,8 +147,8 @@
    "peak": 0.0001211,
    "entry": 5.548852027900283e-05,
    "pair": "4jfZBMbnbRq9ybHwC3CT2Zor6Usg683V6TUz95UNTt5Z",
-   "cur_price": 4.402e-05,
-   "mark": 4.402e-05,
+   "cur_price": 6.418e-05,
+   "mark": 6.418e-05,
    "tp": true,
    "tp_t": 1797901803.4852502,
    "tp_px": 7.709e-05,
@@ -164,8 +164,8 @@
    "peak": 5.851e-05,
    "entry": 4.056252367141215e-05,
    "pair": "APi3UcvbgTGpnTABDDZnXbUi6tLiHNpf62D5zDL8Sr4n",
-   "cur_price": 2.472e-05,
-   "mark": 2.472e-05,
+   "cur_price": 2.596e-05,
+   "mark": 2.596e-05,
    "tp": true,
    "tp_t": 1797910802.9435368,
    "tp_px": 5.381e-05,
@@ -192,8 +192,19 @@
    "peak": 3.626e-05,
    "entry": 3.5059377902923734e-05,
    "pair": "8u9kLava4XHrZKxVpDgtf3ASKpmzatdf6wgHc4t8Bnt9",
-   "cur_price": 2.809e-05,
-   "mark": 2.809e-05
+   "cur_price": 2.873e-05,
+   "mark": 2.873e-05
+  },
+  "AJjZtSLsqVTPdVVBWnjLvEjiPxSYgNEUf3bxisWKtT5U": {
+   "sym": "CLARUS",
+   "qty": 2312948.444097,
+   "cost": 30.02,
+   "opened": "2026-12-22T22:25:05Z",
+   "peak": 1.257e-05,
+   "entry": 1.2979104690645246e-05,
+   "pair": "VGARKAAsGo7tgTuQCj8UuHWYvTcUoDH7kkJRdLyejyM",
+   "cur_price": 1.257e-05,
+   "mark": 1.257e-05
   }
  },
  "trades": [
@@ -2451,6 +2462,18 @@
    "slip": 0.0472,
    "quote": "jup",
    "reason": "stop"
+  },
+  {
+   "t": "2026-12-22T22:25:05Z",
+   "side": "buy",
+   "sym": "CLARUS",
+   "addr": "AJjZtSLsqVTPdVVBWnjLvEjiPxSYgNEUf3bxisWKtT5U",
+   "price": 1.257e-05,
+   "fill": 1.2979105e-05,
+   "usd": 30.02,
+   "slip": 0.052,
+   "quote": "jup",
+   "reason": "absturz -82% vom hoch (2.4x)"
   }
  ],
  "equity": [
@@ -22425,18 +22448,22 @@
   {
    "t": "2026-12-22T22:20:05Z",
    "v": 179.95
+  },
+  {
+   "t": "2026-12-22T22:25:05Z",
+   "v": 182.73
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-22T22:20:05Z",
-  "wartend": 1134,
+  "t": "2026-12-22T22:25:05Z",
+  "wartend": 1133,
   "beobachtet": 49,
-  "neu": 1,
+  "neu": 0,
   "beobachtung_gestartet": 0,
-  "signale": 0,
+  "signale": 1,
   "moonbags": 9
  },
  "verkauft_am": {
