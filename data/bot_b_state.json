@@ -1,5 +1,5 @@
 {
- "cash": 114.3334760000006,
+ "cash": 140.5641570000006,
  "positions": {
   "HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB": {
    "sym": "MERKLE",
@@ -89,8 +89,8 @@
    "peak": 0.0004479,
    "entry": 9.053791232559593e-05,
    "pair": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
-   "cur_price": 0.000171,
-   "mark": 0.000171,
+   "cur_price": 0.000167,
+   "mark": 0.000167,
    "tp": true,
    "tp_t": 1797345907.6403043,
    "tp_px": 0.0001177,
@@ -139,17 +139,6 @@
     72
    ]
   },
-  "Ht94XUQdWKsFvTeWfCtZmGeUuzNJ1i8BmjTbDpj1pump": {
-   "sym": "XEXE",
-   "qty": 24108099.829686,
-   "cost": 30.02,
-   "opened": "2026-12-21T18:20:06Z",
-   "peak": 1.341e-06,
-   "entry": 1.2452246428411691e-06,
-   "pair": "9zd11SQ69nGAoHr5qmGye9gxUquuWvtpTfCpvZjfbyhV",
-   "cur_price": 1.148e-06,
-   "mark": 1.148e-06
-  },
   "5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u": {
    "sym": "CCAT",
    "qty": 135253.2012435,
@@ -175,8 +164,8 @@
    "peak": 5.851e-05,
    "entry": 4.056252367141215e-05,
    "pair": "APi3UcvbgTGpnTABDDZnXbUi6tLiHNpf62D5zDL8Sr4n",
-   "cur_price": 3.044e-05,
-   "mark": 3.044e-05,
+   "cur_price": 3.054e-05,
+   "mark": 3.054e-05,
    "tp": true,
    "tp_t": 1797910802.9435368,
    "tp_px": 5.381e-05,
@@ -2370,6 +2359,21 @@
    "slip": 0.0387,
    "quote": "jup",
    "reason": "absturz -99% vom hoch (2.4x)"
+  },
+  {
+   "t": "2026-12-22T18:20:06Z",
+   "side": "sell",
+   "sym": "XEXE",
+   "addr": "Ht94XUQdWKsFvTeWfCtZmGeUuzNJ1i8BmjTbDpj1pump",
+   "price": 1.148e-06,
+   "usd": 26.23,
+   "pnl": -3.79,
+   "peak_x": 1.077,
+   "held_h": 24.0,
+   "frac": 1.0,
+   "slip": 0.0553,
+   "quote": "jup",
+   "reason": "zeit 24h"
   }
  ],
  "equity": [
@@ -22148,23 +22152,25 @@
   {
    "t": "2026-12-22T18:15:05Z",
    "v": 209.6
+  },
+  {
+   "t": "2026-12-22T18:20:06Z",
+   "v": 207.84
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-22T18:15:05Z",
-  "wartend": 1132,
+  "t": "2026-12-22T18:20:06Z",
+  "wartend": 1128,
   "beobachtet": 49,
-  "neu": 2,
+  "neu": 1,
   "beobachtung_gestartet": 0,
   "signale": 0,
   "moonbags": 9
  },
  "verkauft_am": {
-  "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump": 1797321605.627701,
-  "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump": 1797357608.0515249,
   "BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump": 1797360905.3068008,
   "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH": 1797397205.9444795,
   "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump": 1797413106.6155994,
@@ -22185,6 +22191,7 @@
   "3oVKsxNzrp1iQwzxT6kRFooMqA1EyJ2e6o78B7iqpump": 1797804904.9811828,
   "HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump": 1797806404.707284,
   "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump": 1797823504.2158678,
-  "2oCoQPziQKkJ42ivPc8gJBSBzJm9XokeUpLKxXiNpump": 1797878416.9106987
+  "2oCoQPziQKkJ42ivPc8gJBSBzJm9XokeUpLKxXiNpump": 1797878416.9106987,
+  "Ht94XUQdWKsFvTeWfCtZmGeUuzNJ1i8BmjTbDpj1pump": 1797963606.5803857
  }
 }
