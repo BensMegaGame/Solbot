@@ -1,5 +1,5 @@
 {
- "cash": 50.5041570000006,
+ "cash": 70.1907160000006,
  "positions": {
   "HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB": {
    "sym": "MERKLE",
@@ -69,8 +69,8 @@
    "peak": 0.0004407,
    "entry": 0.00020496667323859327,
    "pair": "FnMRwJWA9N4j4GjdXhvt2DHuS6XC4aCpfubrWbmSHmVT",
-   "cur_price": 3.296e-05,
-   "mark": 3.296e-05,
+   "cur_price": 3.336e-05,
+   "mark": 3.336e-05,
    "tp": true,
    "tp_t": 1797299102.963038,
    "tp_px": 0.0002744,
@@ -89,8 +89,8 @@
    "peak": 0.0004479,
    "entry": 9.053791232559593e-05,
    "pair": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
-   "cur_price": 0.0001681,
-   "mark": 0.0001681,
+   "cur_price": 0.0001673,
+   "mark": 0.0001673,
    "tp": true,
    "tp_t": 1797345907.6403043,
    "tp_px": 0.0001177,
@@ -109,8 +109,8 @@
    "peak": 9.137e-05,
    "entry": 4.989730654222404e-05,
    "pair": "4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV",
-   "cur_price": 7.885e-06,
-   "mark": 7.885e-06,
+   "cur_price": 8.075e-06,
+   "mark": 8.075e-06,
    "tp": true,
    "tp_t": 1797464103.1983297,
    "tp_px": 6.944e-05,
@@ -147,8 +147,8 @@
    "peak": 0.0001211,
    "entry": 5.548852027900283e-05,
    "pair": "4jfZBMbnbRq9ybHwC3CT2Zor6Usg683V6TUz95UNTt5Z",
-   "cur_price": 5.331e-05,
-   "mark": 5.331e-05,
+   "cur_price": 5.19e-05,
+   "mark": 5.19e-05,
    "tp": true,
    "tp_t": 1797901803.4852502,
    "tp_px": 7.709e-05,
@@ -164,8 +164,8 @@
    "peak": 5.851e-05,
    "entry": 4.056252367141215e-05,
    "pair": "APi3UcvbgTGpnTABDDZnXbUi6tLiHNpf62D5zDL8Sr4n",
-   "cur_price": 2.926e-05,
-   "mark": 2.926e-05,
+   "cur_price": 2.923e-05,
+   "mark": 2.923e-05,
    "tp": true,
    "tp_t": 1797910802.9435368,
    "tp_px": 5.381e-05,
@@ -192,8 +192,8 @@
    "peak": 9.287e-06,
    "entry": 8.850104795455029e-06,
    "pair": "DQN9BcsbcaBHDDs54NfchEMTySoWzyuXbnFDicvX5793",
-   "cur_price": 8.636e-06,
-   "mark": 8.636e-06
+   "cur_price": 8.682e-06,
+   "mark": 8.682e-06
   },
   "T9P5KPHPgg27pMrSQ1Vy4GmhqmKRJhgPmYoR2U6pump": {
    "sym": "FASTERMP",
@@ -203,19 +203,8 @@
    "peak": 3.603e-05,
    "entry": 3.5059377902923734e-05,
    "pair": "8u9kLava4XHrZKxVpDgtf3ASKpmzatdf6wgHc4t8Bnt9",
-   "cur_price": 3.021e-05,
-   "mark": 3.021e-05
-  },
-  "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": {
-   "sym": "SLOP",
-   "qty": 724854.341434,
-   "cost": 30.02,
-   "opened": "2026-12-22T20:15:05Z",
-   "peak": 4.154e-05,
-   "entry": 4.141521721537955e-05,
-   "pair": "CMTGTyBMsny6sxCXsSFmXsL2v4E591xPZRND9uvmXcAu",
-   "cur_price": 3.364e-05,
-   "mark": 3.364e-05
+   "cur_price": 2.942e-05,
+   "mark": 2.942e-05
   }
  },
  "trades": [
@@ -2443,6 +2432,21 @@
    "slip": 0.0022,
    "quote": "jup",
    "reason": "absturz -80% vom hoch (3.3x)"
+  },
+  {
+   "t": "2026-12-22T21:00:06Z",
+   "side": "sell",
+   "sym": "SLOP",
+   "addr": "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump",
+   "price": 2.882e-05,
+   "usd": 19.69,
+   "pnl": -10.33,
+   "peak_x": 1.003,
+   "held_h": 0.8,
+   "frac": 1.0,
+   "slip": 0.026,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
@@ -22349,14 +22353,18 @@
   {
    "t": "2026-12-22T20:55:04Z",
    "v": 193.59
+  },
+  {
+   "t": "2026-12-22T21:00:06Z",
+   "v": 188.15
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-22T20:55:04Z",
-  "wartend": 1131,
+  "t": "2026-12-22T21:00:06Z",
+  "wartend": 1130,
   "beobachtet": 49,
   "neu": 2,
   "beobachtung_gestartet": 0,
@@ -22364,7 +22372,6 @@
   "moonbags": 9
  },
  "verkauft_am": {
-  "BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump": 1797360905.3068008,
   "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH": 1797397205.9444795,
   "yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump": 1797413106.6155994,
   "7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5": 1797464111.2915354,
@@ -22385,6 +22392,7 @@
   "HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump": 1797806404.707284,
   "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump": 1797823504.2158678,
   "2oCoQPziQKkJ42ivPc8gJBSBzJm9XokeUpLKxXiNpump": 1797878416.9106987,
-  "Ht94XUQdWKsFvTeWfCtZmGeUuzNJ1i8BmjTbDpj1pump": 1797963606.5803857
+  "Ht94XUQdWKsFvTeWfCtZmGeUuzNJ1i8BmjTbDpj1pump": 1797963606.5803857,
+  "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797973206.0540051
  }
 }
