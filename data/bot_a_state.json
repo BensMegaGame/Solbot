@@ -1,15 +1,16 @@
 {
- "cash": 7.414750999999953,
+ "cash": 94.74319299999996,
  "positions": {
   "FQgtfugBdpFN7PZ6NdPrZpVLDBrPGxXesi4gVu3vErhY": {
    "sym": "BMT",
-   "qty": 10066.135343089,
-   "cost": 129.72,
+   "qty": 5033.0676715445,
+   "cost": 64.86,
    "opened": "2026-12-14T23:00:03Z",
-   "peak": 0.01602,
+   "peak": 0.01758,
    "entry": 0.012886772885391463,
-   "cur_price": 0.01602,
-   "mark": 0.01602
+   "cur_price": 0.01758,
+   "mark": 0.01758,
+   "tp": true
   },
   "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m": {
    "sym": "MPLX",
@@ -18,8 +19,8 @@
    "opened": "2026-12-16T15:50:08Z",
    "peak": 0.04288,
    "entry": 0.039569501503835446,
-   "cur_price": 0.03849,
-   "mark": 0.03849
+   "cur_price": 0.03847,
+   "mark": 0.03847
   },
   "Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs": {
    "sym": "GRASS",
@@ -203,6 +204,21 @@
    "slip": 0.0051,
    "quote": "jup",
    "reason": "rel7 +13pp, chance 40%, punkte 2.97"
+  },
+  {
+   "t": "2026-12-22T04:40:02Z",
+   "side": "sell",
+   "sym": "BMT",
+   "addr": "FQgtfugBdpFN7PZ6NdPrZpVLDBrPGxXesi4gVu3vErhY",
+   "price": 0.01758,
+   "usd": 87.33,
+   "pnl": 22.47,
+   "peak_x": 1.364,
+   "held_h": 173.7,
+   "frac": 0.5,
+   "slip": 0.0104,
+   "quote": "jup",
+   "reason": "tp30"
   }
  ],
  "equity": [
@@ -18213,13 +18229,17 @@
   {
    "t": "2026-12-22T04:35:02Z",
    "v": 428.11
+  },
+  {
+   "t": "2026-12-22T04:40:02Z",
+   "v": 442.6
   }
  ],
  "started": "2026-12-06T13:30:02Z",
  "version": "a4",
  "strategy": "usecase_wende",
  "coverage": {
-  "t": "2026-12-22T04:35:02Z",
+  "t": "2026-12-22T04:40:02Z",
   "usecase": 134,
   "kandidaten_ok": 2,
   "gekauft": 0,
