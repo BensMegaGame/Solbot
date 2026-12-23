@@ -9,8 +9,8 @@
    "peak": 3.689e-05,
    "entry": 1.052960703597043e-05,
    "pair": "F3FaKz4zxmQzcohtEx6JUVYkJrEV3Emv68pLtK4iNq52",
-   "cur_price": 4.766e-06,
-   "mark": 4.766e-06,
+   "cur_price": 4.915e-06,
+   "mark": 4.915e-06,
    "tp": true,
    "tp_t": 1797228902.4818263,
    "tp_px": 1.399e-05,
@@ -49,8 +49,8 @@
    "peak": 0.0004479,
    "entry": 9.053791232559593e-05,
    "pair": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
-   "cur_price": 0.0002569,
-   "mark": 0.0002569,
+   "cur_price": 0.0002981,
+   "mark": 0.0002981,
    "tp": true,
    "tp_t": 1797345907.6403043,
    "tp_px": 0.0001177,
@@ -69,8 +69,8 @@
    "peak": 9.137e-05,
    "entry": 4.989730654222404e-05,
    "pair": "4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV",
-   "cur_price": 6.768e-06,
-   "mark": 6.768e-06,
+   "cur_price": 6.637e-06,
+   "mark": 6.637e-06,
    "tp": true,
    "tp_t": 1797464103.1983297,
    "tp_px": 6.944e-05,
@@ -107,8 +107,8 @@
    "peak": 0.0001211,
    "entry": 5.548852027900283e-05,
    "pair": "4jfZBMbnbRq9ybHwC3CT2Zor6Usg683V6TUz95UNTt5Z",
-   "cur_price": 6.15e-05,
-   "mark": 6.15e-05,
+   "cur_price": 6.354e-05,
+   "mark": 6.354e-05,
    "tp": true,
    "tp_t": 1797901803.4852502,
    "tp_px": 7.709e-05,
@@ -143,8 +143,8 @@
    "peak": 9.676e-05,
    "entry": 1.1912570317765774e-05,
    "pair": "Gig445v9sm1xmEczxDqPh675JdmU86jrSq3Rrv78bm6j",
-   "cur_price": 8.959e-05,
-   "mark": 8.959e-05,
+   "cur_price": 8.671e-05,
+   "mark": 8.671e-05,
    "tp": true,
    "tp_t": 1797989702.6806045,
    "tp_px": 1.604e-05,
@@ -2579,10 +2579,6 @@
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-20T19:55:59Z",
-   "v": 500.0
-  },
   {
    "t": "2026-11-20T20:01:01Z",
    "v": 500.0
@@ -22578,17 +22574,21 @@
   {
    "t": "2026-12-23T19:55:08Z",
    "v": 214.01
+  },
+  {
+   "t": "2026-12-23T20:00:08Z",
+   "v": 215.98
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-23T19:55:08Z",
+  "t": "2026-12-23T20:00:08Z",
   "wartend": 1180,
-  "beobachtet": 69,
-  "neu": 5,
-  "beobachtung_gestartet": 1,
+  "beobachtet": 64,
+  "neu": 0,
+  "beobachtung_gestartet": 0,
   "signale": 0,
   "moonbags": 8
  },
