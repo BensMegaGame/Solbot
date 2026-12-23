@@ -1,5 +1,5 @@
 {
- "cash": 79.49731600000061,
+ "cash": 109.21781600000061,
  "positions": {
   "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH": {
    "sym": "QBTC",
@@ -49,8 +49,8 @@
    "peak": 0.0004407,
    "entry": 0.00020496667323859327,
    "pair": "FnMRwJWA9N4j4GjdXhvt2DHuS6XC4aCpfubrWbmSHmVT",
-   "cur_price": 4.704e-05,
-   "mark": 4.704e-05,
+   "cur_price": 4.806e-05,
+   "mark": 4.806e-05,
    "tp": true,
    "tp_t": 1797299102.963038,
    "tp_px": 0.0002744,
@@ -69,8 +69,8 @@
    "peak": 0.0004479,
    "entry": 9.053791232559593e-05,
    "pair": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
-   "cur_price": 0.0001655,
-   "mark": 0.0001655,
+   "cur_price": 0.0001587,
+   "mark": 0.0001587,
    "tp": true,
    "tp_t": 1797345907.6403043,
    "tp_px": 0.0001177,
@@ -89,8 +89,8 @@
    "peak": 9.137e-05,
    "entry": 4.989730654222404e-05,
    "pair": "4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV",
-   "cur_price": 7.48e-06,
-   "mark": 7.48e-06,
+   "cur_price": 7.208e-06,
+   "mark": 7.208e-06,
    "tp": true,
    "tp_t": 1797464103.1983297,
    "tp_px": 6.944e-05,
@@ -127,8 +127,8 @@
    "peak": 0.0001211,
    "entry": 5.548852027900283e-05,
    "pair": "4jfZBMbnbRq9ybHwC3CT2Zor6Usg683V6TUz95UNTt5Z",
-   "cur_price": 5.357e-05,
-   "mark": 5.357e-05,
+   "cur_price": 5.443e-05,
+   "mark": 5.443e-05,
    "tp": true,
    "tp_t": 1797901803.4852502,
    "tp_px": 7.709e-05,
@@ -167,14 +167,18 @@
   },
   "EPtvcFkQw2pU3U8xG9yvQ88NJQwEwAj2zN5YB8e2KRby": {
    "sym": "ROOTBIT",
-   "qty": 2520027.097362,
-   "cost": 30.02,
+   "qty": 630006.7743405001,
+   "cost": 7.504999999999999,
    "opened": "2026-12-23T01:25:05Z",
-   "peak": 9.969e-06,
+   "peak": 1.604e-05,
    "entry": 1.1912570317765774e-05,
    "pair": "Gig445v9sm1xmEczxDqPh675JdmU86jrSq3Rrv78bm6j",
-   "cur_price": 9.969e-06,
-   "mark": 9.969e-06
+   "cur_price": 1.604e-05,
+   "mark": 1.604e-05,
+   "tp": true,
+   "tp_t": 1797989702.6806045,
+   "tp_px": 1.604e-05,
+   "moon_log": []
   }
  },
  "trades": [
@@ -2501,13 +2505,24 @@
    "slip": 0.0311,
    "quote": "jup",
    "reason": "absturz -89% vom hoch (2.6x)"
+  },
+  {
+   "t": "2026-12-23T01:35:05Z",
+   "side": "sell",
+   "sym": "ROOTBIT",
+   "addr": "EPtvcFkQw2pU3U8xG9yvQ88NJQwEwAj2zN5YB8e2KRby",
+   "price": 1.604e-05,
+   "usd": 29.72,
+   "pnl": 7.21,
+   "peak_x": 1.346,
+   "held_h": 0.2,
+   "frac": 0.75,
+   "slip": 0.0187,
+   "quote": "jup",
+   "reason": "tp30"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-20T12:25:57Z",
-   "v": 500.0
-  },
   {
    "t": "2026-11-20T12:30:56Z",
    "v": 500.0
@@ -22503,19 +22518,23 @@
   {
    "t": "2026-12-23T01:30:06Z",
    "v": 169.06
+  },
+  {
+   "t": "2026-12-23T01:35:05Z",
+   "v": 183.31
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-23T01:30:06Z",
-  "wartend": 1138,
+  "t": "2026-12-23T01:35:05Z",
+  "wartend": 1139,
   "beobachtet": 53,
-  "neu": 2,
+  "neu": 1,
   "beobachtung_gestartet": 0,
   "signale": 0,
-  "moonbags": 8
+  "moonbags": 9
  },
  "verkauft_am": {
   "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH": 1797397205.9444795,
