@@ -9,8 +9,8 @@
    "peak": 3.689e-05,
    "entry": 1.052960703597043e-05,
    "pair": "F3FaKz4zxmQzcohtEx6JUVYkJrEV3Emv68pLtK4iNq52",
-   "cur_price": 5.383e-06,
-   "mark": 5.383e-06,
+   "cur_price": 5.529e-06,
+   "mark": 5.529e-06,
    "tp": true,
    "tp_t": 1797228902.4818263,
    "tp_px": 1.399e-05,
@@ -49,8 +49,8 @@
    "peak": 0.0004479,
    "entry": 9.053791232559593e-05,
    "pair": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
-   "cur_price": 0.0001779,
-   "mark": 0.0001779,
+   "cur_price": 0.0001802,
+   "mark": 0.0001802,
    "tp": true,
    "tp_t": 1797345907.6403043,
    "tp_px": 0.0001177,
@@ -107,8 +107,8 @@
    "peak": 0.0001211,
    "entry": 5.548852027900283e-05,
    "pair": "4jfZBMbnbRq9ybHwC3CT2Zor6Usg683V6TUz95UNTt5Z",
-   "cur_price": 7.64e-05,
-   "mark": 7.64e-05,
+   "cur_price": 8.068e-05,
+   "mark": 8.068e-05,
    "tp": true,
    "tp_t": 1797901803.4852502,
    "tp_px": 7.709e-05,
@@ -125,8 +125,8 @@
    "peak": 5.851e-05,
    "entry": 4.056252367141215e-05,
    "pair": "APi3UcvbgTGpnTABDDZnXbUi6tLiHNpf62D5zDL8Sr4n",
-   "cur_price": 2.337e-05,
-   "mark": 2.337e-05,
+   "cur_price": 2.336e-05,
+   "mark": 2.336e-05,
    "tp": true,
    "tp_t": 1797910802.9435368,
    "tp_px": 5.381e-05,
@@ -143,8 +143,8 @@
    "peak": 0.0001109,
    "entry": 1.1912570317765774e-05,
    "pair": "Gig445v9sm1xmEczxDqPh675JdmU86jrSq3Rrv78bm6j",
-   "cur_price": 7.678e-05,
-   "mark": 7.678e-05,
+   "cur_price": 7.784e-05,
+   "mark": 7.784e-05,
    "tp": true,
    "tp_t": 1797989702.6806045,
    "tp_px": 1.604e-05,
@@ -2606,10 +2606,6 @@
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-20T23:26:06Z",
-   "v": 500.0
-  },
   {
    "t": "2026-11-20T23:31:06Z",
    "v": 500.0
@@ -22605,16 +22601,20 @@
   {
    "t": "2026-12-23T23:25:05Z",
    "v": 191.75
+  },
+  {
+   "t": "2026-12-23T23:30:05Z",
+   "v": 193.29
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-23T23:25:05Z",
-  "wartend": 1235,
+  "t": "2026-12-23T23:30:05Z",
+  "wartend": 1237,
   "beobachtet": 64,
-  "neu": 0,
+  "neu": 2,
   "beobachtung_gestartet": 0,
   "signale": 0,
   "moonbags": 8
