@@ -1,6 +1,17 @@
 {
- "cash": 215.92928101381682,
- "positions": {},
+ "cash": 151.13049670967177,
+ "positions": {
+  "G7iK3prSzAA4vzcJWvsLUEsdCqzR7PnMzJV61vSdFSNW": {
+   "sym": "NST",
+   "qty": 87.16186289,
+   "cost": 64.79878430414504,
+   "opened": "2026-12-23T02:35:18Z",
+   "peak": 0.7423,
+   "entry": 0.7434304655227757,
+   "cur_price": 0.7423,
+   "mark": 0.7423
+  }
+ },
  "trades": [
   {
    "t": "2026-09-25T10:30:42Z",
@@ -3664,13 +3675,21 @@
    "slip": 0.0,
    "quote": "jup",
    "reason": "trail"
+  },
+  {
+   "t": "2026-12-23T02:35:18Z",
+   "side": "buy",
+   "sym": "NST",
+   "addr": "G7iK3prSzAA4vzcJWvsLUEsdCqzR7PnMzJV61vSdFSNW",
+   "price": 0.7423,
+   "fill": 0.743430465523,
+   "usd": 64.8,
+   "slip": 0.0007,
+   "quote": "jup",
+   "reason": "dip 24h -14% (SOL +0%) 1h +0.2%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-12-05T17:36:00Z",
-   "v": 238.32
-  },
   {
    "t": "2026-12-05T17:41:00Z",
    "v": 237.47
@@ -23666,6 +23685,10 @@
   {
    "t": "2026-12-23T02:30:13Z",
    "v": 215.93
+  },
+  {
+   "t": "2026-12-23T02:35:19Z",
+   "v": 215.83
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23673,12 +23696,12 @@
  "strategy": "dip_weites_netz",
  "universe_n": 146,
  "coverage": {
-  "t": "2026-12-23T02:30:13Z",
+  "t": "2026-12-23T02:35:19Z",
   "kurse": 121,
   "von": 146,
   "ohne_pool": 65,
   "sol": true,
-  "kandidaten": 0
+  "kandidaten": 1
  },
  "verkauft_am": {
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797853513.8187869,
