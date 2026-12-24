@@ -1,15 +1,16 @@
 {
- "cash": 20.488732359929642,
+ "cash": 59.725513359929636,
  "positions": {
   "G7iK3prSzAA4vzcJWvsLUEsdCqzR7PnMzJV61vSdFSNW": {
    "sym": "NST",
-   "qty": 87.16186289,
-   "cost": 64.79878430414504,
+   "qty": 43.580931445,
+   "cost": 32.39939215207252,
    "opened": "2026-12-23T02:35:18Z",
-   "peak": 0.8495,
+   "peak": 0.8667,
    "entry": 0.7434304655227757,
-   "cur_price": 0.8449,
-   "mark": 0.8449
+   "cur_price": 0.8667,
+   "mark": 0.8667,
+   "tp1": true
   },
   "2bpT3ksMdwdZ6DuHyq3FDUr7HDwvZ5DRZoT1fUPALJaH": {
    "sym": "RIV",
@@ -18,8 +19,8 @@
    "opened": "2026-12-23T16:40:18Z",
    "peak": 0.001472,
    "entry": 0.0013866309639486481,
-   "cur_price": 0.001457,
-   "mark": 0.001457
+   "cur_price": 0.001464,
+   "mark": 0.001464
   },
   "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": {
    "sym": "GRIFFAIN",
@@ -28,8 +29,8 @@
    "opened": "2026-12-23T18:05:16Z",
    "peak": 0.00877,
    "entry": 0.007908588436945216,
-   "cur_price": 0.00842,
-   "mark": 0.00842
+   "cur_price": 0.008431,
+   "mark": 0.008431
   }
  },
  "trades": [
@@ -3731,13 +3732,24 @@
    "slip": 0.0,
    "quote": "jup",
    "reason": "dip 24h -16% (SOL +3%) 1h +1.6%"
+  },
+  {
+   "t": "2026-12-24T15:25:25Z",
+   "side": "sell",
+   "sym": "NST",
+   "addr": "G7iK3prSzAA4vzcJWvsLUEsdCqzR7PnMzJV61vSdFSNW",
+   "price": 0.8667,
+   "usd": 39.24,
+   "pnl": 6.84,
+   "peak_x": 1.166,
+   "held_h": 36.8,
+   "frac": 0.5,
+   "slip": 0.0005,
+   "quote": "jup",
+   "reason": "tp1"
   }
  ],
  "equity": [
-  {
-   "t": "2026-12-07T06:25:12Z",
-   "v": 237.85
-  },
   {
    "t": "2026-12-07T06:30:13Z",
    "v": 237.85
@@ -23733,6 +23745,10 @@
   {
    "t": "2026-12-24T15:20:26Z",
    "v": 232.32
+  },
+  {
+   "t": "2026-12-24T15:25:25Z",
+   "v": 236.1
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23740,12 +23756,12 @@
  "strategy": "dip_weites_netz",
  "universe_n": 150,
  "coverage": {
-  "t": "2026-12-24T15:20:26Z",
-  "kurse": 122,
+  "t": "2026-12-24T15:25:25Z",
+  "kurse": 123,
   "von": 150,
   "ohne_pool": 65,
   "sol": true,
-  "kandidaten": 1
+  "kandidaten": 0
  },
  "verkauft_am": {
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797853513.8187869,
