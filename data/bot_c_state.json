@@ -1,17 +1,6 @@
 {
- "cash": 59.725513359929636,
+ "cash": 99.78701335992963,
  "positions": {
-  "G7iK3prSzAA4vzcJWvsLUEsdCqzR7PnMzJV61vSdFSNW": {
-   "sym": "NST",
-   "qty": 43.580931445,
-   "cost": 32.39939215207252,
-   "opened": "2026-12-23T02:35:18Z",
-   "peak": 0.9985,
-   "entry": 0.7434304655227757,
-   "cur_price": 0.9746,
-   "mark": 0.9746,
-   "tp1": true
-  },
   "2bpT3ksMdwdZ6DuHyq3FDUr7HDwvZ5DRZoT1fUPALJaH": {
    "sym": "RIV",
    "qty": 46883.267929,
@@ -19,8 +8,8 @@
    "opened": "2026-12-23T16:40:18Z",
    "peak": 0.001472,
    "entry": 0.0013866309639486481,
-   "cur_price": 0.001464,
-   "mark": 0.001464
+   "cur_price": 0.001461,
+   "mark": 0.001461
   },
   "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": {
    "sym": "GRIFFAIN",
@@ -29,8 +18,8 @@
    "opened": "2026-12-23T18:05:16Z",
    "peak": 0.00877,
    "entry": 0.007908588436945216,
-   "cur_price": 0.00841,
-   "mark": 0.00841
+   "cur_price": 0.008405,
+   "mark": 0.008405
   }
  },
  "trades": [
@@ -3747,13 +3736,24 @@
    "slip": 0.0005,
    "quote": "jup",
    "reason": "tp1"
+  },
+  {
+   "t": "2026-12-24T16:35:31Z",
+   "side": "sell",
+   "sym": "NST",
+   "addr": "G7iK3prSzAA4vzcJWvsLUEsdCqzR7PnMzJV61vSdFSNW",
+   "price": 0.9364,
+   "usd": 40.06,
+   "pnl": 7.66,
+   "peak_x": 1.343,
+   "held_h": 38.0,
+   "frac": 1.0,
+   "slip": 0.0077,
+   "quote": "jup",
+   "reason": "trail"
   }
  ],
  "equity": [
-  {
-   "t": "2026-12-07T07:35:13Z",
-   "v": 236.3
-  },
   {
    "t": "2026-12-07T07:40:13Z",
    "v": 236.38
@@ -23749,6 +23749,10 @@
   {
    "t": "2026-12-24T16:30:24Z",
    "v": 240.63
+  },
+  {
+   "t": "2026-12-24T16:35:31Z",
+   "v": 238.04
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23756,7 +23760,7 @@
  "strategy": "dip_weites_netz",
  "universe_n": 150,
  "coverage": {
-  "t": "2026-12-24T16:30:24Z",
+  "t": "2026-12-24T16:35:31Z",
   "kurse": 121,
   "von": 150,
   "ohne_pool": 65,
@@ -23770,6 +23774,7 @@
   "31k88G5Mq7ptbRDf3AM13HAq6wRQHXHikR8hik7wPygk": 1797657313.4551435,
   "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797882914.179306,
   "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump": 1797812712.7827096,
-  "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1797960613.4609795
+  "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1797960613.4609795,
+  "G7iK3prSzAA4vzcJWvsLUEsdCqzR7PnMzJV61vSdFSNW": 1798130131.231678
  }
 }
