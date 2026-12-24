@@ -6,20 +6,20 @@
    "qty": 87.16186289,
    "cost": 64.79878430414504,
    "opened": "2026-12-23T02:35:18Z",
-   "peak": 0.8328,
+   "peak": 0.8495,
    "entry": 0.7434304655227757,
-   "cur_price": 0.8328,
-   "mark": 0.8328
+   "cur_price": 0.8495,
+   "mark": 0.8495
   },
   "2bpT3ksMdwdZ6DuHyq3FDUr7HDwvZ5DRZoT1fUPALJaH": {
    "sym": "RIV",
    "qty": 46883.267929,
    "cost": 65.00979100145202,
    "opened": "2026-12-23T16:40:18Z",
-   "peak": 0.001463,
+   "peak": 0.001472,
    "entry": 0.0013866309639486481,
-   "cur_price": 0.001463,
-   "mark": 0.001463
+   "cur_price": 0.001472,
+   "mark": 0.001472
   },
   "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": {
    "sym": "GRIFFAIN",
@@ -28,8 +28,8 @@
    "opened": "2026-12-23T18:05:16Z",
    "peak": 0.00877,
    "entry": 0.007908588436945216,
-   "cur_price": 0.008534,
-   "mark": 0.008534
+   "cur_price": 0.008506,
+   "mark": 0.008506
   }
  },
  "trades": [
@@ -3734,10 +3734,6 @@
   }
  ],
  "equity": [
-  {
-   "t": "2026-12-07T06:15:12Z",
-   "v": 237.4
-  },
   {
    "t": "2026-12-07T06:20:26Z",
    "v": 237.41
@@ -23733,6 +23729,10 @@
   {
    "t": "2026-12-24T15:10:31Z",
    "v": 232.49
+  },
+  {
+   "t": "2026-12-24T15:15:20Z",
+   "v": 234.13
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23740,12 +23740,12 @@
  "strategy": "dip_weites_netz",
  "universe_n": 150,
  "coverage": {
-  "t": "2026-12-24T15:10:31Z",
+  "t": "2026-12-24T15:15:20Z",
   "kurse": 122,
   "von": 150,
   "ohne_pool": 65,
   "sol": true,
-  "kandidaten": 0
+  "kandidaten": 1
  },
  "verkauft_am": {
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797853513.8187869,
