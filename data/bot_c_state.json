@@ -1,5 +1,5 @@
 {
- "cash": 99.78701335992963,
+ "cash": 28.388113110616743,
  "positions": {
   "2bpT3ksMdwdZ6DuHyq3FDUr7HDwvZ5DRZoT1fUPALJaH": {
    "sym": "RIV",
@@ -8,8 +8,8 @@
    "opened": "2026-12-23T16:40:18Z",
    "peak": 0.001472,
    "entry": 0.0013866309639486481,
-   "cur_price": 0.001463,
-   "mark": 0.001463
+   "cur_price": 0.00146,
+   "mark": 0.00146
   },
   "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": {
    "sym": "GRIFFAIN",
@@ -18,8 +18,18 @@
    "opened": "2026-12-23T18:05:16Z",
    "peak": 0.00877,
    "entry": 0.007908588436945216,
-   "cur_price": 0.008381,
-   "mark": 0.008381
+   "cur_price": 0.008373,
+   "mark": 0.008373
+  },
+  "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring": {
+   "sym": "RINGS",
+   "qty": 21569.813934,
+   "cost": 71.39890024931289,
+   "opened": "2026-12-24T17:00:37Z",
+   "peak": 0.00331,
+   "entry": 0.0033101305587420224,
+   "cur_price": 0.00331,
+   "mark": 0.00331
   }
  },
  "trades": [
@@ -3751,13 +3761,21 @@
    "slip": 0.0077,
    "quote": "jup",
    "reason": "trail"
+  },
+  {
+   "t": "2026-12-24T17:00:37Z",
+   "side": "buy",
+   "sym": "RINGS",
+   "addr": "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring",
+   "price": 0.00331,
+   "fill": 0.003310130559,
+   "usd": 71.4,
+   "slip": 0.0031,
+   "quote": "jup",
+   "reason": "dip 24h -24% (SOL +5%) 1h -0.7%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-12-07T08:00:15Z",
-   "v": 235.54
-  },
   {
    "t": "2026-12-07T08:05:13Z",
    "v": 235.76
@@ -23753,6 +23771,10 @@
   {
    "t": "2026-12-24T16:55:17Z",
    "v": 237.93
+  },
+  {
+   "t": "2026-12-24T17:00:37Z",
+   "v": 237.72
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23760,12 +23782,12 @@
  "strategy": "dip_weites_netz",
  "universe_n": 150,
  "coverage": {
-  "t": "2026-12-24T16:55:17Z",
+  "t": "2026-12-24T17:00:37Z",
   "kurse": 121,
   "von": 150,
   "ohne_pool": 65,
   "sol": true,
-  "kandidaten": 0
+  "kandidaten": 1
  },
  "verkauft_am": {
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797853513.8187869,
