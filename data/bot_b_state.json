@@ -1,5 +1,5 @@
 {
- "cash": 51.86570700000061,
+ "cash": 73.16968100000061,
  "positions": {
   "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU": {
    "sym": "TA",
@@ -9,8 +9,8 @@
    "peak": 0.0004479,
    "entry": 9.053791232559593e-05,
    "pair": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
-   "cur_price": 0.0001565,
-   "mark": 0.0001565,
+   "cur_price": 0.0001646,
+   "mark": 0.0001646,
    "tp": true,
    "tp_t": 1797345907.6403043,
    "tp_px": 0.0001177,
@@ -29,8 +29,8 @@
    "peak": 9.137e-05,
    "entry": 4.989730654222404e-05,
    "pair": "4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV",
-   "cur_price": 5.998e-06,
-   "mark": 5.998e-06,
+   "cur_price": 5.994e-06,
+   "mark": 5.994e-06,
    "tp": true,
    "tp_t": 1797464103.1983297,
    "tp_px": 6.944e-05,
@@ -49,8 +49,8 @@
    "peak": 2.568e-05,
    "entry": 1.4103278229932985e-05,
    "pair": "7P6GHf6QqtkiJPyGmJdv5wMtA8ecHepdg9ug9MhmxfBY",
-   "cur_price": 1.946e-06,
-   "mark": 1.946e-06,
+   "cur_price": 1.774e-06,
+   "mark": 1.774e-06,
    "tp": true,
    "tp_t": 1797656103.198799,
    "tp_px": 1.955e-05,
@@ -68,8 +68,8 @@
    "peak": 0.0001211,
    "entry": 5.548852027900283e-05,
    "pair": "4jfZBMbnbRq9ybHwC3CT2Zor6Usg683V6TUz95UNTt5Z",
-   "cur_price": 5.114e-05,
-   "mark": 5.114e-05,
+   "cur_price": 4.172e-05,
+   "mark": 4.172e-05,
    "tp": true,
    "tp_t": 1797901803.4852502,
    "tp_px": 7.709e-05,
@@ -87,14 +87,15 @@
    "peak": 5.851e-05,
    "entry": 4.056252367141215e-05,
    "pair": "APi3UcvbgTGpnTABDDZnXbUi6tLiHNpf62D5zDL8Sr4n",
-   "cur_price": 1.654e-05,
-   "mark": 1.654e-05,
+   "cur_price": 1.027e-05,
+   "mark": 1.027e-05,
    "tp": true,
    "tp_t": 1797910802.9435368,
    "tp_px": 5.381e-05,
    "moon_log": [
     6,
-    24
+    24,
+    72
    ]
   },
   "EPtvcFkQw2pU3U8xG9yvQ88NJQwEwAj2zN5YB8e2KRby": {
@@ -105,8 +106,8 @@
    "peak": 0.0001109,
    "entry": 1.1912570317765774e-05,
    "pair": "Gig445v9sm1xmEczxDqPh675JdmU86jrSq3Rrv78bm6j",
-   "cur_price": 4.084e-05,
-   "mark": 4.084e-05,
+   "cur_price": 6.085e-05,
+   "mark": 6.085e-05,
    "tp": true,
    "tp_t": 1797989702.6806045,
    "tp_px": 1.604e-05,
@@ -114,17 +115,6 @@
     6,
     24
    ]
-  },
-  "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump": {
-   "sym": "GRINCH",
-   "qty": 689263.459057,
-   "cost": 30.02,
-   "opened": "2026-12-25T02:40:11Z",
-   "peak": 4.252e-05,
-   "entry": 4.355373784223405e-05,
-   "pair": "AR7uKw36mnkoQKTn4rgHPUqWnwzPZsymo2DRb6WaESPd",
-   "cur_price": 4.252e-05,
-   "mark": 4.252e-05
   },
   "rushTurRLznnhH2JrdopmDJUgB9i9QabE5sPRu4d8Tr": {
    "sym": "RUSH",
@@ -134,8 +124,8 @@
    "peak": 1.8e-05,
    "entry": 1.8569109506577706e-05,
    "pair": "9spaiYj2mYqt1rEnSBSYFWzHr3w6K5w2Tpi7Zv2r4yo7",
-   "cur_price": 1.8e-05,
-   "mark": 1.8e-05
+   "cur_price": 1.798e-05,
+   "mark": 1.798e-05
   }
  },
  "trades": [
@@ -2642,13 +2632,24 @@
    "slip": 0.007,
    "quote": "jup",
    "reason": "absturz -86% vom hoch (1.7x)"
+  },
+  {
+   "t": "2026-12-25T08:40:11Z",
+   "side": "sell",
+   "sym": "GRINCH",
+   "addr": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump",
+   "price": 3.177e-05,
+   "usd": 21.3,
+   "pnl": -8.72,
+   "peak_x": 0.976,
+   "held_h": 6.0,
+   "frac": 1.0,
+   "slip": 0.0264,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-21T01:56:01Z",
-   "v": 500.0
-  },
   {
    "t": "2026-11-21T02:01:02Z",
    "v": 500.0
@@ -22644,18 +22645,22 @@
   {
    "t": "2026-12-25T02:40:12Z",
    "v": 160.89
+  },
+  {
+   "t": "2026-12-25T08:40:11Z",
+   "v": 163.61
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-25T02:40:12Z",
-  "wartend": 1111,
-  "beobachtet": 43,
-  "neu": 42,
+  "t": "2026-12-25T08:40:11Z",
+  "wartend": 1095,
+  "beobachtet": 39,
+  "neu": 26,
   "beobachtung_gestartet": 0,
-  "signale": 2,
+  "signale": 0,
   "moonbags": 6
  },
  "verkauft_am": {
@@ -22685,6 +22690,7 @@
   "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH": 1798051815.5080476,
   "CpXBmB1nwm1JipH2j1BFomN2GBkSt2JW7wGKmXqVpump": 1798064106.4300761,
   "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH": 1798166411.699641,
-  "DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump": 1798166411.7328067
+  "DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump": 1798166411.7328067,
+  "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump": 1798188011.063165
  }
 }
