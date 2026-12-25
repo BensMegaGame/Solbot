@@ -9,8 +9,8 @@
    "peak": 9.137e-05,
    "entry": 4.989730654222404e-05,
    "pair": "4KqQxXeWxQvjEcxRZ9ma56pnjYmEaWsviXzh6Jv3DuVV",
-   "cur_price": 5.879e-06,
-   "mark": 5.879e-06,
+   "cur_price": 5.988e-06,
+   "mark": 5.988e-06,
    "tp": true,
    "tp_t": 1797464103.1983297,
    "tp_px": 6.944e-05,
@@ -29,8 +29,8 @@
    "peak": 2.568e-05,
    "entry": 1.4103278229932985e-05,
    "pair": "7P6GHf6QqtkiJPyGmJdv5wMtA8ecHepdg9ug9MhmxfBY",
-   "cur_price": 1.627e-06,
-   "mark": 1.627e-06,
+   "cur_price": 1.613e-06,
+   "mark": 1.613e-06,
    "tp": true,
    "tp_t": 1797656103.198799,
    "tp_px": 1.955e-05,
@@ -48,8 +48,8 @@
    "peak": 0.0001211,
    "entry": 5.548852027900283e-05,
    "pair": "4jfZBMbnbRq9ybHwC3CT2Zor6Usg683V6TUz95UNTt5Z",
-   "cur_price": 3.872e-05,
-   "mark": 3.872e-05,
+   "cur_price": 3.989e-05,
+   "mark": 3.989e-05,
    "tp": true,
    "tp_t": 1797901803.4852502,
    "tp_px": 7.709e-05,
@@ -67,8 +67,8 @@
    "peak": 5.851e-05,
    "entry": 4.056252367141215e-05,
    "pair": "APi3UcvbgTGpnTABDDZnXbUi6tLiHNpf62D5zDL8Sr4n",
-   "cur_price": 8.363e-06,
-   "mark": 8.363e-06,
+   "cur_price": 8.204e-06,
+   "mark": 8.204e-06,
    "tp": true,
    "tp_t": 1797910802.9435368,
    "tp_px": 5.381e-05,
@@ -86,8 +86,8 @@
    "peak": 0.0001109,
    "entry": 1.1912570317765774e-05,
    "pair": "Gig445v9sm1xmEczxDqPh675JdmU86jrSq3Rrv78bm6j",
-   "cur_price": 4.718e-05,
-   "mark": 4.718e-05,
+   "cur_price": 4.625e-05,
+   "mark": 4.625e-05,
    "tp": true,
    "tp_t": 1797989702.6806045,
    "tp_px": 1.604e-05,
@@ -2664,10 +2664,6 @@
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-21T07:41:00Z",
-   "v": 500.0
-  },
   {
    "t": "2026-11-21T07:46:01Z",
    "v": 500.0
@@ -22663,16 +22659,20 @@
   {
    "t": "2026-12-25T15:55:07Z",
    "v": 164.16
+  },
+  {
+   "t": "2026-12-25T16:00:08Z",
+   "v": 163.71
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-25T15:55:07Z",
-  "wartend": 1059,
+  "t": "2026-12-25T16:00:08Z",
+  "wartend": 1060,
   "beobachtet": 52,
-  "neu": 0,
+  "neu": 1,
   "beobachtung_gestartet": 0,
   "signale": 0,
   "moonbags": 6
