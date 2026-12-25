@@ -1,5 +1,5 @@
 {
- "cash": 85.88857885894942,
+ "cash": 160.3143968589494,
  "positions": {
   "2bpT3ksMdwdZ6DuHyq3FDUr7HDwvZ5DRZoT1fUPALJaH": {
    "sym": "RIV",
@@ -8,18 +8,8 @@
    "opened": "2026-12-23T16:40:18Z",
    "peak": 0.001472,
    "entry": 0.0013866309639486481,
-   "cur_price": 0.001409,
-   "mark": 0.001409
-  },
-  "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring": {
-   "sym": "RINGS",
-   "qty": 21569.813934,
-   "cost": 71.39890024931289,
-   "opened": "2026-12-24T17:00:37Z",
-   "peak": 0.003729,
-   "entry": 0.0033101305587420224,
-   "cur_price": 0.003527,
-   "mark": 0.003527
+   "cur_price": 0.001407,
+   "mark": 0.001407
   }
  },
  "trades": [
@@ -3805,13 +3795,24 @@
    "slip": 0.0158,
    "quote": "jup",
    "reason": "stop"
+  },
+  {
+   "t": "2026-12-25T23:40:14Z",
+   "side": "sell",
+   "sym": "RINGS",
+   "addr": "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring",
+   "price": 0.003487,
+   "usd": 74.43,
+   "pnl": 3.03,
+   "peak_x": 1.127,
+   "held_h": 30.7,
+   "frac": 1.0,
+   "slip": 0.0171,
+   "quote": "jup",
+   "reason": "trail"
   }
  ],
  "equity": [
-  {
-   "t": "2026-12-08T14:40:26Z",
-   "v": 243.44
-  },
   {
    "t": "2026-12-08T14:45:45Z",
    "v": 242.64
@@ -23807,6 +23808,10 @@
   {
    "t": "2026-12-25T23:35:13Z",
    "v": 228.02
+  },
+  {
+   "t": "2026-12-25T23:40:14Z",
+   "v": 226.28
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23814,7 +23819,7 @@
  "strategy": "dip_weites_netz",
  "universe_n": 150,
  "coverage": {
-  "t": "2026-12-25T23:35:13Z",
+  "t": "2026-12-25T23:40:14Z",
   "kurse": 119,
   "von": 150,
   "ohne_pool": 65,
@@ -23824,13 +23829,13 @@
  "verkauft_am": {
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797853513.8187869,
   "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": 1797712818.570962,
-  "3dQTr7ror2QPKQ3GbBCokJUmjErGg8kTJzdnYjNfvi3Z": 1797630614.4220018,
   "31k88G5Mq7ptbRDf3AM13HAq6wRQHXHikR8hik7wPygk": 1797657313.4551435,
   "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797882914.179306,
   "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump": 1797812712.7827096,
   "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1797960613.4609795,
   "G7iK3prSzAA4vzcJWvsLUEsdCqzR7PnMzJV61vSdFSNW": 1798130131.231678,
   "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1798133723.1044168,
-  "8sWe4GzK1YqG3vyzKHf8ZyB1WB5asofw2o6TqgFePtPo": 1798209931.2053144
+  "8sWe4GzK1YqG3vyzKHf8ZyB1WB5asofw2o6TqgFePtPo": 1798209931.2053144,
+  "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring": 1798242014.2001853
  }
 }
