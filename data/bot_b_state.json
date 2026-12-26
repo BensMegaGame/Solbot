@@ -1,5 +1,5 @@
 {
- "cash": 115.20951500000062,
+ "cash": 85.18951500000063,
  "positions": {
   "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": {
    "sym": "LAST",
@@ -114,6 +114,17 @@
    "moon_log": [
     6
    ]
+  },
+  "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump": {
+   "sym": "2099",
+   "qty": 1040908.832887,
+   "cost": 30.02,
+   "opened": "2026-12-26T09:10:06Z",
+   "peak": 2.791e-05,
+   "entry": 2.884018182143617e-05,
+   "pair": "9MToeb1eyb6R36TtKTZt9kX6Lp4TsHdiKrnv62raKosK",
+   "cur_price": 2.791e-05,
+   "mark": 2.791e-05
   }
  },
  "trades": [
@@ -2665,13 +2676,21 @@
    "slip": 0.0011,
    "quote": "jup",
    "reason": "moonbag 10 tage"
+  },
+  {
+   "t": "2026-12-26T09:10:06Z",
+   "side": "buy",
+   "sym": "2099",
+   "addr": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
+   "price": 2.791e-05,
+   "fill": 2.8840182e-05,
+   "usd": 30.02,
+   "slip": 0.0234,
+   "quote": "jup",
+   "reason": "absturz -80% vom hoch (1.6x)"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-22T00:50:55Z",
-   "v": 509.23
-  },
   {
    "t": "2026-11-22T00:55:52Z",
    "v": 509.23
@@ -22667,18 +22686,22 @@
   {
    "t": "2026-12-26T09:05:05Z",
    "v": 162.26
+  },
+  {
+   "t": "2026-12-26T09:10:06Z",
+   "v": 161.29
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-26T09:05:05Z",
-  "wartend": 1031,
+  "t": "2026-12-26T09:10:06Z",
+  "wartend": 1029,
   "beobachtet": 57,
   "neu": 0,
   "beobachtung_gestartet": 0,
-  "signale": 0,
+  "signale": 1,
   "moonbags": 6
  },
  "verkauft_am": {
