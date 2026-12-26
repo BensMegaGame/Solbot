@@ -1,5 +1,5 @@
 {
- "cash": 85.18951500000063,
+ "cash": 105.93309600000063,
  "positions": {
   "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": {
    "sym": "LAST",
@@ -114,17 +114,6 @@
    "moon_log": [
     6
    ]
-  },
-  "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump": {
-   "sym": "2099",
-   "qty": 1040908.832887,
-   "cost": 30.02,
-   "opened": "2026-12-26T09:10:06Z",
-   "peak": 3.438e-05,
-   "entry": 2.884018182143617e-05,
-   "pair": "9MToeb1eyb6R36TtKTZt9kX6Lp4TsHdiKrnv62raKosK",
-   "cur_price": 2.338e-05,
-   "mark": 2.338e-05
   }
  },
  "trades": [
@@ -2688,13 +2677,24 @@
    "slip": 0.0234,
    "quote": "jup",
    "reason": "absturz -80% vom hoch (1.6x)"
+  },
+  {
+   "t": "2026-12-26T12:10:05Z",
+   "side": "sell",
+   "sym": "2099",
+   "addr": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
+   "price": 2.043e-05,
+   "usd": 20.74,
+   "pnl": -9.28,
+   "peak_x": 1.192,
+   "held_h": 3.0,
+   "frac": 1.0,
+   "slip": 0.012,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-22T03:50:56Z",
-   "v": 509.25
-  },
   {
    "t": "2026-11-22T03:55:57Z",
    "v": 509.25
@@ -22690,24 +22690,25 @@
   {
    "t": "2026-12-26T12:05:05Z",
    "v": 154.4
+  },
+  {
+   "t": "2026-12-26T12:10:05Z",
+   "v": 150.81
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-26T12:05:05Z",
-  "wartend": 1024,
+  "t": "2026-12-26T12:10:05Z",
+  "wartend": 1025,
   "beobachtet": 59,
-  "neu": 0,
-  "beobachtung_gestartet": 1,
+  "neu": 1,
+  "beobachtung_gestartet": 0,
   "signale": 0,
   "moonbags": 6
  },
  "verkauft_am": {
-  "7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx": 1797605711.4808974,
-  "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": 1797640505.349281,
-  "GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT": 1797650106.4496233,
   "UZckfiUcey6YzHDKJ4J9XGDXkPF8i9WuxNZADaWpump": 1797702011.295883,
   "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": 1797771310.7009006,
   "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump": 1797771310.732815,
@@ -22732,6 +22733,7 @@
   "GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH": 1798166411.699641,
   "DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump": 1798166411.7328067,
   "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump": 1798188011.063165,
-  "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU": 1798209922.0269032
+  "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU": 1798209922.0269032,
+  "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump": 1798287005.8973303
  }
 }
