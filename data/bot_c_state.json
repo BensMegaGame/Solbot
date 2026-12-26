@@ -1,5 +1,5 @@
 {
- "cash": 92.95918464320299,
+ "cash": 162.010131643203,
  "positions": {
   "2bpT3ksMdwdZ6DuHyq3FDUr7HDwvZ5DRZoT1fUPALJaH": {
    "sym": "RIV",
@@ -10,16 +10,6 @@
    "entry": 0.0013866309639486481,
    "cur_price": 0.001359,
    "mark": 0.001359
-  },
-  "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
-   "sym": "MIHAO",
-   "qty": 19426.667071,
-   "cost": 67.35521221574642,
-   "opened": "2026-12-26T05:40:34Z",
-   "peak": 0.00379,
-   "entry": 0.003467152238187776,
-   "cur_price": 0.003578,
-   "mark": 0.003578
   }
  },
  "trades": [
@@ -3832,13 +3822,24 @@
    "slip": 0.0008,
    "quote": "jup",
    "reason": "dip 24h -11% (SOL -3%) 1h +3.2%"
+  },
+  {
+   "t": "2026-12-26T23:35:26Z",
+   "side": "sell",
+   "sym": "MIHAO",
+   "addr": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+   "price": 0.003554,
+   "usd": 69.05,
+   "pnl": 1.7,
+   "peak_x": 1.093,
+   "held_h": 17.9,
+   "frac": 1.0,
+   "slip": 0.0008,
+   "quote": "jup",
+   "reason": "trail"
   }
  ],
  "equity": [
-  {
-   "t": "2026-12-09T14:40:15Z",
-   "v": 248.59
-  },
   {
    "t": "2026-12-09T14:45:17Z",
    "v": 248.57
@@ -23834,6 +23835,10 @@
   {
    "t": "2026-12-26T23:30:17Z",
    "v": 226.18
+  },
+  {
+   "t": "2026-12-26T23:35:26Z",
+   "v": 225.72
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23841,7 +23846,7 @@
  "strategy": "dip_weites_netz",
  "universe_n": 155,
  "coverage": {
-  "t": "2026-12-26T23:30:17Z",
+  "t": "2026-12-26T23:35:26Z",
   "kurse": 123,
   "von": 155,
   "ohne_pool": 66,
@@ -23849,9 +23854,7 @@
   "kandidaten": 0
  },
  "verkauft_am": {
-  "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797853513.8187869,
-  "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": 1797712818.570962,
-  "31k88G5Mq7ptbRDf3AM13HAq6wRQHXHikR8hik7wPygk": 1797657313.4551435,
+  "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1798328126.209614,
   "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797882914.179306,
   "Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump": 1797812712.7827096,
   "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1797960613.4609795,
