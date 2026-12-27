@@ -67,8 +67,8 @@
    "peak": 0.0001109,
    "entry": 1.1912570317765774e-05,
    "pair": "Gig445v9sm1xmEczxDqPh675JdmU86jrSq3Rrv78bm6j",
-   "cur_price": 8.822e-05,
-   "mark": 8.822e-05,
+   "cur_price": 9.167e-05,
+   "mark": 9.167e-05,
    "tp": true,
    "tp_t": 1797989702.6806045,
    "tp_px": 1.604e-05,
@@ -101,11 +101,11 @@
    "qty": 321870.170814,
    "cost": 30.02,
    "opened": "2026-12-27T13:50:04Z",
-   "peak": 9.197e-05,
+   "peak": 9.449e-05,
    "entry": 9.326741873619516e-05,
    "pair": "12cTeBM55qhZgifE3RL6DY2ybHbJgygGtAJNdH98DWxN",
-   "cur_price": 9.197e-05,
-   "mark": 9.197e-05
+   "cur_price": 9.449e-05,
+   "mark": 9.449e-05
   }
  },
  "trades": [
@@ -2741,10 +2741,6 @@
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-22T07:25:55Z",
-   "v": 509.26
-  },
   {
    "t": "2026-11-22T07:30:55Z",
    "v": 509.21
@@ -22740,18 +22736,22 @@
   {
    "t": "2026-12-27T13:50:04Z",
    "v": 168.26
+  },
+  {
+   "t": "2026-12-27T13:55:04Z",
+   "v": 171.25
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-27T13:50:04Z",
+  "t": "2026-12-27T13:55:04Z",
   "wartend": 1017,
   "beobachtet": 49,
   "neu": 0,
   "beobachtung_gestartet": 0,
-  "signale": 1,
+  "signale": 0,
   "moonbags": 5
  },
  "verkauft_am": {
