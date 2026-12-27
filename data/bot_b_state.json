@@ -1,5 +1,5 @@
 {
- "cash": 69.19753600000065,
+ "cash": 91.62195400000066,
  "positions": {
   "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump": {
    "sym": "ROBMAS",
@@ -29,8 +29,8 @@
    "peak": 0.0001211,
    "entry": 5.548852027900283e-05,
    "pair": "4jfZBMbnbRq9ybHwC3CT2Zor6Usg683V6TUz95UNTt5Z",
-   "cur_price": 3.043e-05,
-   "mark": 3.043e-05,
+   "cur_price": 3.182e-05,
+   "mark": 3.182e-05,
    "tp": true,
    "tp_t": 1797901803.4852502,
    "tp_px": 7.709e-05,
@@ -67,8 +67,8 @@
    "peak": 0.0001109,
    "entry": 1.1912570317765774e-05,
    "pair": "Gig445v9sm1xmEczxDqPh675JdmU86jrSq3Rrv78bm6j",
-   "cur_price": 8.799e-05,
-   "mark": 8.799e-05,
+   "cur_price": 8.909e-05,
+   "mark": 8.909e-05,
    "tp": true,
    "tp_t": 1797989702.6806045,
    "tp_px": 1.604e-05,
@@ -95,17 +95,6 @@
     6,
     24
    ]
-  },
-  "D2EHj2NzKguGZFt8MKqoct46WQtFiM2gb68RbfamZHtH": {
-   "sym": "OOPS",
-   "qty": 321870.170814,
-   "cost": 30.02,
-   "opened": "2026-12-27T13:50:04Z",
-   "peak": 9.449e-05,
-   "entry": 9.326741873619516e-05,
-   "pair": "12cTeBM55qhZgifE3RL6DY2ybHbJgygGtAJNdH98DWxN",
-   "cur_price": 7.547e-05,
-   "mark": 7.547e-05
   }
  },
  "trades": [
@@ -2738,13 +2727,24 @@
    "slip": 0.0145,
    "quote": "jup",
    "reason": "absturz -80% vom hoch (3.3x)"
+  },
+  {
+   "t": "2026-12-27T15:10:20Z",
+   "side": "sell",
+   "sym": "OOPS",
+   "addr": "D2EHj2NzKguGZFt8MKqoct46WQtFiM2gb68RbfamZHtH",
+   "price": 7.063e-05,
+   "usd": 22.42,
+   "pnl": -7.6,
+   "peak_x": 1.013,
+   "held_h": 1.3,
+   "frac": 1.0,
+   "slip": 0.0131,
+   "quote": "jup",
+   "reason": "stop"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-22T08:40:51Z",
-   "v": 509.15
-  },
   {
    "t": "2026-11-22T08:45:50Z",
    "v": 509.15
@@ -22740,16 +22740,20 @@
   {
    "t": "2026-12-27T15:05:15Z",
    "v": 162.88
+  },
+  {
+   "t": "2026-12-27T15:10:20Z",
+   "v": 161.89
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-27T15:05:15Z",
-  "wartend": 1028,
+  "t": "2026-12-27T15:10:20Z",
+  "wartend": 1029,
   "beobachtet": 49,
-  "neu": 2,
+  "neu": 1,
   "beobachtung_gestartet": 0,
   "signale": 0,
   "moonbags": 5
@@ -22778,6 +22782,7 @@
   "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU": 1798209922.0269032,
   "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump": 1798287005.8973303,
   "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": 1798374011.487572,
-  "EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL": 1798379106.0386205
+  "EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL": 1798379106.0386205,
+  "D2EHj2NzKguGZFt8MKqoct46WQtFiM2gb68RbfamZHtH": 1798384220.5331655
  }
 }
