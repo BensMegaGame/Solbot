@@ -1,9 +1,9 @@
 {
- "t": "2026-12-27T14:40:03Z",
+ "t": "2026-12-27T14:45:20Z",
  "bereit": true,
  "sol_7d": 0.1936,
  "markt_von": 1798380302.138735,
- "anzahl_usecase": 136,
+ "anzahl_usecase": 135,
  "anzahl_ok": 3,
  "top": [
   {
@@ -53,26 +53,6 @@
    "punkte": 2.26,
    "ok": true,
    "gruende": []
-  },
-  {
-   "id": "brett",
-   "sym": "BRETT",
-   "addr": "DxtssVdyYe4wWE5f5zEgx2NqtDFbVL3ABGY62WCycHWg",
-   "mcap": 2724090,
-   "vol": 0.885652,
-   "c24": 5958.9,
-   "c7": 4422.5,
-   "c30": 3503.5,
-   "rel7": 4422.3,
-   "chance": -0.972,
-   "rr": -6.48,
-   "punkte": 0,
-   "ok": false,
-   "gruende": [
-    "mcap",
-    "volumen",
-    "wenig luft"
-   ]
   },
   {
    "id": "loadout",
@@ -474,6 +454,25 @@
    "punkte": 0,
    "ok": false,
    "gruende": [
+    "wenig luft"
+   ]
+  },
+  {
+   "id": "kled-ai",
+   "sym": "KLED",
+   "addr": "1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm",
+   "mcap": 12276504,
+   "vol": 367719,
+   "c24": -1.9,
+   "c7": 8.3,
+   "c30": 20.3,
+   "rel7": 8.1,
+   "chance": -0.169,
+   "rr": -1.13,
+   "punkte": 0,
+   "ok": false,
+   "gruende": [
+    "volumen",
     "wenig luft"
    ]
   }
