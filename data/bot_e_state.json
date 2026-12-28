@@ -1,6 +1,17 @@
 {
- "cash": 407.4913813286098,
- "positions": {},
+ "cash": 224.1002597307354,
+ "positions": {
+  "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": {
+   "sym": "BIRB",
+   "qty": 2132.952468,
+   "cost": 183.39112159787442,
+   "opened": "2026-12-28T10:00:45Z",
+   "peak": 0.08605,
+   "entry": 0.08597993830112599,
+   "no_quote_since": "2026-12-28T10:00:45Z",
+   "mark": 0.0
+  }
+ },
  "trades": [
   {
    "t": "2026-09-16T17:20:59Z",
@@ -2506,13 +2517,21 @@
    "slip": 0.0005,
    "quote": "jup",
    "reason": "trail"
+  },
+  {
+   "t": "2026-12-28T10:00:45Z",
+   "side": "buy",
+   "sym": "BIRB",
+   "addr": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+   "price": 0.08605,
+   "fill": 0.085979938301,
+   "usd": 183.39,
+   "slip": 0.0006,
+   "quote": "jup",
+   "reason": "dip 24h -10% (SOL -3%) 1h +1.9%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-12-11T01:20:18Z",
-   "v": 458.54
-  },
   {
    "t": "2026-12-11T01:25:26Z",
    "v": 453.36
@@ -22508,13 +22527,17 @@
   {
    "t": "2026-12-28T09:55:22Z",
    "v": 407.49
+  },
+  {
+   "t": "2026-12-28T10:00:45Z",
+   "v": 224.1
   }
  ],
  "started": "2026-09-16T16:55:59Z",
  "strategy": "largecap_dip",
  "universe_n": 42,
  "coverage": {
-  "t": "2026-12-28T09:55:22Z",
+  "t": "2026-12-28T10:00:45Z",
   "kurse": 42,
   "von": 42,
   "sol": true
