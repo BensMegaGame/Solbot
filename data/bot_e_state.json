@@ -1,5 +1,5 @@
 {
- "cash": 224.1002597307354,
+ "cash": 39.49969486316044,
  "positions": {
   "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": {
    "sym": "BIRB",
@@ -8,8 +8,18 @@
    "opened": "2026-12-28T10:00:45Z",
    "peak": 0.08807,
    "entry": 0.08597993830112599,
-   "mark": 0.08724,
-   "cur_price": 0.08724
+   "mark": 0.08743,
+   "cur_price": 0.08743
+  },
+  "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": {
+   "sym": "pippin",
+   "qty": 17512.022058,
+   "cost": 184.60056486757495,
+   "opened": "2026-12-28T14:30:25Z",
+   "peak": 0.01047,
+   "entry": 0.01054136205722994,
+   "no_quote_since": "2026-12-28T14:30:25Z",
+   "mark": 0.0
   }
  },
  "trades": [
@@ -2529,13 +2539,21 @@
    "slip": 0.0006,
    "quote": "jup",
    "reason": "dip 24h -10% (SOL -3%) 1h +1.9%"
+  },
+  {
+   "t": "2026-12-28T14:30:25Z",
+   "side": "buy",
+   "sym": "pippin",
+   "addr": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
+   "price": 0.01047,
+   "fill": 0.010541362057,
+   "usd": 184.6,
+   "slip": 0.0079,
+   "quote": "jup",
+   "reason": "dip 24h -12% (SOL -3%) 1h +0.3%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-12-11T05:50:18Z",
-   "v": 449.25
-  },
   {
    "t": "2026-12-11T05:55:17Z",
    "v": 449.25
@@ -22531,13 +22549,17 @@
   {
    "t": "2026-12-28T14:25:23Z",
    "v": 410.18
+  },
+  {
+   "t": "2026-12-28T14:30:25Z",
+   "v": 225.98
   }
  ],
  "started": "2026-09-16T16:55:59Z",
  "strategy": "largecap_dip",
  "universe_n": 42,
  "coverage": {
-  "t": "2026-12-28T14:25:23Z",
+  "t": "2026-12-28T14:30:25Z",
   "kurse": 42,
   "von": 42,
   "sol": true
