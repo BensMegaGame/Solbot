@@ -1,5 +1,5 @@
 {
- "cash": 100.06063900000066,
+ "cash": 70.04063900000067,
  "positions": {
   "5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u": {
    "sym": "CCAT",
@@ -49,8 +49,8 @@
    "peak": 0.0001241,
    "entry": 1.1912570317765774e-05,
    "pair": "Gig445v9sm1xmEczxDqPh675JdmU86jrSq3Rrv78bm6j",
-   "cur_price": 5.274e-05,
-   "mark": 5.274e-05,
+   "cur_price": 5.217e-05,
+   "mark": 5.217e-05,
    "tp": true,
    "tp_t": 1797989702.6806045,
    "tp_px": 1.604e-05,
@@ -88,8 +88,8 @@
    "peak": 2.376e-05,
    "entry": 9.311541419382659e-06,
    "pair": "94isskjuAhomGLVLpDSmUZHYaeLMtj61UtHdxvFnwyyN",
-   "cur_price": 1.874e-05,
-   "mark": 1.874e-05,
+   "cur_price": 1.838e-05,
+   "mark": 1.838e-05,
    "tp": true,
    "tp_t": 1798547703.582237,
    "tp_px": 1.622e-05,
@@ -113,6 +113,17 @@
    "moon_log": [
     6
    ]
+  },
+  "EqfSD47XKaURieEn2JNSD5Tpa9hvL9KhcMSaHv8pump": {
+   "sym": "GOAT",
+   "qty": 948586.475378,
+   "cost": 30.02,
+   "opened": "2026-12-30T11:40:05Z",
+   "peak": 3.011e-05,
+   "entry": 3.164708835642781e-05,
+   "pair": "A5a6uDiYiVxavow896zuNx1WwYo6w91fSgTufGqR6kSJ",
+   "cur_price": 3.011e-05,
+   "mark": 3.011e-05
   }
  },
  "trades": [
@@ -2829,13 +2840,21 @@
    "slip": 0.028,
    "quote": "jup",
    "reason": "tp30"
+  },
+  {
+   "t": "2026-12-30T11:40:05Z",
+   "side": "buy",
+   "sym": "GOAT",
+   "addr": "EqfSD47XKaURieEn2JNSD5Tpa9hvL9KhcMSaHv8pump",
+   "price": 3.011e-05,
+   "fill": 3.1647088e-05,
+   "usd": 30.02,
+   "slip": 0.0409,
+   "quote": "jup",
+   "reason": "absturz -80% vom hoch (2.0x)"
   }
  ],
  "equity": [
-  {
-   "t": "2026-11-23T07:40:54Z",
-   "v": 497.12
-  },
   {
    "t": "2026-11-23T07:45:54Z",
    "v": 497.08
@@ -22831,18 +22850,22 @@
   {
    "t": "2026-12-30T11:35:04Z",
    "v": 168.57
+  },
+  {
+   "t": "2026-12-30T11:40:05Z",
+   "v": 166.46
   }
  ],
  "started": "2026-11-20T09:50:55Z",
  "version": "b5",
  "strategy": "nach_dem_absturz",
  "coverage": {
-  "t": "2026-12-30T11:35:04Z",
-  "wartend": 852,
+  "t": "2026-12-30T11:40:05Z",
+  "wartend": 853,
   "beobachtet": 31,
-  "neu": 2,
+  "neu": 1,
   "beobachtung_gestartet": 0,
-  "signale": 0,
+  "signale": 1,
   "moonbags": 6
  },
  "verkauft_am": {
