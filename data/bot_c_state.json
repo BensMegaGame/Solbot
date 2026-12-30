@@ -16,10 +16,10 @@
    "qty": 6911.93543,
    "cost": 67.99051747443079,
    "opened": "2026-12-29T04:05:20Z",
-   "peak": 0.01031,
+   "peak": 0.01033,
    "entry": 0.009836682961378703,
-   "cur_price": 0.01031,
-   "mark": 0.01031
+   "cur_price": 0.01033,
+   "mark": 0.01033
   },
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": {
    "sym": "MIHAO",
@@ -28,8 +28,8 @@
    "opened": "2026-12-29T21:20:16Z",
    "peak": 0.003257,
    "entry": 0.003127174583989442,
-   "cur_price": 0.003199,
-   "mark": 0.003199
+   "cur_price": 0.003204,
+   "mark": 0.003204
   }
  },
  "trades": [
@@ -3884,10 +3884,6 @@
   }
  ],
  "equity": [
-  {
-   "t": "2026-12-12T22:30:36Z",
-   "v": 232.37
-  },
   {
    "t": "2026-12-12T22:35:17Z",
    "v": 232.37
@@ -23883,6 +23879,10 @@
   {
    "t": "2026-12-30T07:05:17Z",
    "v": 231.34
+  },
+  {
+   "t": "2026-12-30T07:10:20Z",
+   "v": 231.58
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23890,12 +23890,12 @@
  "strategy": "dip_weites_netz",
  "universe_n": 151,
  "coverage": {
-  "t": "2026-12-30T07:05:17Z",
+  "t": "2026-12-30T07:10:20Z",
   "kurse": 120,
   "von": 151,
   "ohne_pool": 64,
-  "sol": false,
-  "kandidaten": 0
+  "sol": true,
+  "kandidaten": 1
  },
  "verkauft_am": {
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1798328126.209614,
