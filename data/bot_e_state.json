@@ -1,5 +1,5 @@
 {
- "cash": 32.89768571989222,
+ "cash": 205.5578497198922,
  "positions": {
   "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": {
    "sym": "BIRB",
@@ -8,18 +8,8 @@
    "opened": "2026-12-28T10:00:45Z",
    "peak": 0.09267,
    "entry": 0.08597993830112599,
-   "mark": 0.08866,
-   "cur_price": 0.08866
-  },
-  "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": {
-   "sym": "ANSEM",
-   "qty": 10727.816096,
-   "cost": 171.6424521432682,
-   "opened": "2026-12-31T23:30:19Z",
-   "peak": 0.01751,
-   "entry": 0.015999757136708117,
-   "mark": 0.01662,
-   "cur_price": 0.01662
+   "mark": 0.08767,
+   "cur_price": 0.08767
   }
  },
  "trades": [
@@ -2578,13 +2568,24 @@
    "slip": 0.003,
    "quote": "jup",
    "reason": "dip 24h -11% (SOL -1%) 1h +1.6%"
+  },
+  {
+   "t": "2027-01-01T21:25:22Z",
+   "side": "sell",
+   "sym": "ANSEM",
+   "addr": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+   "price": 0.0162,
+   "usd": 172.66,
+   "pnl": 1.02,
+   "peak_x": 1.094,
+   "held_h": 21.9,
+   "frac": 1.0,
+   "slip": 0.0084,
+   "quote": "jup",
+   "reason": "trail"
   }
  ],
  "equity": [
-  {
-   "t": "2026-12-15T12:45:19Z",
-   "v": 447.78
-  },
   {
    "t": "2026-12-15T12:50:16Z",
    "v": 447.78
@@ -22580,19 +22581,23 @@
   {
    "t": "2027-01-01T21:20:22Z",
    "v": 400.3
+  },
+  {
+   "t": "2027-01-01T21:25:22Z",
+   "v": 392.55
   }
  ],
  "started": "2026-09-16T16:55:59Z",
  "strategy": "largecap_dip",
  "universe_n": 50,
  "coverage": {
-  "t": "2027-01-01T21:20:22Z",
+  "t": "2027-01-01T21:25:22Z",
   "kurse": 50,
   "von": 50,
   "sol": true
  },
  "verkauft_am": {
-  "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1798011321.7471645,
-  "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798494921.9722173
+  "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798494921.9722173,
+  "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1798838722.5990698
  }
 }
