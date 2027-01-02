@@ -1,5 +1,5 @@
 {
- "cash": 159.7417218919005,
+ "cash": 91.62745236614377,
  "positions": {
   "chipCAT7vi5CZtbZsn9z7iMPXvFwyAnKz3QFu8XVuHm": {
    "sym": "CHIP",
@@ -10,6 +10,16 @@
    "entry": 0.02049407764848927,
    "cur_price": 0.02012,
    "mark": 0.02012
+  },
+  "DuEy8wWrzCUun5ZbbG9hkVqXqqicpTQw8gB7nEAzpCHQ": {
+   "sym": "FLUID",
+   "qty": 53.998491349,
+   "cost": 68.11426952575674,
+   "opened": "2027-01-02T12:50:20Z",
+   "peak": 1.26,
+   "entry": 1.261410602854151,
+   "cur_price": 1.26,
+   "mark": 1.26
   }
  },
  "trades": [
@@ -3918,13 +3928,21 @@
    "slip": 0.0019,
    "quote": "jup",
    "reason": "dip 24h -11% (SOL -5%) 1h +2.8%"
+  },
+  {
+   "t": "2027-01-02T12:50:20Z",
+   "side": "buy",
+   "sym": "FLUID",
+   "addr": "DuEy8wWrzCUun5ZbbG9hkVqXqqicpTQw8gB7nEAzpCHQ",
+   "price": 1.26,
+   "fill": 1.261410602854,
+   "usd": 68.11,
+   "slip": 0.0007,
+   "quote": "jup",
+   "reason": "dip 24h -12% (SOL -5%) 1h -0.2%"
   }
  ],
  "equity": [
-  {
-   "t": "2026-12-16T04:10:14Z",
-   "v": 226.21
-  },
   {
    "t": "2026-12-16T04:15:13Z",
    "v": 225.85
@@ -23920,6 +23938,10 @@
   {
    "t": "2027-01-02T12:45:17Z",
    "v": 226.98
+  },
+  {
+   "t": "2027-01-02T12:50:20Z",
+   "v": 226.9
   }
  ],
  "started": "2026-09-25T09:21:19Z",
@@ -23927,12 +23949,12 @@
  "strategy": "dip_weites_netz",
  "universe_n": 147,
  "coverage": {
-  "t": "2027-01-02T12:45:17Z",
+  "t": "2027-01-02T12:50:20Z",
   "kurse": 115,
   "von": 147,
   "ohne_pool": 66,
   "sol": true,
-  "kandidaten": 0
+  "kandidaten": 1
  },
  "verkauft_am": {
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1798623918.235227,
